@@ -4,7 +4,7 @@
   "short_name": "Konandai TV",
   "start_url": "/hobby-app-releases/tv/",
   "scope": "/hobby-app-releases/tv/",
-  "display": "standalone",
+  "display": "fullscreen",
   "background_color": "#000000",
   "theme_color": "#000000",
   "lang": "ja",
