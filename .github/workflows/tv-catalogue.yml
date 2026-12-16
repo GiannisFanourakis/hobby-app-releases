@@ -23,9 +23,11 @@ jobs:
       - name: Install public metadata resolver
         run: python -m pip install --disable-pip-version-check 'yt-dlp[default]'
       - name: Refresh public video identifiers
+        env:
+          YOUTUBE_DATA_API_KEY: ${{ secrets.YOUTUBE_DATA_API_KEY }}
         run: |
           set +e
-          node tv/refresh.cjs
+          if [ -n "$YOUTUBE_DATA_API_KEY" ]; then node tv/youtube-api.cjs; else node tv/refresh.cjs; fi
           status=$?
           set -e
           if [ "$status" -eq 2 ]; then
