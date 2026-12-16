@@ -427,6 +427,11 @@
       "source": "https://www.youtube.com/@tvknewslink/videos",
       "programmes": [
         {
+          "id": "qzPtwWssmF8",
+          "title": "[Guest] Interview with Newly Elected Zushi Mayor Takeshi Takano on His Future Municipal Administr...",
+          "seconds": 568
+        },
+        {
           "id": "aoqDmNMd2V4",
           "title": "[Reporter's Lens 2026] Kanagawa Prefectural Politics: LDP Sweep in Lower House Election, 10 Years...",
           "seconds": 685
@@ -463,7 +468,7 @@
         },
         {
           "id": "cu2JW8rhGKI",
-          "title": "くぼてんきのお天気LINK  2026年12月「年末年始の天気」【News Linkオンライン】",
+          "title": "Kubo Tenki's Weather LINK December 2026 \"Year-End and New Year Weather\" [News Link Online]",
           "seconds": 175
         },
         {
@@ -525,24 +530,9 @@
           "id": "8kkDxFtswIY",
           "title": "Oimachi Smile Correspondent 10th Anniversary: ​​A look into the activities and true personality o...",
           "seconds": 342
-        },
-        {
-          "id": "xvWpBqoExEk",
-          "title": "40th Anniversary! Koalas at Yokohama Kanazawa Zoological Gardens【News Link Online】",
-          "seconds": 308
-        },
-        {
-          "id": "C_3P6_o61j8",
-          "title": "Yoshimuraya Iekei Ramen Collaborates with Don Quijote; Chairman Yoshimura Taste Tests the Ramen",
-          "seconds": 120
-        },
-        {
-          "id": "pXxc_CFVo98",
-          "title": "A Tale of White Foxes Painted at the Shrine: The Final Challenge of an 84-Year-Old Artist / Shutt...",
-          "seconds": 613
         }
       ],
-      "checked": "2026-12-16T06:38:18.341Z"
+      "checked": "2026-12-16T17:38:49.227Z"
     },
     {
       "number": 9,
@@ -560,16 +550,6 @@
           "id": "V1OjgLW6JPg",
           "title": "地獄の辰捕物控　第02話 [公式]",
           "seconds": 2749
-        },
-        {
-          "id": "x7068h3bcjc",
-          "title": "【ENGLISH SUB】Yagyu Abaretabi(Starring Shinichi Sonny Chiba) (Episode 2)",
-          "seconds": 2779
-        },
-        {
-          "id": "ollxPLjUl0w",
-          "title": "【ENGLISH SUB】Yagyu Abaretabi(Starring Shinichi Sonny Chiba) (Episode 1)",
-          "seconds": 2779
         },
         {
           "id": "dkjmQ2zaqQQ",
@@ -590,16 +570,6 @@
           "id": "8zRkdiJ_B_c",
           "title": "【ENGLISH SUB】Kutsukake Tokijiro(Hasegawa Shin Series) Part 1",
           "seconds": 2698
-        },
-        {
-          "id": "ekki1yDuQfA",
-          "title": "【ENGLISH SUB】Shogun's Samurai(Starring Shinichi Sonny Chiba) Episode 1",
-          "seconds": 2804
-        },
-        {
-          "id": "W7eeP9gkLm0",
-          "title": "【ENGLISH SUB】Shogun's Samurai(Starring Shinichi Sonny Chiba) Episode 2",
-          "seconds": 2804
         },
         {
           "id": "t3WOGxojKuY",
@@ -652,11 +622,6 @@
           "seconds": 2879
         },
         {
-          "id": "Tksu38RQOKE",
-          "title": "【ENGLISH SUB】The Lethal Three ! Episode 1",
-          "seconds": 2692
-        },
-        {
           "id": "7Elus275KWc",
           "title": "素浪人月影兵庫（第1シリーズ）　第01話[公式]",
           "seconds": 2873
@@ -667,12 +632,27 @@
           "seconds": 1571
         },
         {
-          "id": "ynnHXEESEwM",
-          "title": "【ENGLISH SUB】The Lethal Three ! Episode 2",
-          "seconds": 2692
+          "id": "am_hhvPRAEk",
+          "title": "素浪人月影兵庫（第1シリーズ）　第02話[公式]",
+          "seconds": 2872
+        },
+        {
+          "id": "aJhmV_Bdne4",
+          "title": "【ENGLISH SUB】The Yoshimune Cronicle: Abarenbo Shogun (Episode 1)",
+          "seconds": 2793
+        },
+        {
+          "id": "R8SU7xS6vqE",
+          "title": "【ENGLISH SUB】The Shadow Warriors(Starring Shinichi Sonny Chiba) Episode1",
+          "seconds": 2810
+        },
+        {
+          "id": "8clEVfjP7Y0",
+          "title": "【ENGLISH SUB】The Yoshimune Cronicle: Abarenbo Shogun (Episode 2)",
+          "seconds": 2790
         }
       ],
-      "checked": "2026-12-16T06:38:22.359Z"
+      "checked": "2026-12-16T17:39:06.556Z"
     },
     {
       "number": 10,
@@ -780,7 +760,7 @@
         },
         {
           "id": "cYfY0e2U9Zs",
-          "title": "\"Asami Kumakiri's Retro Stroll\" #8 [Chichibu Railway Mitsumineguchi Station / Okumiya Summit] Ove...",
+          "title": "「熊切あさ美のレトロぶらり旅」#8【秩父鉄道　三峰口駅・奥宮山頂】鉄の階段や鎖付きの岩場を越えて遂に山頂の奥宮へ…大パノラマに疲れも吹き飛びます♪",
           "seconds": 271
         },
         {
@@ -800,7 +780,7 @@
         },
         {
           "id": "uF7tHi2SOi4",
-          "title": "\"Asami Kumakiri's Retro Stroll\" #6 [Chichibu Railway Mitsumineguchi Station / Mitsumine Shrine] T...",
+          "title": "「熊切あさ美のレトロぶらり旅」#6【秩父鉄道　三峰口駅・三峯神社】標高約1100ｍの三峯神社へ…鮮やかな彫刻の拝殿から樹齢約800年の御神木まで、歴史ある境内をめぐる",
           "seconds": 271
         },
         {
@@ -810,7 +790,7 @@
         },
         {
           "id": "XRkqn3WvCAU",
-          "title": "\"Asami Kumakiri's Retro Stroll\" #5 [Chichibu Railway, Mitsumineguchi Station] Encountering a rare...",
+          "title": "「熊切あさ美のレトロぶらり旅」#5【秩父鉄道　三峰口駅】SL転車台公園で珍しい転車台と対面／秩父発祥の名物・わらじカツ丼を絶景を眺めながら味わう",
           "seconds": 271
         },
         {
@@ -840,7 +820,7 @@
         },
         {
           "id": "p2ciDwDr9O8",
-          "title": "\"Asami Kumakiri's Retro Stroll\" #2 [Choshi Electric Railway, Kasagami-Kurose Station] Enjoy Chosh...",
+          "title": "「熊切あさ美のレトロぶらり旅」#2【銚子電気鉄道　笠上黒生駅】江戸時代から400年伝わる伝承織物・銚子ちぢみ／生マグロを使った豪華海鮮丼を堪能！",
           "seconds": 271
         },
         {
@@ -850,7 +830,7 @@
         },
         {
           "id": "pBBfcJb_NAc",
-          "title": "\"Asami Kumakiri's Retro Stroll\" #1 [Choshi Electric Railway - Kannon Station] Enjoying an exquisi...",
+          "title": "「熊切あさ美のレトロぶらり旅」#1【銚子電気鉄道　観音駅】“名前のない”喫茶店で絶品レアチーズケーキを堪能／飯沼観音で寝転んで見上げる天井",
           "seconds": 271
         },
         {
@@ -889,7 +869,7 @@
           "seconds": 252
         }
       ],
-      "checked": "2026-12-16T06:38:31.030Z"
+      "checked": "2026-12-16T17:39:24.117Z"
     },
     {
       "number": 15,
@@ -1244,7 +1224,7 @@
           "seconds": 1515
         }
       ],
-      "checked": "2026-12-16T06:38:34.815Z"
+      "checked": "2026-12-16T17:39:25.211Z"
     },
     {
       "number": 16,
