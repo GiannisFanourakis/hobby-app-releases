@@ -25,7 +25,7 @@ $('back').onclick=()=>runControl('back');
 $('volumeUp').onclick=()=>runControl('volumeUp');
 $('volumeDown').onclick=()=>runControl('volumeDown');
 $('info').onclick=()=>runControl('info');
-function handleKey(e){if(e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||e.isComposing||e.target?.closest?.('input,textarea,select,[contenteditable=true]'))return;const key=e.key,k=key.toLowerCase();if(e.repeat&&!['AudioVolumeUp','AudioVolumeDown','+','=','-','ArrowUp','ArrowDown','ChannelUp','ChannelDown','PageUp','PageDown'].includes(key))return;
+function handleKey(e){if(e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||e.isComposing||e.target?.closest?.('input,textarea,select,[contenteditable=true]'))return;if(document.querySelector('#publicPairDialog[open]'))return;const key=e.key,k=key.toLowerCase();if(e.repeat&&!['AudioVolumeUp','AudioVolumeDown','+','=','-','ArrowUp','ArrowDown','ChannelUp','ChannelDown','PageUp','PageDown'].includes(key))return;
  const fire=(action,value)=>{e.preventDefault();runControl(action,value);};
  if(['Power','Standby'].includes(key)||k==='p'){fire('power');return;}
  if($('settingsDialog').open)return;
@@ -59,12 +59,12 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
  const wake=document.createElement('div');wake.id='cursorWake';wake.setAttribute('aria-hidden','true');wake.hidden=true;
  $('screen').append(wake);
  let idleTimer;
- function hide(){if(!$('controls').hidden||$('guide').open||$('settingsDialog').open){schedule();return;}if(document.hasFocus()&&document.activeElement instanceof HTMLIFrameElement){document.body.tabIndex=-1;document.body.focus({preventScroll:true});}root.classList.add('cursor-idle');wake.hidden=false;}
+ function hide(){if(!$('controls').hidden||document.querySelector('dialog[open]')){schedule();return;}if(document.hasFocus()&&document.activeElement instanceof HTMLIFrameElement){document.body.tabIndex=-1;document.body.focus({preventScroll:true});}root.classList.add('cursor-idle');wake.hidden=false;}
  function schedule(){clearTimeout(idleTimer);idleTimer=setTimeout(hide,2000);}
  function activity(){root.classList.remove('cursor-idle');wake.hidden=true;schedule();}
  for(const event of ['pointermove','pointerdown','wheel'])document.addEventListener(event,activity,{capture:true,passive:true});
- document.addEventListener('keydown',()=>{if(!$('guide').open&&!$('settingsDialog').open&&$('controls').hidden)hide();else activity();},true);
- for(const id of ['controls','guide','settingsDialog'])new MutationObserver(()=>{if(!$('controls').hidden||$('guide').open||$('settingsDialog').open)activity();else schedule();}).observe($(id),{attributes:true,attributeFilter:['hidden','open']});
+ document.addEventListener('keydown',()=>{if(!document.querySelector('dialog[open]')&&$('controls').hidden)hide();else activity();},true);
+ new MutationObserver(records=>{if(!records.some(r=>r.target.id==='controls'||r.target instanceof HTMLDialogElement))return;if(!$('controls').hidden||document.querySelector('dialog[open]'))activity();else schedule();}).observe($('tv'),{subtree:true,attributes:true,attributeFilter:['hidden','open']});
  schedule();
 })();
 /* Public viewer pairing: direct LAN access with explicit browser permission, no cloud relay. */
@@ -84,7 +84,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
  function message(s,digits=''){status.textContent=s;code.textContent=digits;}
  function reset(){token='';ack=0;paired=false;pendingUntil=0;persist();button.textContent=words.title;}
  async function call(route,data,key=''){const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);try{const r=await fetch(base+route,{method:'POST',headers:{'Content-Type':'application/json','X-Konandai-Token':key},body:JSON.stringify(data),mode:'cors',credentials:'omit',redirect:'error',cache:'no-store',targetAddressSpace:'local',signal:c.signal});return r;}finally{clearTimeout(t)}}
- button.onclick=()=>{if(!$('controls').hidden){$('controls').hidden=true;$('menuToggle').setAttribute('aria-expanded','false');}if(!dialog.open)dialog.showModal();if(paired)message(words.connected);};
+ button.onclick=()=>{if(!$('controls').hidden){$('controls').hidden=true;$('menuToggle').setAttribute('aria-expanded','false');}if(!dialog.open)dialog.showModal();input.focus();if(paired)message(words.connected);};
  close.onclick=()=>dialog.close();
  fallback.onclick=()=>{const dest=parse(input.value);if(!dest){message(words.invalid);return;}location.assign(dest+'/');};
  go.onclick=async()=>{if(busy)return;const dest=parse(input.value);if(!dest){message(words.invalid);return;}busy=true;go.disabled=true;reset();base=dest;message(words.connecting);try{const r=await call('/local/pair',{});if(!r.ok)throw Error('pair');const p=await r.json();if(!/^[a-f0-9]{48}$/.test(p.token)||!/^\d{4}$/.test(p.code))throw Error('pair');token=p.token;pendingUntil=Date.now()+60000;persist();message(words.waiting,p.code);}catch{reset();message(words.failed);}finally{busy=false;go.disabled=false;}};
