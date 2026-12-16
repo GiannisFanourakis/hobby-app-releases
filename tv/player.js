@@ -95,3 +95,31 @@ document.addEventListener('visibilitychange',()=>{lastPosition=null;stalledSince
 function clock(){$('clock').textContent=new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())+' JST';}clock();setInterval(clock,30000);
 
 (async()=>{try{catalog=await loadCatalog(true);renderChannels();$('mute').textContent=muted?'消音解除':'消音';if(restoreStandby){tune(selected,false);power();}else tune(selected,true);}catch{showStart('チャンネル情報を読み込めません。ページを再読み込みしてください。');$('watch').hidden=true;}})();
+
+// Screen wake lock: keep the visible TV appliance awake, including virtual standby.
+// The OS may revoke a lock; retry only while the page is visible.
+(()=>{
+ if(!navigator.wakeLock||typeof navigator.wakeLock.request!=='function')return;
+ let lock=null,pending=false,shown=true,retry=null,epoch=0;
+ const visible=()=>shown&&document.visibilityState==='visible';
+ const clear=()=>{if(retry!==null){clearTimeout(retry);retry=null;}};
+ function schedule(){if(!visible()||retry!==null||pending||lock)return;retry=setTimeout(()=>{retry=null;acquire();},15000);}
+ function release(){epoch++;clear();const old=lock;lock=null;if(old)old.release().catch(()=>{});}
+ async function acquire(){
+  if(!visible()||pending||lock)return;
+  clear();pending=true;const ticket=epoch;
+  try{
+   const next=await navigator.wakeLock.request('screen');
+   if(!visible()||ticket!==epoch){await next.release().catch(()=>{});return;}
+   if(next.released)return;
+   lock=next;
+   next.addEventListener('release',()=>{if(lock!==next)return;lock=null;schedule();},{once:true});
+  }catch{}finally{pending=false;if(visible()&&!lock)schedule();}
+ }
+ document.addEventListener('visibilitychange',()=>{if(visible())acquire();else release();});
+ window.addEventListener('pagehide',()=>{shown=false;release();});
+ window.addEventListener('pageshow',()=>{shown=true;acquire();});
+ document.addEventListener('pointerdown',()=>{if(!lock)acquire();},{passive:true});
+ acquire();
+})();
+// End screen wake lock.
