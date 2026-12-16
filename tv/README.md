@@ -1,9 +1,15 @@
-# Konandai TV browser pilot
+# Konandai Web TV
 
-Independent HTTPS player with all 16 existing channel slots and the official public video IDs/catalogues. No media proxy, API secrets, device credentials or pairing material. Live channel metadata comes from official channel /live pages; recordings are clearly labelled as recordings, not original satellite broadcasts. Playback is subject to broadcaster availability and embedding restrictions. GitHub Pages serves the UI, not the video.
+One shared 16-channel browser player, public GitHub Pages site, standalone Acer host and phone-hosted local browser viewer. Video is loaded from official sources, not relayed. Pairing adapters and native launchers remain host-owned and are not downloadable Web TV updates.
 
-The updater only reads public metadata and retains the last valid catalogue if a source cannot be resolved. Scheduled workflows can be delayed, disabled after inactivity, or blocked by broadcaster services. The viewer reads the public raw catalogue so it does not rely on a new Pages build for each bot commit. If a live stream expires, the official-source link and refresh button remain available; the refresh button does not itself run the discovery job.
+## Web TV releases
 
-Native HLS is preferred on Safari; HLS.js is the fallback for compatible browsers. YouTube uses the official IFrame player. Users may need to press play for each channel on iPad. iPad hardware volume remains under iPadOS control. Add to Home Screen from Safari. Internet is required.
+The canonical source is this directory. To publish a tested change, run node tv/publish-webtv.cjs with a new increasing integer release number. Commit the generated index.html, latest.json and releases/<number>/ together with the source changes, then push main. Never change a published snapshot. The release directory has byte-preserving Git attributes so checksum verification works across Windows and Linux.
 
-Android remote-to-iPad control is not part of this first playback pilot; the Acer receiver remains unchanged.
+The manifest describes exactly 11 allowlisted assets, each with its size and SHA-256 digest. Verify every published asset against the raw GitHub manifest after pushing. Release 1 was superseded by release 2 after fixing Git line-ending normalization; do not activate release 1.
+
+Local hosts check the single feed every 30 minutes while running. They stage and verify a complete new bundle, activate only after a connected screen reports standby with no outstanding commands or pairing requests, and accept it after healthy state acknowledgements. A failed trial rolls back to the last known-good bundle. Interrupted trials also roll back after a host restart. The Android Remote needs version 0.6.3 or later to update its hosted Web TV independently of the APK. The browser's local pairing session and the host's pairing records are not overwritten by bundle updates.
+
+The public HTTPS viewer checks for new immutable snapshots and moves to them in standby. It can verify snapshot hashes before navigation. Public browser tabs do not have a native rollback supervisor, so the existing site and previous immutable snapshots remain available if an updated public page has a problem. The public website alone has no LAN remote connection; use a paired local host for remote control.
+
+The channel-catalogue discovery workflow is separate from application releases. It refreshes official channel metadata and preserves the last usable catalogue; it does not publish new player versions. Playback remains subject to broadcaster availability, browser autoplay policies and embedding restrictions.

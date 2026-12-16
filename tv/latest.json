@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "minHost": 1,
   "files": [
     {
       "name": "index.html",
       "size": 5326,
-      "sha256": "ae2df6b7d62e220dfebad0feb00a3cdd73b8332fba6bfea123e20546ae86e831"
+      "sha256": "5d2f5d7e7331016287ed74d3ef63bc2a7ab43f59bf32a33c29f41fd7d54c4689"
     },
     {
       "name": "player.js",
@@ -55,8 +55,8 @@
     },
     {
       "name": "release-client.js",
-      "size": 1345,
-      "sha256": "55670cc9bd2f03cf8bbdf3e5f6aa2b80f222538eddfbe3250c6a68776957d15f"
+      "size": 2480,
+      "sha256": "7bf63f2cebb07e657548184a192589e5c6fcb0ec576b2665619c229d19e77e5c"
     }
   ]
 }
