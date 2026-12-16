@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "version": 1,
+  "minHost": 1,
+  "files": [
+    {
+      "name": "index.html",
+      "size": 5326,
+      "sha256": "dad792ddda2b94942252655a3e37e3c199242b5ed481b90e10c8349050e2673f"
+    },
+    {
+      "name": "player.js",
+      "size": 18077,
+      "sha256": "0fb0d0e1ce44661def7231499a9cc6bd7d70deaac6b931308db467910ec7486f"
+    },
+    {
+      "name": "appliance.js",
+      "size": 6955,
+      "sha256": "1485fc294a4e76cab64f902956481ccde29e0cfe138a31708824cf76719ab1b0"
+    },
+    {
+      "name": "style.css",
+      "size": 9829,
+      "sha256": "50c65e39c8f8b8de70444fc5f83d539918ffdf244d5714285c27774153b52a81"
+    },
+    {
+      "name": "channels.json",
+      "size": 42038,
+      "sha256": "9281188bedc2ea751179832fba7a190d6af386623e15029ce805aff6daa5e9ac"
+    },
+    {
+      "name": "hls.light.min.js",
+      "size": 619692,
+      "sha256": "a12e7ee1cd64a69dcdb314157e45dafcba705bfb0b1440b7935cb265d374423e"
+    },
+    {
+      "name": "LICENSE-hls.js.txt",
+      "size": 1338,
+      "sha256": "ca8773cf798c7ed997d4dd7c8e23c348699f8d5b7462636694cc14de6cda12db"
+    },
+    {
+      "name": "icon.png",
+      "size": 1784,
+      "sha256": "83c14996635efa4b9a6944be29fbbff6919e46ff056cac284749d773f86bf301"
+    },
+    {
+      "name": "icon.svg",
+      "size": 365,
+      "sha256": "d8470c21948d262f63b0e9aa31d60d5378fc1b921bc58eb0d0920e811e188539"
+    },
+    {
+      "name": "manifest.webmanifest",
+      "size": 410,
+      "sha256": "0713ccb085ad52430e9e9119774ce7b839a6f7bbd81de265f86d86e7c7ee9b23"
+    },
+    {
+      "name": "release-client.js",
+      "size": 1345,
+      "sha256": "55670cc9bd2f03cf8bbdf3e5f6aa2b80f222538eddfbe3250c6a68776957d15f"
+    }
+  ]
+}
