@@ -1,0 +1,2612 @@
+{
+  "checked": "2026-12-16T18:20:36.811Z",
+  "method": "Official YouTube iframe API in Edge headless, autoplay muted, state PLAYING and playback position >0.5s, verified duration within 10 seconds of source metadata, publisher matched. Initial playback check only, not full-length watch or device-specific guarantee.",
+  "discovered": 257,
+  "played": 255,
+  "failed": [
+    {
+      "channel": 9,
+      "id": "R8SU7xS6vqE",
+      "error": 150
+    },
+    {
+      "channel": 2,
+      "id": "kT4YuMjn0uw",
+      "error": 150
+    }
+  ],
+  "excluded": [
+    {
+      "id": "G9qBZ6NaMfY",
+      "reason": "modern or multi-audio content outside classic channel"
+    },
+    {
+      "id": "M9JO9Hyrzi4",
+      "reason": "modern or multi-audio content outside classic channel"
+    },
+    {
+      "id": "29ocRdyaNWo",
+      "reason": "promotional event"
+    }
+  ],
+  "added": [
+    {
+      "channel": 10,
+      "id": "qcQFkIJ2400",
+      "title": "The Ninja Vixens 2: Veil of Illusions | 1990 • Jidaigeki Special • Subtitles",
+      "seconds": 5471,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5380999523162842,
+      "verifiedDuration": 5471.161
+    },
+    {
+      "channel": 10,
+      "id": "tGKYgFKcag8",
+      "title": "SEVENTEEN NINJA | 1990 • Jidaigeki Special • Subtitles",
+      "seconds": 5680,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5562629046325683,
+      "verifiedDuration": 5680.041
+    },
+    {
+      "channel": 10,
+      "id": "0DfHPB2IpPo",
+      "title": "The Ninja Vixens 3: The Final Conspiracy | 1991 • Jidaigeki Special • Subtitles",
+      "seconds": 5486,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5033031487731934,
+      "verifiedDuration": 5486.141
+    },
+    {
+      "channel": 2,
+      "id": "srq52czWLKU",
+      "title": "Hayato is Coming Full Episode 1-3 | 24/7 SAMURAI-SHINOBI | English Sub",
+      "seconds": 8346,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5065599542236328,
+      "verifiedDuration": 8346.281
+    },
+    {
+      "channel": 10,
+      "id": "AvsrRqrxLtw",
+      "title": "The Ninja Vixens: The Kagero Squad (Full Movie) |  ENG SUB",
+      "seconds": 5661,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5066630343322753,
+      "verifiedDuration": 5661.101
+    },
+    {
+      "channel": 2,
+      "id": "2s2httS92tk",
+      "title": "The Samurai's Justice Full Episode 4 | SAMURAI VS NINJA | English Sub",
+      "seconds": 2881,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5056630038146972,
+      "verifiedDuration": 2881.141
+    },
+    {
+      "channel": 2,
+      "id": "p6jSCId9YlM",
+      "title": "The Samurai's Justice Full Episode 1 | SAMURAI VS NINJA | English Sub",
+      "seconds": 2879,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5031910991821289,
+      "verifiedDuration": 2879.101
+    },
+    {
+      "channel": 2,
+      "id": "mqnH2SQ2CM0",
+      "title": "Wandering Wolf: Ryu The Branded Cross | Full Episode 1-5 | English Subtitle",
+      "seconds": 14195,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5084488168945313,
+      "verifiedDuration": 14194.661
+    },
+    {
+      "channel": 2,
+      "id": "EeQKN4mP6C4",
+      "title": "The Veteran Trio Full Episode 1-5 | English Sub",
+      "seconds": 13436,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5062699599456787,
+      "verifiedDuration": 13435.881
+    },
+    {
+      "channel": 2,
+      "id": "ARlMzXyPETI",
+      "title": "SAMURAI COURIER | Full Episode 1-4 | English Subtitle",
+      "seconds": 11401,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5037619656677246,
+      "verifiedDuration": 11400.821
+    },
+    {
+      "channel": 10,
+      "id": "qKL9rvBlgsM",
+      "title": "NINJA KILLER | 2008 • Censored • Subtitles",
+      "seconds": 4944,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5086528989105225,
+      "verifiedDuration": 4943.541
+    },
+    {
+      "channel": 2,
+      "id": "bggfZC04BcI",
+      "title": "Bloody Account of The Shogun's Guard | Full Episode 1-3 | English Subtitle",
+      "seconds": 11109,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5032440247955322,
+      "verifiedDuration": 11108.661
+    },
+    {
+      "channel": 2,
+      "id": "zBaH9ljSKsQ",
+      "title": "ZANKURO: Samurai Action with a Playboy Twist | Full Episode 1-3 (Eng Sub)",
+      "seconds": 9841,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5076401583099366,
+      "verifiedDuration": 9841.141
+    },
+    {
+      "channel": 2,
+      "id": "O2li_ZBqEO8",
+      "title": "ZANKURO Season 2: Samurai Action with a Playboy Twist | Full Episode 1-3 (Eng Sub)",
+      "seconds": 9797,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5081308607635497,
+      "verifiedDuration": 9797.181
+    },
+    {
+      "channel": 2,
+      "id": "_wLpek5XJ70",
+      "title": "Warlord of the Underworld (FULL MOVIE) | ENG SUB",
+      "seconds": 8721,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5081529103546143,
+      "verifiedDuration": 8721.041
+    },
+    {
+      "channel": 2,
+      "id": "ryFEc2Gx2Ys",
+      "title": "Unified Shadows Season 1 | Full Episode 1-3 | ENG SUB",
+      "seconds": 8510,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5073208588562012,
+      "verifiedDuration": 8509.781
+    },
+    {
+      "channel": 2,
+      "id": "fBFciVaPqkg",
+      "title": "Unified Shadows Season 2 | Full Episode 1-3 | ENG SUB",
+      "seconds": 8509,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5044290553131103,
+      "verifiedDuration": 8509.321
+    },
+    {
+      "channel": 2,
+      "id": "YVkeugYKn5w",
+      "title": "Four Beast Guardians 5: Scarecrow Hanbei's Lawless Journey | 1993 • Jidaigeki Special • Subtitles",
+      "seconds": 8471,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5064499618530274,
+      "verifiedDuration": 8471.171041666666
+    },
+    {
+      "channel": 2,
+      "id": "g0XuU-xHoJc",
+      "title": "ZANKURO Season 4 | Full Episode 1-3 (Eng Sub)",
+      "seconds": 9801,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5107001277923584,
+      "verifiedDuration": 9801.201
+    },
+    {
+      "channel": 2,
+      "id": "tcVQ5ouR8Uc",
+      "title": "Four Beast Guardians 4: Scarecrow Hanbei's Lone Journey | 1992 • Jidaigeki Special • Subtitles",
+      "seconds": 8466,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5069630591278076,
+      "verifiedDuration": 8466.082625
+    },
+    {
+      "channel": 2,
+      "id": "hplZCNBIbRM",
+      "title": "Four Beast Guardians: Duel at Hell's Fortress | 1990 • Jidaigeki Special • Subtitles",
+      "seconds": 8434,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5039379465942383,
+      "verifiedDuration": 8434.050625
+    },
+    {
+      "channel": 2,
+      "id": "d8S-2pOGkaE",
+      "title": "Four Beast Guardians 3: The Great Counterattack | 1991 • Jidaigeki Special • Subtitles",
+      "seconds": 8428,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5765119465942383,
+      "verifiedDuration": 8428.044625
+    },
+    {
+      "channel": 2,
+      "id": "ehk4Yfj1k5A",
+      "title": "Undercover Geisha  Full Episode 1-3 | English Subtitled",
+      "seconds": 8531,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5095909103546142,
+      "verifiedDuration": 8530.961
+    },
+    {
+      "channel": 2,
+      "id": "hx8rcdD805k",
+      "title": "Undercover Spy Asahina 2 | Full Episode 1-3 | English Sub",
+      "seconds": 8381,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5070830762939453,
+      "verifiedDuration": 8381.081
+    },
+    {
+      "channel": 2,
+      "id": "Hw4Rom1dgwY",
+      "title": "Four Beast Guardians 2: The Great Battle | 1990 • Jidaigeki Special • Subtitles",
+      "seconds": 8408,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5081761487731933,
+      "verifiedDuration": 8408.024625
+    },
+    {
+      "channel": 8,
+      "id": "qzPtwWssmF8",
+      "title": "[Guest] Interview with Newly Elected Zushi Mayor Takeshi Takano on His Future Municipal Administr...",
+      "seconds": 567,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5317879752044679,
+      "verifiedDuration": 567.361
+    },
+    {
+      "channel": 8,
+      "id": "JuG9dbp5Tso",
+      "title": "【食欲の秋】栃木県 荒廃した里山を救う茂木町のユズ【News Linkオンライン】",
+      "seconds": 462,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5052860667572021,
+      "verifiedDuration": 462.041
+    },
+    {
+      "channel": 2,
+      "id": "xdw65pKbZTw",
+      "title": "Please Hire Me! Full Episode 1-3 | English Sub",
+      "seconds": 8388,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5047497863769531,
+      "verifiedDuration": 8388.081
+    },
+    {
+      "channel": 8,
+      "id": "cW8Vhf0r-74",
+      "title": "[Guest] Interview with Mayor Kuniko Murata on Her 4th Term Following the Ninomiya Mayoral Electio...",
+      "seconds": 571,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5042218588562012,
+      "verifiedDuration": 570.821
+    },
+    {
+      "channel": 8,
+      "id": "hKctqkssLNo",
+      "title": "【食欲の秋】埼玉県 起源は100年以上前！ 行田市のご当地グルメ「ゼリーフライ」【News Linkオンライン】",
+      "seconds": 438,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5065049523162841,
+      "verifiedDuration": 438.321
+    },
+    {
+      "channel": 8,
+      "id": "i1NZ_5w9QiU",
+      "title": "105th All Japan High School Soccer Tournament Prefectural Final: Toin Gakuen vs. Nichidai Fujisaw...",
+      "seconds": 186,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.506063942779541,
+      "verifiedDuration": 185.721
+    },
+    {
+      "channel": 8,
+      "id": "WsuXMmVFcyw",
+      "title": "【食欲の秋】千葉県 発酵王国・米どころ多古町でぬか漬け作り【News Linkオンライン】",
+      "seconds": 471,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5053647959136962,
+      "verifiedDuration": 471.281
+    },
+    {
+      "channel": 8,
+      "id": "XsmxlVV8My8",
+      "title": "106th National High School Rugby Tournament Prefectural Final: Who Will Claim the Single Ticket t...",
+      "seconds": 174,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5083379351501465,
+      "verifiedDuration": 173.901
+    },
+    {
+      "channel": 8,
+      "id": "koJkr9aGAds",
+      "title": "[Autumn Appetite] The Savory Flavor Cultivated in a Kanagawa Castle Town: \"Odawara Oden\" [News Li...",
+      "seconds": 495,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5061070057220459,
+      "verifiedDuration": 494.641
+    },
+    {
+      "channel": 8,
+      "id": "0dXmhalCLGk",
+      "title": "[Autumn Appetites] Gunma Prefecture: The Secret Mushroom Kingdom! Rare Dishes Featuring Local Bra...",
+      "seconds": 466,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.50693695803833,
+      "verifiedDuration": 466.421
+    },
+    {
+      "channel": 8,
+      "id": "gB5cfL-VdF0",
+      "title": "7 Years Later, Over 1,800 Homes Flooded: Tama River Lawsuit Concludes – Plaintiffs Seek Accountab...",
+      "seconds": 694,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5150590076293946,
+      "verifiedDuration": 694.281
+    },
+    {
+      "channel": 8,
+      "id": "cT-NMQVl9c8",
+      "title": "Kubo Tenki's Weather LINK November 2026 \"Autumn Leaves\" [News Link Online]",
+      "seconds": 172,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5042668893737793,
+      "verifiedDuration": 171.501
+    },
+    {
+      "channel": 9,
+      "id": "am_hhvPRAEk",
+      "title": "素浪人月影兵庫（第1シリーズ）　第02話[公式]",
+      "seconds": 2871,
+      "source": "https://www.youtube.com/@toei_jidaigeki/videos",
+      "publisher": "東映時代劇YouTube",
+      "position": 0.5045850190734864,
+      "verifiedDuration": 2871.461
+    },
+    {
+      "channel": 14,
+      "id": "zmYq9NFihiU",
+      "title": "\"Aiming for Zero Cavities: Dedicating Efforts to Xylitol Awareness.\" What is the History and Habi...",
+      "seconds": 1330,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.5081670038146973,
+      "verifiedDuration": 1330
+    },
+    {
+      "channel": 8,
+      "id": "2d2K44t7o9Y",
+      "title": "[Today’s! KANAGAWA Big Discovery] Kanagawa Prefecture's 6th Roadside Station: Matsuda Town - Yado...",
+      "seconds": 398,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5044491258850098,
+      "verifiedDuration": 397.681
+    },
+    {
+      "channel": 9,
+      "id": "8clEVfjP7Y0",
+      "title": "【ENGLISH SUB】The Yoshimune Cronicle: Abarenbo Shogun (Episode 2)",
+      "seconds": 2789,
+      "source": "https://www.youtube.com/@toei_jidaigeki/videos",
+      "publisher": "東映時代劇YouTube",
+      "position": 0.5034350762939452,
+      "verifiedDuration": 2789.381
+    },
+    {
+      "channel": 9,
+      "id": "aJhmV_Bdne4",
+      "title": "【ENGLISH SUB】The Yoshimune Cronicle: Abarenbo Shogun (Episode 1)",
+      "seconds": 2792,
+      "source": "https://www.youtube.com/@toei_jidaigeki/videos",
+      "publisher": "東映時代劇YouTube",
+      "position": 0.5073350247955322,
+      "verifiedDuration": 2792.301
+    },
+    {
+      "channel": 14,
+      "id": "VvQ2VzgfCX8",
+      "title": "「週刊！腸からのお便り」#12　“腸活”が業務パフォーマンスを上げる！？集中力アップにつながった食材とは？／おなかの不調を軽減させる食材がある！？",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.5030599103546143,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 14,
+      "id": "a5nQVyN1o-w",
+      "title": "【旅マニアに聞く節約旅を楽しむ方法】「薬丸マネー塾」番外編！放送に入りきらなかったお得な節約旅行術を大公開！",
+      "seconds": 686,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.508513192642212,
+      "verifiedDuration": 685.761
+    },
+    {
+      "channel": 14,
+      "id": "oHsY-5PfdZI",
+      "title": "「週刊！腸からのお便り」#11　100歳まで生きる人に多い腸内細菌が判明！？1000種類以上いると推定される腸内細菌のヒミツ／お便りの気持ちが分かるプロジェクト！？",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.5068090114440917,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 14,
+      "id": "6QIa0WKWdSU",
+      "title": "「週刊！腸からのお便り」#9　あのベストセラー『うんこドリル』は脳を活性化する！？／動物の排便時間は平均12秒！なぜ早い納得の理由を紹介！",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.558614813079834,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 14,
+      "id": "SYD_Lx6TGso",
+      "title": "「週刊！腸からのお便り」#10　正しい排便のフォームは“考える人”の姿勢！？／コーヒーを飲むと増える腸内細菌がある！？飲まない人に比べ6～8倍も腸内細菌が多い？",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.5110831316070557,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 15,
+      "id": "EdXWHE3ZTTI",
+      "title": "トップの源流  #180",
+      "seconds": 1520,
+      "source": "https://www.youtube.com/@BSAsahi/videos",
+      "publisher": "BSAsahi",
+      "position": 0.5059121392364502,
+      "verifiedDuration": 1520.021
+    },
+    {
+      "channel": 15,
+      "id": "kZ9MGsTeATg",
+      "title": "トップの源流  #181",
+      "seconds": 1520,
+      "source": "https://www.youtube.com/@BSAsahi/videos",
+      "publisher": "BSAsahi",
+      "position": 0.5021960171661377,
+      "verifiedDuration": 1520.021
+    },
+    {
+      "channel": 16,
+      "id": "8w1_5t_jugM",
+      "title": "Chiyoda Ward Considers 50,000 Yen Fine and Public Naming for \"Illegal Solicitation\"—The Reality o...",
+      "seconds": 258,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.504736870300293,
+      "verifiedDuration": 257.661
+    },
+    {
+      "channel": 16,
+      "id": "gYlsG8c4z0w",
+      "title": "Wolf Briefly Escapes at Tama Zoological Park: Despite New Measures, It Happens Again Following La...",
+      "seconds": 120,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5046069446868897,
+      "verifiedDuration": 119.581
+    },
+    {
+      "channel": 15,
+      "id": "NCk2CvJ53Ig",
+      "title": "The Fate of Keeping a Diary | Nikkiya Tsukihi: A \"Diary-Loving Clerk's\" Favorite Selections",
+      "seconds": 241,
+      "source": "https://www.youtube.com/channel/UCQ7n0a3oNWimyA0bJhitX8w/videos",
+      "publisher": "旅する日記",
+      "position": 0.5084030686645508,
+      "verifiedDuration": 241.101
+    },
+    {
+      "channel": 15,
+      "id": "UhOg9_ZSLgM",
+      "title": "【Fresh Faces #515】菅本香菜（旅するおむすび屋）",
+      "seconds": 180,
+      "source": "https://www.youtube.com/channel/UCzo6bfsIf9Oo3P9_xLFJaNA/videos",
+      "publisher": "Fresh Faces 〜アタラシイヒト〜BS朝日",
+      "position": 0.5403910629425048,
+      "verifiedDuration": 180.061
+    },
+    {
+      "channel": 16,
+      "id": "yyGfl05uG04",
+      "title": "Food Tax Cut Bill Passes in Rare 47-Year Upset; Famous Supermarket CEO Says \"There Are Parts I Ca...",
+      "seconds": 176,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5030629904632569,
+      "verifiedDuration": 176.381
+    },
+    {
+      "channel": 16,
+      "id": "DRu_-lPbp7M",
+      "title": "With Christmas just around the corner, chicken specialty shops are in trouble due to soaring chic...",
+      "seconds": 275,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5058041888275147,
+      "verifiedDuration": 274.761
+    },
+    {
+      "channel": 16,
+      "id": "smTa__jbNR0",
+      "title": "One Year Since the Start of \"Non-Invasive Breast Cancer Treatment\": Less Physical Burden, But Sti...",
+      "seconds": 282,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5077079027252197,
+      "verifiedDuration": 282.321
+    },
+    {
+      "channel": 16,
+      "id": "riVyBy-nw00",
+      "title": "Governor Koike’s Press Conference Erupts Over \"Anti-Japanese Films\" Remarks Following Bakurocho S...",
+      "seconds": 147,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.503547984741211,
+      "verifiedDuration": 147.321
+    },
+    {
+      "channel": 16,
+      "id": "6RC3dYGlxJU",
+      "title": "Tokyo Governor Koike once again fiercely refutes calls for \"correcting tax inequality,\" expressin...",
+      "seconds": 150,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5060879828338622,
+      "verifiedDuration": 149.661
+    },
+    {
+      "channel": 16,
+      "id": "Nvh9oz2WMdM",
+      "title": "What is the “2027 Fluorescent Lamp Phase-out” and How to Switch to LED? [Household Budget Lab]",
+      "seconds": 215,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5080771640319824,
+      "verifiedDuration": 215.061
+    },
+    {
+      "channel": 2,
+      "id": "2brI2qw1Gwk",
+      "title": "Hachobori Seven Full Episode 1-3 | English Sub",
+      "seconds": 8066,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.519883072479248,
+      "verifiedDuration": 8066
+    },
+    {
+      "channel": 2,
+      "id": "RzeXCWi03Z4",
+      "title": "FURIN KAZAN | 2006 • Full Movie • Subtitles",
+      "seconds": 7172,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5075311010894775,
+      "verifiedDuration": 7172.021
+    },
+    {
+      "channel": 2,
+      "id": "Cg4LkLAl-0o",
+      "title": "Undercover Spy Asahina Full Episode 1~3 | English Sub",
+      "seconds": 8381,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5285460705718994,
+      "verifiedDuration": 8381.021
+    },
+    {
+      "channel": 2,
+      "id": "L13p_6pUDaQ",
+      "title": "Magistrate Ooka Eichizen Season 2 | Full Episode 1-3 | English Subtitle",
+      "seconds": 8184,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5380630171661377,
+      "verifiedDuration": 8183.501
+    },
+    {
+      "channel": 2,
+      "id": "A66irkIGD3g",
+      "title": "Nohime: The Samurai Bride (Full Movie) | ENG SUB",
+      "seconds": 7157,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5737409389648438,
+      "verifiedDuration": 7157.021
+    },
+    {
+      "channel": 2,
+      "id": "VZw7Vtrmp5I",
+      "title": "The Priest of Darkness - Kochiyama Soshun Full Episode 1-3 | English Sub",
+      "seconds": 8372,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.585142994277954,
+      "verifiedDuration": 8372.061
+    },
+    {
+      "channel": 2,
+      "id": "78SxLDF4UWw",
+      "title": "The Yagyu Code 3: Conspiracy in Kyoto (Full Movie) | English Sub",
+      "seconds": 7011,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.503710927520752,
+      "verifiedDuration": 7010.981
+    },
+    {
+      "channel": 10,
+      "id": "IpqSTnpFxME",
+      "title": "Tattooed Kin-san vs Miss Ninja Thief Ⅱ Full Episode 3 | English Sub",
+      "seconds": 2734,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5663340801086425,
+      "verifiedDuration": 2733.881
+    },
+    {
+      "channel": 2,
+      "id": "pkeyt9bN8VM",
+      "title": "Nohime 2: The Samurai Bride (Full Movie) | ENG SUB",
+      "seconds": 6420,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5073029828338623,
+      "verifiedDuration": 6420.001
+    },
+    {
+      "channel": 2,
+      "id": "nrMcGJ0ZZL8",
+      "title": "The Yagyu Conspiracy (Full Movie) | English Sub",
+      "seconds": 6786,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.6190230476837157,
+      "verifiedDuration": 6786.101
+    },
+    {
+      "channel": 10,
+      "id": "Bqbw73qOWxs",
+      "title": "Tattooed Kin-san vs Miss Ninja Thief Ⅱ Full Episode 4 | English Sub",
+      "seconds": 2734,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5093179065399169,
+      "verifiedDuration": 2733.881
+    },
+    {
+      "channel": 2,
+      "id": "beJCn8uMAcs",
+      "title": "EPIC SAMURAI DRAMA: A Samurai's Sorrow (Full Episode 1-3) | EN SUB",
+      "seconds": 8375,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5226689752044678,
+      "verifiedDuration": 8375.061
+    },
+    {
+      "channel": 2,
+      "id": "HWhbgqH5ymk",
+      "title": "SAMURAI DETECTIVE ONIHEI S2:E1 • One Last Wish | MULTI-SUB",
+      "seconds": 3835,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5122270343322755,
+      "verifiedDuration": 3835.101
+    },
+    {
+      "channel": 2,
+      "id": "o7Oy8KR8bXw",
+      "title": "The Edo Murders: Sashichi’s First Case (Full Movie) | English Subtitle",
+      "seconds": 5740,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5045620133514404,
+      "verifiedDuration": 5740.081
+    },
+    {
+      "channel": 2,
+      "id": "Ug1IlCyeMd4",
+      "title": "Sanada Yukimura: The Man Shogun Ieyasu Feared Most | Full Episode 1-3",
+      "seconds": 8201,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5118599027252198,
+      "verifiedDuration": 8200.984458333332
+    },
+    {
+      "channel": 2,
+      "id": "lgdNJeEEJQ4",
+      "title": "PINWHEEL HAMAKICHI'S SPELL | Full Episode 1-2 | English Subtitle",
+      "seconds": 6999,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5311449141693115,
+      "verifiedDuration": 6999.101
+    },
+    {
+      "channel": 2,
+      "id": "M30iboTrdyM",
+      "title": "The Samurai's Justice Full Episode 3 | SAMURAI VS NINJA | English Sub",
+      "seconds": 2877,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.6340700057220459,
+      "verifiedDuration": 2877.081
+    },
+    {
+      "channel": 2,
+      "id": "WMJeZtJ85P0",
+      "title": "Masked Blade #44 • Compassion of a Kunoichi | MULTI-SUB",
+      "seconds": 2806,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5811588989105225,
+      "verifiedDuration": 2806
+    },
+    {
+      "channel": 2,
+      "id": "GejlR01ynlY",
+      "title": "Masked Blade #45 • Newspaper Report | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5207329866485595,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "rdxQtDaXqzs",
+      "title": "SAMURAI DETECTIVE ONIHEI S2:E2 • White Plum Allure | 2025 • Jidaigeki • Subtitles",
+      "seconds": 3426,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5385118435974121,
+      "verifiedDuration": 3426.081
+    },
+    {
+      "channel": 2,
+      "id": "DklxPX8XD1Y",
+      "title": "SAMURAI DETECTIVE ONIHEI S2:E3 • Two Righteous Swords | 2026 • Jidaigeki • Subtitles",
+      "seconds": 3682,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5089159084472656,
+      "verifiedDuration": 3682.081
+    },
+    {
+      "channel": 2,
+      "id": "ruo4TeCK5LA",
+      "title": "The Edo Murders: Sasachi's First Case (Full Movie) | English Subtitle",
+      "seconds": 5598,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5733488664855957,
+      "verifiedDuration": 5598.081
+    },
+    {
+      "channel": 2,
+      "id": "F3_d6RiQXXo",
+      "title": "Masked Blade #43 • Takubei's Lullaby | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5830691029968262,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "tIcRQQOirtY",
+      "title": "Masked Blade #41 • My Land Is Calling Me | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5070218569488525,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "k4Vm-ERiInQ",
+      "title": "Masked Blade #37 • The Mischievous Little Bird | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5106710877380372,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "Gb-tgS3Ii_A",
+      "title": "The Samurai's Justice Full Episode 2 | SAMURAI VS NINJA | English Sub",
+      "seconds": 2876,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.545425969482422,
+      "verifiedDuration": 2876.081
+    },
+    {
+      "channel": 2,
+      "id": "Rx_TqWH6hWQ",
+      "title": "Masked Blade #35 • The Samurai Newspaper | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5043870400543213,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "X4x4UNVGjs8",
+      "title": "Masked Blade #34 • The Star That Will Shine in Sado | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5340798626708985,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "uPe0ggVVTDE",
+      "title": "Masked Blade #38 • The Fuma Clan Conspiracy | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5460219465942383,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "tnj48mBSfnk",
+      "title": "Masked Blade #39 • The Criminal Hatamoto | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5020491964569092,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "cvJPilM-GAc",
+      "title": "Masked Blade #42 • Lament in Edo | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5164110343322754,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "cn-0-xBhRjI",
+      "title": "Masked Blade #40 • Nostalgia | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5040318664855957,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "NSheEtpDy0E",
+      "title": "Masked Blade #36 • The Strange Story of the Crimson Camellia | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5061940076293945,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "30-emSO1wbU",
+      "title": "Masked Blade #29 • The Yellow Crow | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5043438092651367,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "cMK-Nj5VWBs",
+      "title": "Masked Blade #32 • Choshichiro Gets Captured | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5871669217987061,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "B6-oiPRMCs4",
+      "title": "Masked Blade #27 • Vengeful Flower Dancing in the Wind | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5410770591278076,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "w__fpuiErZg",
+      "title": "Masked Blade #28 • End of Darkness in the Moonlit Night | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5545070133514405,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "j03SBJ-WtLk",
+      "title": "Masked Blade #25 • The Melody of Solitude | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5094028092651367,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "VdpNmd6WARc",
+      "title": "Masked Blade #33 • Shadows | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5025619542236328,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "lpHDs3rJbmw",
+      "title": "Masked Blade #31 • The Flower that Blooms in the Shadow | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5322961125335693,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "pqqaW1fVmUs",
+      "title": "Masked Blade #30 • The Compassion of the Swordsman | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5074719961853027,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "t3epJ4tAkHg",
+      "title": "Masked Blade #22 • The Harassed Princess | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5030190362396241,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "dJuFMQZvFuA",
+      "title": "Masked Blade #23 • The Song of Dawn | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5888929980926514,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "aFSq3ugZ6BM",
+      "title": "Masked Blade #26 • The Day Uheiji Will Be Beheaded | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.545881979019165,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "nxXpfYB34eU",
+      "title": "Masked Blade #20 • The Strange Story of the Refuge Temple | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.6013931201629639,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "zYcDSShBBPY",
+      "title": "Masked Blade #21 • Longing for Motherly Love | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5451577997283936,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "inh4LOzjUY8",
+      "title": "Masked Blade #24 • The Snapper Offering | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.516457979019165,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "9vFUNe_x-PE",
+      "title": "Masked Blade #19 • Apology for The Betrayal | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5052959732971192,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "mko5qH-I9rE",
+      "title": "Masked Blade #15 • Come in, Kotaro | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5024131697540284,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "JeCRkaRgKMU",
+      "title": "Masked Blade #10 • An Elegant Temari Story | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5024691106262207,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "qbfNMpspuQA",
+      "title": "Masked Blade #14 • Unusual Stories of the Ryukyu Envoys | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5492788626708984,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "9cfBGCRHGNw",
+      "title": "Masked Blade #13 • An Elegant Love for a Maiden | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5057299256134034,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "9Vxn-cXjILo",
+      "title": "Masked Blade #18 • Friendship, The Dance of Snow | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5076070076293946,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "yyluGzdLUGU",
+      "title": "Masked Blade #12 • The Elegant Scandal of the Snake Woman | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5080050247955322,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "5X6VPE95vbE",
+      "title": "Masked Blade #16 • Certificate of Vengeance | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5062209389648438,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "vHwYhGq1imU",
+      "title": "Masked Blade #2 • The Distinguished Event of the Falcon Presentation | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5064109332427978,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "Tj8-1IJZAe8",
+      "title": "Masked Blade #1 • The Double-Sided Notebook | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5080051029968262,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "0_HLMygBonc",
+      "title": "Masked Blade #6 • An Elegant Play About Revenge | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5028970286102294,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "ALUpvfX2ycI",
+      "title": "Masked Blade #4 • The Elegant Ronin's Poetic Song | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5375360114440918,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "_D2oFmijJRw",
+      "title": "Masked Blade #9 • The Elegant Ruffian Hunt | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5597270534057617,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "MY9DMWEwxb8",
+      "title": "Masked Blade #5 • An Exquisite Midarebayashi | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5080599446868896,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "sFt3CgzYQdM",
+      "title": "Masked Blade #11 • The Elegant Destruction of the Ukyo-e | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5090470572204591,
+      "verifiedDuration": 2804.701
+    },
+    {
+      "channel": 2,
+      "id": "AemxInP7RQ8",
+      "title": "Hayato is Coming Full Episode 5 | SAMURAI VS NINJA | English Sub",
+      "seconds": 2795,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5079349580383301,
+      "verifiedDuration": 2794.981
+    },
+    {
+      "channel": 2,
+      "id": "NkNvl2gkrBQ",
+      "title": "Masked Blade #3 • The Elegant Festival | MULTI-SUB",
+      "seconds": 2805,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.556543093460083,
+      "verifiedDuration": 2805.081
+    },
+    {
+      "channel": 2,
+      "id": "4-mx8GM2QdM",
+      "title": "Hayato is Coming Full Episode 4 | SAMURAI VS NINJA | English Sub",
+      "seconds": 2797,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5070600476837158,
+      "verifiedDuration": 2796.981
+    },
+    {
+      "channel": 2,
+      "id": "e2GTYQhwWSU",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 19 | ENG SUB",
+      "seconds": 2783,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.6049880762939452,
+      "verifiedDuration": 2783.061
+    },
+    {
+      "channel": 2,
+      "id": "CVVyhXLS3kU",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 24 | ENG SUB",
+      "seconds": 2782,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5045579694824218,
+      "verifiedDuration": 2782.041
+    },
+    {
+      "channel": 2,
+      "id": "C0GiKUTIjro",
+      "title": "Masked Blade #8 • The Elegant Transformation of the Emblem of the Three Leaves | MULTI-SUB",
+      "seconds": 2790,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.6393820553131103,
+      "verifiedDuration": 2790.061
+    },
+    {
+      "channel": 2,
+      "id": "2sk5_RG3XrQ",
+      "title": "Masked Blade #17 • The Wayward Bird | MULTI-SUB",
+      "seconds": 2794,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5618569713897705,
+      "verifiedDuration": 2794.061
+    },
+    {
+      "channel": 2,
+      "id": "WrBFKs2mggs",
+      "title": "Hayato is Coming Full Episode 3 | SAMURAI VS NINJA | English Sub",
+      "seconds": 2794,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5086308722076416,
+      "verifiedDuration": 2793.921
+    },
+    {
+      "channel": 2,
+      "id": "XuxdPcL13Zw",
+      "title": "Masked Blade #7 • The Elegant Song of Azuma | MULTI-SUB",
+      "seconds": 2790,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.508073927520752,
+      "verifiedDuration": 2790.061
+    },
+    {
+      "channel": 2,
+      "id": "-aFvplRs-cs",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 14 | ENG SUB",
+      "seconds": 2782,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5124978435974121,
+      "verifiedDuration": 2781.981
+    },
+    {
+      "channel": 2,
+      "id": "L2b5ZNVKXZg",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 20 | ENG SUB",
+      "seconds": 2782,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5261700839233399,
+      "verifiedDuration": 2782.041
+    },
+    {
+      "channel": 2,
+      "id": "aDIspI6-guQ",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 16 | ENG SUB",
+      "seconds": 2782,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5069750305175782,
+      "verifiedDuration": 2782.041
+    },
+    {
+      "channel": 2,
+      "id": "-CDDhSv8UdU",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 13 | ENG SUB",
+      "seconds": 2781,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.507409072479248,
+      "verifiedDuration": 2781.041
+    },
+    {
+      "channel": 2,
+      "id": "veVd1HTpNSI",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 15 | ENG SUB",
+      "seconds": 2776,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5035780801086426,
+      "verifiedDuration": 2776.021
+    },
+    {
+      "channel": 2,
+      "id": "yLlHXXQ2fU8",
+      "title": "Abarenbo Shogun Ⅱ EP130 • Benten-sama's Sweet Temptation! | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5991090648498535,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "5XhhtFst6bI",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 17 | ENG SUB",
+      "seconds": 2783,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.544057114440918,
+      "verifiedDuration": 2783.021
+    },
+    {
+      "channel": 2,
+      "id": "zp2PRcrHC2k",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 18 | ENG SUB",
+      "seconds": 2782,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5987869217987061,
+      "verifiedDuration": 2782.041
+    },
+    {
+      "channel": 2,
+      "id": "-LA5slaHyBk",
+      "title": "The Bored Samurai (1973) Full Episode 21 | ENG SUB",
+      "seconds": 2781,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.506430129699707,
+      "verifiedDuration": 2781.021
+    },
+    {
+      "channel": 2,
+      "id": "GajuXX1wWY0",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 22 | ENG SUB",
+      "seconds": 2779,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5495791125335694,
+      "verifiedDuration": 2779.021
+    },
+    {
+      "channel": 2,
+      "id": "dulz7xjQwpQ",
+      "title": "The Bored Samurai (1973) Season 1 Full Episode 23 | ENG SUB",
+      "seconds": 2777,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5111908931884765,
+      "verifiedDuration": 2777.021
+    },
+    {
+      "channel": 2,
+      "id": "wV0npPG43Lc",
+      "title": "Abarenbo Shogun Ⅱ EP126 • The Festival Music Invites Assassins! | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5049800400543213,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "iZZ-_btwibA",
+      "title": "Abarenbo Shogun Ⅱ EP129 • The Night Sky Ablaze! The Cursed Comet | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.502193108718872,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "xlqExwv6Ihs",
+      "title": "Abarenbo Shogun Ⅱ EP128 • A Presumptuous Husband Carrying a Demon on His Back! | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5050400076293946,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "6gNfiz5BwK4",
+      "title": "Abarenbo Shogun Ⅱ EP127 • A Man's Promise! The Roar of Kishu | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5052718912811279,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "Zj3aduH5m0c",
+      "title": "Abarenbo Shogun Ⅱ EP123 • The Beauty from the Southern Islands, A Dazzling Revenge! | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5270660782012939,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "kwTmfZ1s3jU",
+      "title": "Abarenbo Shogun Ⅱ EP120 • A Narrow Escape! The Beautiful Decoy | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5074179237060548,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "l0jSZnrgobY",
+      "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 118 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5090979713897705,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "s_Z9Yg2Hj1U",
+      "title": "Abarenbo Shogun Ⅱ EP125 • A sacred refuge for women… The merciless sanctuary! | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5497508970031738,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "7x2UyLxwAI0",
+      "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 124 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5418828226165772,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "J6BsU_pBKTU",
+      "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 117 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5051470247955323,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "8G2pyMunTYw",
+      "title": "Abarenbo Shogun Ⅱ EP122 • A Secret Vow of A Dream for 1,000 ryo | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.6063330667572022,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "nSnQEyGOevc",
+      "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 119 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5054301201629638,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "mGsqQUSQjsI",
+      "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 115 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.6145842250671387,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "-nsPXGxXScA",
+      "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 114 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5070781392364502,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "Av6GzATJZ2o",
+      "title": "Abarenbo Shogun Ⅱ Full Episode 110 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5077169561309814,
+      "verifiedDuration": 2760.00725
+    },
+    {
+      "channel": 2,
+      "id": "w66I3ujYXBg",
+      "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 112 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5032250095367432,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "eFXH-5Bbipk",
+      "title": "Abarenbo Shogun Ⅱ Full Episode 109 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5461411850128174,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "_iF57mkEp6U",
+      "title": "Abarenbo Shogun Ⅱ EP116 • Shuddering Terror! The Hot Spring Village Beauty | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5449368435974121,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "ipTJ4K8dMns",
+      "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 113 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5065150171661377,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "rVU0p8ASrWo",
+      "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 111 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5024769179840087,
+      "verifiedDuration": 2760.041
+    },
+    {
+      "channel": 2,
+      "id": "R43D18M-f8Y",
+      "title": "Abarenbo Shogun Ⅱ EP105 • A False Love and Revenge After Seven Years! | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5585880934600831,
+      "verifiedDuration": 2760.121
+    },
+    {
+      "channel": 2,
+      "id": "PAXw1w0Lpmw",
+      "title": "Abarenbo Shogun Ⅱ Full Episode 108 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5041529961853027,
+      "verifiedDuration": 2760.141
+    },
+    {
+      "channel": 2,
+      "id": "3HZioCTqbHk",
+      "title": "Abarenbo Shogun Ⅱ EP104 • Mother's Tragic Story of the Spider Woman! | ENG SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5023530534057616,
+      "verifiedDuration": 2760.121
+    },
+    {
+      "channel": 2,
+      "id": "knpdZyxKoCI",
+      "title": "Abarenbo Shogun Ⅱ Full Episode 107 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5062937901916504,
+      "verifiedDuration": 2760.121
+    },
+    {
+      "channel": 2,
+      "id": "xZFx2GYEHzU",
+      "title": "Abarenbo Shogun Ⅱ Full Episode 106 | English Sub",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5108970171661377,
+      "verifiedDuration": 2760.121
+    },
+    {
+      "channel": 2,
+      "id": "zz76OGqZkkA",
+      "title": "Abarenbo Shogun Ⅱ EP102 • The Fight of The Pledged Group | ENG SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5088969771118164,
+      "verifiedDuration": 2760.121
+    },
+    {
+      "channel": 2,
+      "id": "fTgbPa6SEHw",
+      "title": "Abarenbo Shogun Ⅱ EP103 • An Emergency! The Bride Candidates Assemble! | ENG SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5046269561309815,
+      "verifiedDuration": 2760.121
+    },
+    {
+      "channel": 2,
+      "id": "B0mufjEwixE",
+      "title": "Abarenbo Shogun Ⅱ EP101 • Love Lost in the Spring Breeze | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5042220381469726,
+      "verifiedDuration": 2760.121
+    },
+    {
+      "channel": 8,
+      "id": "A9TIVdtCGys",
+      "title": "Chunichi Dragons 3rd Round Pick: Ran Maejima's Journey to the Pros 4 Years After Joining Asia Uni...",
+      "seconds": 482,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5060661335144043,
+      "verifiedDuration": 482.381
+    },
+    {
+      "channel": 8,
+      "id": "UYFwHLuXXK0",
+      "title": "火星衛星探査機(MMX)打ち上げ「宇宙を感じられるまち」相模原市の盛り上がり【News Linkオンライン】",
+      "seconds": 289,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5076318626708984,
+      "verifiedDuration": 288.721
+    },
+    {
+      "channel": 8,
+      "id": "KfBjpNhLJAA",
+      "title": "【ふるさと、この一品】三浦市 三崎のねぎとろ / 厚木のジェラート GELATO808【News Linkオンライン】",
+      "seconds": 467,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5098421411437988,
+      "verifiedDuration": 467.161
+    },
+    {
+      "channel": 2,
+      "id": "L1RvqGLdfUw",
+      "title": "Abarenbo Shogun Ⅱ EP100 • Showdown in the Courthouse: Yoshimune vs. Echizen! | MULTI-SUB",
+      "seconds": 2760,
+      "source": "https://www.youtube.com/channel/UCJNSk5hzozaJemxahzRQGcw/videos",
+      "publisher": "SAMURAI VS NINJA",
+      "position": 0.5373721735687256,
+      "verifiedDuration": 2760.121
+    },
+    {
+      "channel": 8,
+      "id": "OtUO-97isRw",
+      "title": "Sagamihara Brothers Shine at the 49th NHK Cup All Japan Canoe Slalom Championships! [News Link On...",
+      "seconds": 235,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5041719008178711,
+      "verifiedDuration": 235.461
+    },
+    {
+      "channel": 8,
+      "id": "Nz3t5CaEcDo",
+      "title": "Kicking off on the 31st! The 3rd World Deaf Sevens Rugby Championship: Thoughts from Japan’s Kent...",
+      "seconds": 315,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.612242129699707,
+      "verifiedDuration": 315.221
+    },
+    {
+      "channel": 8,
+      "id": "HccX1KlLZfg",
+      "title": "【解説】10月からカスハラ対策が義務化 企業の取り組みは？【News Linkオンライン】",
+      "seconds": 559,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5049079179840088,
+      "verifiedDuration": 558.641
+    },
+    {
+      "channel": 8,
+      "id": "f-sjrw8E9uU",
+      "title": "[Guest] Interview with Newly Re-elected Nakai Town Mayor Yuji Tomura on Future Policy [News Link ...",
+      "seconds": 522,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.510459891281128,
+      "verifiedDuration": 522.401
+    },
+    {
+      "channel": 8,
+      "id": "RMNeN4mcUmc",
+      "title": "Beach Soccer JBSL Premier: Löwe Yokohama Crowned First-Ever Champions [News Link Online]",
+      "seconds": 166,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5020610553131104,
+      "verifiedDuration": 166.421
+    },
+    {
+      "channel": 8,
+      "id": "UMA_HiyBwsM",
+      "title": "Baystars advance to Japan Series for first time in 2 years; Hama-Sta public viewing erupts in joy",
+      "seconds": 125,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5069279675750733,
+      "verifiedDuration": 124.741
+    },
+    {
+      "channel": 8,
+      "id": "s-yT2ALsLag",
+      "title": "Draft Selection: Players with Ties to Kanagawa Prefecture Head to the Pro Leagues",
+      "seconds": 349,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5932510648498535,
+      "verifiedDuration": 349.241
+    },
+    {
+      "channel": 8,
+      "id": "WyYjwj8tu08",
+      "title": "Draft Selection: BayStars' Full List of Picks",
+      "seconds": 148,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.634196891281128,
+      "verifiedDuration": 147.501
+    },
+    {
+      "channel": 8,
+      "id": "OGahAXSQZk8",
+      "title": "New Yokohama Mayor Atsumi Harasawa Reports for First Day of Work: A New Administration Begins; Ba...",
+      "seconds": 585,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5055651525878906,
+      "verifiedDuration": 584.821
+    },
+    {
+      "channel": 8,
+      "id": "YTINxwPMyMQ",
+      "title": "おいしいそばを多くの人に “そばのまち秦野” 農家の取り組みに迫る【News Linkオンライン】",
+      "seconds": 504,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5040880705718994,
+      "verifiedDuration": 504.461
+    },
+    {
+      "channel": 8,
+      "id": "gCGjoZlLvzM",
+      "title": "葉山の海に海藻の森を取り戻す“藻場再生活動 ” ダイバーたちの思い【News Linkオンライン】",
+      "seconds": 491,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5285209027252198,
+      "verifiedDuration": 491.401
+    },
+    {
+      "channel": 8,
+      "id": "bdTNQW9zprc",
+      "title": "35 Years Since Kaori Nomura Went Missing: \"We’re Still Looking, Please Come Home\" — A Parents' Ne...",
+      "seconds": 659,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.504346979019165,
+      "verifiedDuration": 658.781
+    },
+    {
+      "channel": 8,
+      "id": "J-uienxdtxY",
+      "title": "Key Player for the Climax Series! An Interview with Yokohama DeNA BayStars Relief Pitcher Masumi ...",
+      "seconds": 335,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5399240400543213,
+      "verifiedDuration": 334.741
+    },
+    {
+      "channel": 8,
+      "id": "qm_ge3mur6o",
+      "title": "【TOP INTERVIEW】Japan Association for the International Horticultural Expo 2027, Masato Kawamura, ...",
+      "seconds": 359,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5077751163482667,
+      "verifiedDuration": 359.081
+    },
+    {
+      "channel": 8,
+      "id": "uOe-Vv0NRP0",
+      "title": "CS Final Begins! Sending Passionate Cheers to the BayStars Players from HamaSta",
+      "seconds": 145,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5065371201629638,
+      "verifiedDuration": 144.541
+    },
+    {
+      "channel": 8,
+      "id": "0gmYvw9SOeE",
+      "title": "「日常をともに歩んでいきたい」指定難病 “進行性筋ジストロフィー ”を患う24時間全介助の男性 夫婦のくらしとは【News Linkオンライン】",
+      "seconds": 511,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5064669217987061,
+      "verifiedDuration": 510.781
+    },
+    {
+      "channel": 8,
+      "id": "SutD0gd16qY",
+      "title": "Record-Breaking Rainfall from Typhoon No. 25 Causes Multiple Landslides on the Miura Peninsula: W...",
+      "seconds": 624,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5661420095367431,
+      "verifiedDuration": 623.921
+    },
+    {
+      "channel": 8,
+      "id": "_wImbNQ5b_0",
+      "title": "くぼてんきのお天気LINK  2026年10月「土砂災害」【News Linkオンライン】",
+      "seconds": 207,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5640420724792481,
+      "verifiedDuration": 207.141
+    },
+    {
+      "channel": 8,
+      "id": "YOb5MXlYoWA",
+      "title": "From Kawasaki to the World! The New Challenge of Breakin' B-Girl AYANE [News Link Online]",
+      "seconds": 528,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5082980953674316,
+      "verifiedDuration": 528.421
+    },
+    {
+      "channel": 8,
+      "id": "dSp6SXicVEs",
+      "title": "交通事故で片足を失った“義足の和太鼓奏者” 秦野たばこ祭のステージ復活への道のり【News Linkオンライン】",
+      "seconds": 588,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5095059027252198,
+      "verifiedDuration": 587.721
+    },
+    {
+      "channel": 8,
+      "id": "AqSoqzfKjto",
+      "title": "[Today's! KANAGAWA Discovery] Yokohama English Garden Halloween Garden Display - October 2026 Bro...",
+      "seconds": 360,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5094839561309814,
+      "verifiedDuration": 360.481
+    },
+    {
+      "channel": 8,
+      "id": "fobGgaAbKkg",
+      "title": "厳しい残暑 今後の天候と熱中症対策・障害者雇用の現場で新たに導入したものとは【News Linkオンライン】",
+      "seconds": 448,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5061878512268067,
+      "verifiedDuration": 447.641
+    },
+    {
+      "channel": 8,
+      "id": "eXqP6PwDDBE",
+      "title": "【TOP INTERVIEW】 President and CEO Joji Nakano of Middlewood Co., Ltd. – Aired September 25, 2026",
+      "seconds": 630,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5039170038146973,
+      "verifiedDuration": 630.101
+    },
+    {
+      "channel": 8,
+      "id": "g96oMMJeuZg",
+      "title": "ベトナムフェスタ 多国籍チームがよさこいでつながる“絆” / ベトナムフェスタ in 神奈川 2026 横浜よさこい祭り【News Linkオンライン】",
+      "seconds": 552,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5067720171661376,
+      "verifiedDuration": 551.981
+    },
+    {
+      "channel": 8,
+      "id": "pKaF7Cy36WQ",
+      "title": "くぼてんきのお天気LINK  2026年9月「台風と線状降水帯」【News Linkオンライン】",
+      "seconds": 279,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.508541921798706,
+      "verifiedDuration": 279.481
+    },
+    {
+      "channel": 8,
+      "id": "H0D9V9ReCQ8",
+      "title": "Closing the Curtain on Over Half a Century of History: Sotetsu Movil to Close at the End of Septe...",
+      "seconds": 539,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5079449713897706,
+      "verifiedDuration": 539.361
+    },
+    {
+      "channel": 8,
+      "id": "PyWfoaQkk9Q",
+      "title": "横浜高校野球部の元監督・渡辺元智さんお別れの会　名将を悼む",
+      "seconds": 199,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5131029179840088,
+      "verifiedDuration": 198.761
+    },
+    {
+      "channel": 8,
+      "id": "_fgejMreDFk",
+      "title": "[Today's KANAGAWA Discovery] In-Season \"Shonan Pears\" - September 2026 Broadcast [News Link Online]",
+      "seconds": 372,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.539068937057495,
+      "verifiedDuration": 372.121
+    },
+    {
+      "channel": 8,
+      "id": "oCHipiuh020",
+      "title": "[Emergency Services Day] A Close Look at the Paramedics Fighting on the Front Lines at the Odawar...",
+      "seconds": 764,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5041549923706055,
+      "verifiedDuration": 763.721
+    },
+    {
+      "channel": 8,
+      "id": "rEzL7JqN5iE",
+      "title": "千葉豪雨から1カ月 大雨で相次ぐ道路冠水 車の危険と神奈川県内の対策は【News Linkオンライン】",
+      "seconds": 539,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5653649656677247,
+      "verifiedDuration": 538.881
+    },
+    {
+      "channel": 8,
+      "id": "N5YWmjK6Cw4",
+      "title": "[Analysis] 6 Months After the Attack on Iran: The Ongoing Tensions in the Middle East and U.S. Mi...",
+      "seconds": 614,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5043271525878906,
+      "verifiedDuration": 614.261
+    },
+    {
+      "channel": 8,
+      "id": "DHYka_LCmmE",
+      "title": "視野が狭まっていく指定難病“網膜色素変性症”を患いながら海へ 女性サーファーの挑戦【News Linkオンライン】",
+      "seconds": 514,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.505498963760376,
+      "verifiedDuration": 513.761
+    },
+    {
+      "channel": 8,
+      "id": "Xbn8zHSs-4U",
+      "title": "Studying Abroad at Russia's Prestigious Bolshoi Ballet Academy: A High School Ballerina’s Journey...",
+      "seconds": 541,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5059320514984131,
+      "verifiedDuration": 541.141
+    },
+    {
+      "channel": 8,
+      "id": "jVOWDJM49hA",
+      "title": "[Reporter's Analysis] The Front Line of \"Internships\" in Job Hunting: Corporate Recruitment Strat...",
+      "seconds": 612,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.506579870300293,
+      "verifiedDuration": 611.641
+    },
+    {
+      "channel": 8,
+      "id": "Lw1iLbD8KT8",
+      "title": "First National Championship at the Inter-High! A Look at the Strengths of Yokohama Hayato Girls' ...",
+      "seconds": 301,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5064449275207519,
+      "verifiedDuration": 300.761
+    },
+    {
+      "channel": 8,
+      "id": "GHpnfSHd_Io",
+      "title": "Aiming for the Title Once Again! Yokohama Representative Mitsubishi Heavy Industries East / Openi...",
+      "seconds": 351,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.508057087738037,
+      "verifiedDuration": 351.321
+    },
+    {
+      "channel": 8,
+      "id": "4QseKUK0N1Y",
+      "title": "横浜の今と昔を写真を通じて伝える 街の歴史に魅了された青年の思い / 横濱今昔写真【News Linkオンライン】",
+      "seconds": 572,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5935899465942382,
+      "verifiedDuration": 572.241
+    },
+    {
+      "channel": 8,
+      "id": "kbeAMHhBYwU",
+      "title": "Dance Team FUNSTAR, Where Everyone Dances Together Regardless of Ability, Appointed as Kanagawa P...",
+      "seconds": 559,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5895191163482666,
+      "verifiedDuration": 558.641
+    },
+    {
+      "channel": 8,
+      "id": "woI1OAeO4TQ",
+      "title": "「秦野の魅力を伝えたい」丹沢山地のふもとに“泊まれるヘアサロン”がオープン /  Hostel✕Hair ie【News Linkオンライン】",
+      "seconds": 510,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5030119732971192,
+      "verifiedDuration": 509.661
+    },
+    {
+      "channel": 8,
+      "id": "jFoAAm_p33A",
+      "title": "8/28 Special Feature 1: Fully Packaged Production",
+      "seconds": 390,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5496301049041747,
+      "verifiedDuration": 390.241
+    },
+    {
+      "channel": 8,
+      "id": "TyzwVko2xEA",
+      "title": "視覚障害がある子どもたちがアートに挑戦 “ノールック”で描く世界 / ノールックみゅーじあむ",
+      "seconds": 546,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5576979637603761,
+      "verifiedDuration": 546.401
+    },
+    {
+      "channel": 8,
+      "id": "nsE9lHIOwRo",
+      "title": "[81 Years After the War] Okegawa City, Saitama: The Family of a Kamikaze Pilot Who Left Loved One...",
+      "seconds": 476,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5070339809265136,
+      "verifiedDuration": 475.741
+    },
+    {
+      "channel": 8,
+      "id": "qqVKdvWAhWs",
+      "title": "【戦後81年】鎌倉に残る戦争の跡・本土決戦に備えた陣地として山に残された「穴」に迫る【News Linkオンライン】",
+      "seconds": 633,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5045198168945313,
+      "verifiedDuration": 633.121
+    },
+    {
+      "channel": 8,
+      "id": "vTUCqeX2GSM",
+      "title": "Yokohama High School holds practice ahead of Summer Koshien semifinals tomorrow",
+      "seconds": 166,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5053848989105225,
+      "verifiedDuration": 165.721
+    },
+    {
+      "channel": 14,
+      "id": "1GxRTHg7FUc",
+      "title": "「週刊！腸からのお便り」#6　コアラの赤ちゃんはママのお便りを食べて成長する！？／ヒトはお尻から呼吸できる！？最前線の研究に注目！",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.5054748798370361,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 14,
+      "id": "vFqFlwz3fX4",
+      "title": "「週刊！腸からのお便り」#8　クジラの排泄物が超高級品に！？数千万円の価値がつくものも…意外な利用法とは！？／排便満足度ランキング星座編！1位は…アノ星座",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.5112079713897706,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 14,
+      "id": "6f0L5tg5Jg4",
+      "title": "「週刊！腸からのお便り」#7　排便後の方が運動パフォーマンスがアップ!?／シロアリの腸内にはもう1つの生物がいる!?腸内の微生物との意外な関係とは？",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.6197240343322754,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 8,
+      "id": "O8qv7kLDVDs",
+      "title": "【戦後81年】千葉県最大の戦災「千葉空襲」経験者が平和の尊さを訴える【News Linkオンライン】",
+      "seconds": 473,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.5046049771118164,
+      "verifiedDuration": 473.401
+    },
+    {
+      "channel": 8,
+      "id": "zt7sfZzgfYM",
+      "title": "16年ぶりの優勝へ！川崎市代表・東芝野球部 / 8月26日開幕！第97回都市対抗野球大会【News Linkオンライン】",
+      "seconds": 324,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.507935020980835,
+      "verifiedDuration": 324.181
+    },
+    {
+      "channel": 8,
+      "id": "6OmIQDr_4OY",
+      "title": "WEリーグ開幕直前！目指せトップ5！ノジマステラ神奈川相模原の注目選手【News Linkオンライン】",
+      "seconds": 216,
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "publisher": "tvk News Link【公式】",
+      "position": 0.550038072479248,
+      "verifiedDuration": 215.541
+    },
+    {
+      "channel": 14,
+      "id": "xjGsQ-pZZd4",
+      "title": "「週刊！腸からのお便り」#5　「うんこフェス2026」を紹介！小学生の便秘問題をきっかけに企画されたイベント…歌やクイズのほか「うんこ川柳コーナー」まで！",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.5031329847412109,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 14,
+      "id": "ukcp4qJ0ytU",
+      "title": "「週刊！腸からのお便り」#4　排便満足度1位はアノ都道府県！腸活アプリの調査で都道府県別の違いを発表／TOTOが開発！便をスキャンする最新トイレが登場！",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.6439298950958252,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 14,
+      "id": "OwhnKsZxw9Y",
+      "title": "「週刊！腸からのお便り」#1　排泄物からエネルギーを生み出す「うんこ電池」をご存じですか？／本屋さんに行くとトイレに行きたくなるのはナゼ？",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.5080738455047608,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 14,
+      "id": "hix_HQrWGSg",
+      "title": "「週刊！腸からのお便り」#2　虫のフンがお茶に！？驚きの発想から生まれたお茶をご紹介／企業で進む「腸活」支援！腸内環境の検査で会社の売上がアップ！？",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.5931740076293945,
+      "verifiedDuration": 270.041
+    },
+    {
+      "channel": 14,
+      "id": "G099C0jR_VQ",
+      "title": "「週刊！腸からのお便り」#3　腸がスゴいと持久力がアップ!?アスリートの知られざる腸内環境／都会に暮らすタヌキはトイレを我慢していた!?ユニークなトイレ事情",
+      "seconds": 270,
+      "source": "https://www.youtube.com/channel/UChoziCRbOWoPlliSL8h6QTA/videos",
+      "publisher": "BS-TBS公式チャンネル",
+      "position": 0.505704984741211,
+      "verifiedDuration": 270.021
+    },
+    {
+      "channel": 16,
+      "id": "F5mgu9q5xfk",
+      "title": "Sudden \"City-Run Nursery\" Takeover: Staff in Distress over \"Uncertain Future,\" Parents Express Co...",
+      "seconds": 253,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.506173984741211,
+      "verifiedDuration": 253.201
+    },
+    {
+      "channel": 16,
+      "id": "cdu1rA7kUqo",
+      "title": "Nishi Tokyo Bus to Discontinue \"Okutama Station - Kosuge no Yu\" Route Amid Shift in Local Living ...",
+      "seconds": 191,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5751670324249267,
+      "verifiedDuration": 190.681
+    },
+    {
+      "channel": 16,
+      "id": "FnIbDjZilI4",
+      "title": "New Rules Clarify: Taxi Drivers Can Now \"Refuse Service\" or \"Demand Exit\" for Abusive Customers",
+      "seconds": 160,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5764858970031739,
+      "verifiedDuration": 160.041
+    },
+    {
+      "channel": 16,
+      "id": "TFTkRNcyDg8",
+      "title": "都議会代表質問　総額137億円の補正予算案巡り論戦　学校の性犯罪防止へ新たな取り組みも",
+      "seconds": 168,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.6212180324249268,
+      "verifiedDuration": 167.561
+    },
+    {
+      "channel": 16,
+      "id": "o31NT7L8sfE",
+      "title": "目黒川・41万球のLEDで彩る“桜”イルミネーション　一方で…ひとり親家庭「クリスマス来ないで」格差浮き彫りに",
+      "seconds": 174,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.505220927520752,
+      "verifiedDuration": 174.161
+    },
+    {
+      "channel": 16,
+      "id": "xszg4KbSE1c",
+      "title": "Influenza outbreak…6th consecutive week of record highs; some cases reported as \"second infection...",
+      "seconds": 210,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5074281850128174,
+      "verifiedDuration": 209.901
+    },
+    {
+      "channel": 16,
+      "id": "IntwvTfGRfM",
+      "title": "【Wake Up 7】 Trend Topics! Regional Noodles Inheriting Tradition Are Opening All Over Tokyo!",
+      "seconds": 454,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5590748626708985,
+      "verifiedDuration": 454.021
+    },
+    {
+      "channel": 16,
+      "id": "eouW8-3uupM",
+      "title": "15 Years After the Great East Japan Earthquake: \"Supporting Recovery Through Food\" from Fukushima...",
+      "seconds": 273,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5063541106262207,
+      "verifiedDuration": 273.121
+    },
+    {
+      "channel": 16,
+      "id": "BDYZ_2B51Uw",
+      "title": "相次ぐ民泊トラブル…都内全域に一定規制の検討表明　都議会が開会、137億円の補正予算案を審議",
+      "seconds": 134,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5030669828338623,
+      "verifiedDuration": 134.241
+    },
+    {
+      "channel": 16,
+      "id": "fOSEyOPIEA4",
+      "title": "Tokyo and Shibuya Ward at Odds Over Jingumae 5-Chome Redevelopment: \"Library\" Plan by Tokyo vs. \"...",
+      "seconds": 441,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5050159179840088,
+      "verifiedDuration": 441.261
+    },
+    {
+      "channel": 16,
+      "id": "J3_DUFPco8M",
+      "title": "世相を反映…今年の食文化は『背徳グルメ』　節約・健康志向の中“ご褒美消費”拡大",
+      "seconds": 132,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5581630476837158,
+      "verifiedDuration": 132.301
+    },
+    {
+      "channel": 16,
+      "id": "x1DAmcCUOxs",
+      "title": "Christmas Toy Battle: Spotlight on Digital x Physical \"Plus Alpha\" Toys!",
+      "seconds": 219,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5355908455047607,
+      "verifiedDuration": 218.861
+    },
+    {
+      "channel": 16,
+      "id": "PnKteLWEdtI",
+      "title": "The New Word/Buzzword of the Year award goes to \"Rikuryu,\" along with other words that symbolize ...",
+      "seconds": 152,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5641001068115234,
+      "verifiedDuration": 151.661
+    },
+    {
+      "channel": 16,
+      "id": "AX9eq3_slMk",
+      "title": "【Newglobal】22-Year-Old Woman Allegedly Held Captive Overseas… Partner’s Plea",
+      "seconds": 222,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.7046779065399169,
+      "verifiedDuration": 221.901
+    },
+    {
+      "channel": 16,
+      "id": "LyvmyAIp4Pw",
+      "title": "Nakano Sunplaza Redevelopment: Concert Hall Significantly Downsized, Housing and Hotels No Longer...",
+      "seconds": 141,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.6976542212524414,
+      "verifiedDuration": 141.241
+    },
+    {
+      "channel": 16,
+      "id": "uF2nGotOC68",
+      "title": "Asahi Shimbun Pulls Analysis of Prime Minister Takaichi After Disclosures of ¥13 Million Payment ...",
+      "seconds": 121,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5768029885559083,
+      "verifiedDuration": 121.021
+    },
+    {
+      "channel": 16,
+      "id": "WT_bQdUz_cM",
+      "title": "物価高で注目 失敗しない“お試し消費”とは【家計ラボ】",
+      "seconds": 229,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5080431754760741,
+      "verifiedDuration": 229.041
+    },
+    {
+      "channel": 16,
+      "id": "lxgKk2nGjFY",
+      "title": "French Fries Go from Side Dish to Main Event! Why? [Hot Biz]",
+      "seconds": 198,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5030639446868896,
+      "verifiedDuration": 198.021
+    },
+    {
+      "channel": 16,
+      "id": "4mLCEQTiEJc",
+      "title": "Governor Koike of Tokyo strongly opposes the National Governors' Association's call for \"correcti...",
+      "seconds": 298,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5026930476837158,
+      "verifiedDuration": 297.601
+    },
+    {
+      "channel": 16,
+      "id": "iDv_T-6MsYI",
+      "title": "[Newglobal] Beyond the War: A Refugee’s Mission to Share Ukraine",
+      "seconds": 218,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5038721602172851,
+      "verifiedDuration": 218.061
+    },
+    {
+      "channel": 16,
+      "id": "DrsEoAQkzzI",
+      "title": "The Tama Monorail's fare to the next station will double from March next year due to anticipated ...",
+      "seconds": 185,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5083149027252197,
+      "verifiedDuration": 185.121
+    },
+    {
+      "channel": 16,
+      "id": "iLApPvaueXE",
+      "title": "東京都「受動喫煙防止条例」施行から6年　渋谷の飲食店の現状は…",
+      "seconds": 164,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5089860133514404,
+      "verifiedDuration": 164.041
+    },
+    {
+      "channel": 16,
+      "id": "R_sSgsLBHL0",
+      "title": "The Evolution of Physical AI: World’s First “Remote Haptic” Tech Learns Human Delicacy",
+      "seconds": 194,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5087329656677246,
+      "verifiedDuration": 193.721
+    },
+    {
+      "channel": 16,
+      "id": "zRdBwtZUa98",
+      "title": "伊豆諸島・新島　収穫ピーク「あめりか芋」で紡がれる絆　高校3年生が育てた芋が焼酎に",
+      "seconds": 179,
+      "source": "https://www.youtube.com/@tokyomxnews9813/videos",
+      "publisher": "TOKYO MX 報道局",
+      "position": 0.5064959465942382,
+      "verifiedDuration": 179.181
+    }
+  ],
+  "stats": [
+    {
+      "channel": 2,
+      "before": 71,
+      "after": 201,
+      "beforeHours": 66.95833333333333,
+      "afterHours": 221.6338888888889,
+      "added": 130
+    },
+    {
+      "channel": 8,
+      "before": 23,
+      "after": 85,
+      "beforeHours": 2.7358333333333333,
+      "afterHours": 10.171111111111111,
+      "added": 62
+    },
+    {
+      "channel": 9,
+      "before": 24,
+      "after": 27,
+      "beforeHours": 16.483888888888888,
+      "afterHours": 18.831666666666667,
+      "added": 3
+    },
+    {
+      "channel": 10,
+      "before": 6,
+      "after": 13,
+      "beforeHours": 9.333055555555555,
+      "afterHours": 18.419166666666666,
+      "added": 7
+    },
+    {
+      "channel": 14,
+      "before": 28,
+      "after": 42,
+      "beforeHours": 2.1397222222222223,
+      "afterHours": 3.5997222222222223,
+      "added": 14
+    },
+    {
+      "channel": 15,
+      "before": 69,
+      "after": 73,
+      "beforeHours": 16.896944444444443,
+      "afterHours": 17.858333333333334,
+      "added": 4
+    },
+    {
+      "channel": 16,
+      "before": 0,
+      "after": 32,
+      "beforeHours": 0,
+      "afterHours": 1.8702777777777777,
+      "added": 32
+    }
+  ]
+}

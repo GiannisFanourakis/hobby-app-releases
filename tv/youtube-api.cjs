@@ -2,6 +2,7 @@
 const fs=require('node:fs'),path=require('node:path');
 const file=path.join(__dirname,'channels.json');
 const key=process.env.YOUTUBE_DATA_API_KEY;
+const {mergeArchive,limitFor,isProgrammeTitle,knownInvalidIds}=require('./archive-policy.cjs');
 const idOK=x=>typeof x==='string'&&/^[A-Za-z0-9_-]{11}$/.test(x);
 const channelOK=x=>typeof x==='string'&&/^UC[A-Za-z0-9_-]{22}$/.test(x);
 const threeHours=3*3600000;
@@ -36,7 +37,7 @@ const bsSources={
  ['https://www.youtube.com/@BSAsahi/videos',250,x=>x.seconds>=1000&&/トップの源流/.test(x.title)],
  ['https://www.youtube.com/channel/UCzo6bfsIf9Oo3P9_xLFJaNA/videos',20,x=>x.seconds>=175&&x.seconds<=200]
  ]};
-const filters={tvknewslink:x=>x.seconds>=120,toei_jidaigeki:x=>x.seconds>=1200&&/(?:第\s*\d+\s*話\s*\[公式\]|\bEpisode\s*\d+\b|Kutsukake Tokijiro.*\bPart\s*\d+)/iu.test(String(x.title).normalize('NFKC'))};
+const filters={tokyomxnews9813:x=>x.seconds>=120,tvknewslink:x=>x.seconds>=120,toei_jidaigeki:x=>x.seconds>=1200&&/(?:第\s*\d+\s*話\s*\[公式\]|\bEpisode\s*\d+\b|Kutsukake Tokijiro.*\bPart\s*\d+)/iu.test(String(x.title).normalize('NFKC'))};
 const unique=rows=>[...new Map(rows.map(x=>[x.id,x])).values()];
 function weave(groups){const rows=[];for(let i=0;i<Math.max(0,...groups.map(g=>g.length));i++)for(const g of groups)if(g[i])rows.push(g[i]);return unique(rows);}
 async function archive(url,limit,filter,call){
@@ -45,13 +46,14 @@ async function archive(url,limit,filter,call){
  const r=await call('channels',{part:'contentDetails',...q,maxResults:1});playlist=r.items?.[0]?.contentDetails?.relatedPlaylists?.uploads;}
  if(typeof playlist!=='string'||!playlist)throw Error('uploads unavailable');
  let next,ids=[];do{const r=await call('playlistItems',{part:'contentDetails',playlistId:playlist,maxResults:Math.min(50,limit-ids.length),...(next?{pageToken:next}:{})});ids.push(...(r.items||[]).map(x=>x.contentDetails?.videoId).filter(idOK));next=r.nextPageToken;}while(next&&ids.length<limit);
- const all=[];for(let i=0;i<ids.length;i+=50){const r=await call('videos',{part:'snippet,status,contentDetails',id:ids.slice(i,i+50).join(',')});for(const x of r.items||[]){const item={id:x.id,title:String(x.snippet?.title||'').slice(0,250),seconds:isoSeconds(x.contentDetails?.duration)};if(idOK(item.id)&&item.seconds>0&&x.status?.embeddable===true&&['public','unlisted'].includes(x.status?.privacyStatus)&&filter(item))all.push(item);}}
+ const all=[];for(let i=0;i<ids.length;i+=50){const r=await call('videos',{part:'snippet,status,contentDetails',id:ids.slice(i,i+50).join(',')});for(const x of r.items||[]){const item={id:x.id,title:String(x.snippet?.title||'').slice(0,250),seconds:isoSeconds(x.contentDetails?.duration)};if(idOK(item.id)&&item.seconds>0&&x.status?.embeddable===true&&['public','unlisted'].includes(x.status?.privacyStatus)&&!['live','upcoming'].includes(x.snippet?.liveBroadcastContent)&&isProgrammeTitle(item.title)&&filter(item))all.push(item);}}
  return unique(all);
 }
-async function refreshArchives(catalog,call,now=Date.now()){let checked=0;for(const c of catalog.channels.filter(x=>x.kind==='recorded'&&x.handle)){
- if(now-Date.parse(c.checked||'')<6*3600000)continue;const last=Date.parse(c.archiveAttemptAt||'');if(Number.isFinite(last)&&now-last<6*3600000)continue;c.archiveAttemptAt=new Date(now).toISOString();
- try{let rows;if(bsSources[c.handle]){const groups=[];for(const [url,limit,filter] of bsSources[c.handle])groups.push(await archive(url,limit,filter,call));rows=weave(groups);}else{rows=(await archive(c.source,60,filters[c.handle]||(()=>false),call)).slice(0,24);}
- if(rows.length<2){console.log('Archive '+c.number+': no sufficient programmes; retained existing catalogue');continue;}c.programmes=rows;c.checked=new Date(now).toISOString();checked++;
+async function invalidPrevious(rows,call){const invalid=[];const ids=(rows||[]).map(x=>x.id).filter(idOK);for(let i=0;i<ids.length;i+=50){const r=await call('videos',{part:'status',id:ids.slice(i,i+50).join(',')});for(const v of r.items||[]){if(idOK(v.id)&&(v.status?.embeddable===false||(v.status?.privacyStatus&&!['public','unlisted'].includes(v.status.privacyStatus))))invalid.push(v.id);}}return invalid;}
+async function refreshArchives(catalog,call,now=Date.now()){const exclusions=knownInvalidIds(now);let checked=0;for(const c of catalog.channels.filter(x=>(x.kind==='recorded'&&x.handle)||x.number===16)){
+ if(now-Date.parse((c.number===16?c.fallbackChecked:c.checked)||'')<6*3600000)continue;const last=Date.parse(c.archiveAttemptAt||'');if(Number.isFinite(last)&&now-last<6*3600000)continue;c.archiveAttemptAt=new Date(now).toISOString();
+ try{let rows;if(bsSources[c.handle]){const groups=[];for(const [url,limit,filter] of bsSources[c.handle])groups.push(await archive(url,limit,filter,call));rows=weave(groups);}else{rows=(await archive(c.number===16?'https://www.youtube.com/@tokyomxnews9813/videos':c.source,Math.max(150,limitFor(c.handle)),filters[c.handle]||(()=>false),call)).slice(0,limitFor(c.handle));}
+ rows=rows.filter(x=>!exclusions.includes(x.id));if(rows.length<2){console.log('Archive '+c.number+': no sufficient programmes; retained existing catalogue');continue;}const old=c.number===16?c.fallbackProgrammes:c.programmes;const invalidIds=[...exclusions,...await invalidPrevious(old,call)];if(c.number===16){c.fallbackProgrammes=mergeArchive(c.handle,c.fallbackProgrammes,rows,{invalidIds});c.fallbackChecked=new Date(now).toISOString();}else{c.programmes=mergeArchive(c.handle,c.programmes,rows,{invalidIds});c.checked=new Date(now).toISOString();}checked++;
  }catch(e){console.log('Archive '+c.number+': '+e.message+'; retained existing catalogue');}}
  return checked;}
 async function main(){if(!key){console.log('YouTube Data API credential not configured');process.exitCode=2;return;}const catalog=JSON.parse(fs.readFileSync(file,'utf8'));const old=JSON.stringify(catalog);const result=await refreshLive(catalog,request);const archives=await refreshArchives(catalog,request);if(JSON.stringify(catalog)!==old)fs.writeFileSync(file,JSON.stringify(catalog,null,2)+'\n');console.log('Verified live '+result.checked+'/9, search requests '+result.searched+', archives refreshed '+archives);if(!result.checked&&!archives)process.exitCode=2;}

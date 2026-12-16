@@ -1,0 +1,11 @@
+'use strict';
+const assert=require('node:assert/strict'),{mergeArchive,limitFor}=require('./archive-policy.cjs');
+const item=(id,title=id)=>({id:id.repeat(11),title,seconds:300});
+const a=item('a'),b=item('b'),c=item('c');
+assert.deepEqual(mergeArchive('BSAsahi',[a,b],[item('a','new title'),c]),[item('a','new title'),b,c]);
+assert.deepEqual(mergeArchive('BSAsahi',[a,b],[c]),[a,b]);
+assert.deepEqual(mergeArchive('BSAsahi',[a,b],[a,c],{invalidIds:[b.id]}),[a,c]);
+assert.deepEqual(mergeArchive('tvknewslink',[a,b],[b,c]),[b,c]);
+assert.deepEqual(mergeArchive('tokyomxnews9813',[a,b],[]),[a,b]);
+assert.equal(limitFor('toei_jidaigeki'),250);
+console.log('PASS archive retention, deduplication, explicit removal, news freshness and caps');
