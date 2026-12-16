@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "minHost": 1,
   "files": [
     {
       "name": "index.html",
       "size": 5326,
-      "sha256": "dad792ddda2b94942252655a3e37e3c199242b5ed481b90e10c8349050e2673f"
+      "sha256": "ae2df6b7d62e220dfebad0feb00a3cdd73b8332fba6bfea123e20546ae86e831"
     },
     {
       "name": "player.js",
