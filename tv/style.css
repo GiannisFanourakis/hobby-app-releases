@@ -32,3 +32,14 @@
 #channels .channel span{font-size:clamp(1.15rem,2.6vw,1.9rem);font-weight:750}
 #channels .channel small{font-size:clamp(.95rem,1.8vw,1.35rem);font-weight:500;line-height:1.35;color:#fff9ef}
 @media(max-width:500px){#volumeOsd{width:88vw;padding:.8rem 1rem;gap:.8rem}#station{font-size:1.05rem}#number{font-size:1.65rem}#clock{font-size:.75rem;margin-right:43px}#mode{display:none}#programme{font-size:.9rem}}
+
+/* Shared pairing presentation; the host selects only its connection adapter. */
+#acerPairing,#localPair{position:fixed;z-index:2147483647;left:50%;top:50%;transform:translate(-50%,-50%);width:min(88vw,38rem);padding:clamp(1.5rem,4vw,3rem);border:2px solid #f1b85d;border-radius:18px;background:#14171c;color:white;text-align:center;box-shadow:0 0 0 100vmax #0008}
+#acerPairing{pointer-events:none}
+#acerPairing[hidden],#localPair[hidden]{display:none!important}
+#acerPairing strong,#localPair strong{display:block;font-size:clamp(3rem,12vw,8rem);letter-spacing:.13em;color:#f1b85d}
+#acerPairing h2,#acerPairing p,#localPair h2,#localPair p{margin:.5em 0}
+html.cursor-idle,html.cursor-idle *{cursor:none!important}
+#cursorWake{position:absolute;inset:0;z-index:2;background:transparent;cursor:none!important;touch-action:auto}
+#cursorWake[hidden]{display:none!important}
+html.cursor-idle #menuToggle:not([aria-expanded="true"]):not(:focus-visible){opacity:0!important;pointer-events:none}

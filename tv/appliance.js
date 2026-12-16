@@ -51,3 +51,19 @@ new MutationObserver(showOsd).observe(document.body,{attributes:true,attributeFi
 new MutationObserver(()=>{showOsd();if(guide.open)fillGuide();}).observe($('programme'),{childList:true});
 new MutationObserver(()=>{clearTimeout(noticeTimer);$('notice').hidden=!$('notice').textContent;if(!$('notice').hidden)noticeTimer=setTimeout(()=>$('notice').hidden=true,7500);}).observe($('notice'),{childList:true});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&started)showOsd();});
+
+/* Shared television interface: adapt idle controls to pointer capability, not device type. */
+(()=>{
+ if(!window.matchMedia('(hover: hover) and (pointer: fine)').matches)return;
+ const root=document.documentElement;
+ const wake=document.createElement('div');wake.id='cursorWake';wake.setAttribute('aria-hidden','true');wake.hidden=true;
+ $('screen').append(wake);
+ let idleTimer;
+ function hide(){if(!$('controls').hidden||$('guide').open||$('settingsDialog').open){schedule();return;}if(document.hasFocus()&&document.activeElement instanceof HTMLIFrameElement){document.body.tabIndex=-1;document.body.focus({preventScroll:true});}root.classList.add('cursor-idle');wake.hidden=false;}
+ function schedule(){clearTimeout(idleTimer);idleTimer=setTimeout(hide,2000);}
+ function activity(){root.classList.remove('cursor-idle');wake.hidden=true;schedule();}
+ for(const event of ['pointermove','pointerdown','wheel'])document.addEventListener(event,activity,{capture:true,passive:true});
+ document.addEventListener('keydown',()=>{if(!$('guide').open&&!$('settingsDialog').open&&$('controls').hidden)hide();else activity();},true);
+ for(const id of ['controls','guide','settingsDialog'])new MutationObserver(()=>{if(!$('controls').hidden||$('guide').open||$('settingsDialog').open)activity();else schedule();}).observe($(id),{attributes:true,attributeFilter:['hidden','open']});
+ schedule();
+})();
