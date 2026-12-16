@@ -1,0 +1,1 @@
+# Hobby app downloads. Public distribution metadata and Japanese installation page only. No signing material, private source, device information, or pairing credentials.

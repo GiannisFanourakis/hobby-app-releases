@@ -1,0 +1,5 @@
+*.apk
+*.jks
+*.p12
+*.keystore
+*.dpapi
