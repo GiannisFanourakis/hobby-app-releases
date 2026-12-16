@@ -43,3 +43,9 @@ html.cursor-idle,html.cursor-idle *{cursor:none!important}
 #cursorWake{position:absolute;inset:0;z-index:2;background:transparent;cursor:none!important;touch-action:auto}
 #cursorWake[hidden]{display:none!important}
 html.cursor-idle #menuToggle:not([aria-expanded="true"]):not(:focus-visible){opacity:0!important;pointer-events:none}
+
+#publicPairDialog{width:min(90vw,35rem);max-height:88vh;overflow:auto;padding:1.2rem;color:#fff9ef;background:#14171c;border:1px solid #f1b85d;border-radius:14px}
+#publicPairDialog::backdrop{background:#000b}
+#publicPairDialog label,#publicPairDialog input,#publicPairDialog button:not(.guideHead button){display:block;width:100%;margin:.65rem 0}
+#publicPairDialog input{padding:.75rem;background:#22262c;color:white;border:1px solid #777;border-radius:6px;font-size:1.1rem;box-sizing:border-box}
+#publicPairCode{display:block;color:#f1b85d;font-size:clamp(2rem,10vw,5rem);letter-spacing:.15em;text-align:center}
