@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": 5,
+  "version": 6,
   "minHost": 1,
   "files": [
     {
       "name": "index.html",
       "size": 5341,
-      "sha256": "571c77f003082d9ddb50a93716623d460067d38368c7208ace4bbe0d1c492554"
+      "sha256": "0fdea18ee5d97bfed13e2063b8bccd1baf4b3908c220b26c81a9a3b20a791a3d"
     },
     {
       "name": "player.js",
@@ -15,8 +15,8 @@
     },
     {
       "name": "appliance.js",
-      "size": 13617,
-      "sha256": "bef353fb83c75711d869cb8eee8b55b63ff29d6f8287e8ce62d8132736a22e56"
+      "size": 15882,
+      "sha256": "6049c03b4b1438c099624446042eb7441c025a951199a85021b86357b3388933"
     },
     {
       "name": "style.css",
@@ -55,8 +55,8 @@
     },
     {
       "name": "release-client.js",
-      "size": 2521,
-      "sha256": "c1cdc1474c50ccd1310bb70cde827a2f8d6500d31fad71db63ee881476b1ebdc"
+      "size": 3720,
+      "sha256": "d165a7f22559c884d6e9e8ea126c210f4391b4d0a6da2474faf0243f642f8fb0"
     }
   ]
 }
