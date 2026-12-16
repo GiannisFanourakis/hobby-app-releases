@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": 7,
+  "version": 8,
   "minHost": 1,
   "files": [
     {
       "name": "index.html",
-      "size": 5341,
-      "sha256": "db8d16b4b949fc57891af3c2575bfd065caf507e5a3d9642750c647cd0661c73"
+      "size": 5384,
+      "sha256": "a8d8ab369c633155a6fce7ca3b68e608ce8a6ad318290d7bf7dc8ab6437cf9f7"
     },
     {
       "name": "player.js",
@@ -15,8 +15,8 @@
     },
     {
       "name": "appliance.js",
-      "size": 15933,
-      "sha256": "67d37dd96b023a528f2ec5fbf38092db0c94e74f373d6a5f6f99ded211367b99"
+      "size": 20048,
+      "sha256": "c1a1cc5cb91edea37e2b7e0dd700c82eab424d4f4bac184112e12f7fa49b0f50"
     },
     {
       "name": "style.css",

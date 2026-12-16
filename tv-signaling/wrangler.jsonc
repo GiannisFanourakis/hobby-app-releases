@@ -1,0 +1,36 @@
+{
+  "name": "konandai-tv-signal-2026",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-02-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": false
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "PAIR_ROOMS",
+        "class_name": "PairRooms"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "PairRooms"
+      ]
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "CONNECT_LIMIT",
+      "namespace_id": "20261216",
+      "simple": {
+        "limit": 24,
+        "period": 60
+      }
+    }
+  ]
+}

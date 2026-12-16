@@ -68,35 +68,86 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
  schedule();
 })();
 
-/* PWA-first pairing. The phone rendezvous name is derived from the displayed code. */
+/* Shared WebRTC rendezvous client. Only SDP is sent to the signalling service. */
+const KonandaiRtc=(()=>{
+ const SIGNAL='wss://konandai-tv-signal-2026.gian-fanourakis.workers.dev/signal';
+ const randomHex=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),x=>x.toString(16).padStart(2,'0')).join('');
+ class Link{
+  constructor(role,events){this.role=role;this.e=events;this.closed=true;}
+  start(message){this.stop();this.closed=false;this.ws=new WebSocket(SIGNAL);const s=this.ws;this.initial=message;
+   this.timeout=setTimeout(()=>this.fail('signalling-timeout'),15000);
+   s.onopen=()=>{if(this.ws!==s||this.closed)return;clearTimeout(this.timeout);this.signal(message);this.heartbeat=setInterval(()=>{if(s.readyState===1)s.send('ping')},30000)};
+   s.onmessage=ev=>{if(this.ws!==s||this.closed||ev.data==='pong')return;this.receive(ev.data).catch(()=>this.fail('negotiation-failed'))};
+   s.onerror=()=>{if(this.ws===s&&!this.opened)this.fail('signalling-failed')};
+   s.onclose=()=>{if(this.ws===s&&!this.opened){this.ws=null;clearInterval(this.heartbeat);if(!this.pc||!this.negotiated)this.fail('peer-left')}};
+  }
+  signal(m){if(this.ws?.readyState!==1)throw Error('signalling closed');this.ws.send(JSON.stringify(m))}
+  async receive(raw){if(typeof raw!=='string'||raw.length>65536)return;const m=JSON.parse(raw);
+   if(m.type==='error'){this.fail(m.code||'signalling-failed');return}
+   if(m.type==='code'||m.type==='waiting'){this.e.signal?.(m);return}
+   if(m.type==='matched'){this.matched=true;this.e.match?.(m);return}
+   if(m.type==='offer'&&this.role==='remote'&&this.matched&&!this.pc){this.timer();const p=this.makePeer();await p.setRemoteDescription({type:'offer',sdp:m.sdp});await p.setLocalDescription(await p.createAnswer());await this.gather(p);if(this.closed||this.pc!==p)return;this.signal({type:'answer',sdp:p.localDescription.sdp});this.negotiated=true;return}
+   if(m.type==='answer'&&this.role==='tv'&&this.pc&&!this.negotiated){await this.pc.setRemoteDescription({type:'answer',sdp:m.sdp});this.negotiated=true;}
+  }
+  timer(){clearTimeout(this.timeout);this.timeout=setTimeout(()=>this.fail('direct-connection-failed'),40000)}
+  makePeer(){const p=new RTCPeerConnection({iceServers:[{urls:'stun:stun.cloudflare.com:3478'}]});this.pc=p;
+   p.onconnectionstatechange=()=>{if(this.pc!==p||this.closed)return;clearTimeout(this.disconnect);if(p.connectionState==='failed'||p.connectionState==='closed')this.fail('direct-connection-failed');else if(p.connectionState==='disconnected')this.disconnect=setTimeout(()=>this.fail('disconnected'),8000)};
+   p.ondatachannel=e=>{if(this.role==='remote'&&e.channel.label==='konandai-control-v1'&&!this.dc)this.bind(e.channel);else e.channel.close()};
+   return p;
+  }
+  gather(p){if(p.iceGatheringState==='complete')return Promise.resolve();return new Promise(resolve=>{let done=false;const finish=()=>{if(done)return;done=true;clearTimeout(t);p.removeEventListener('icegatheringstatechange',check);resolve()};const check=()=>{if(p.iceGatheringState==='complete')finish()};const t=setTimeout(finish,12000);p.addEventListener('icegatheringstatechange',check);check()})}
+  async offer(){if(this.closed||this.role!=='tv'||!this.matched||this.pc)return;try{this.timer();const p=this.makePeer();this.bind(p.createDataChannel('konandai-control-v1',{ordered:true}));await p.setLocalDescription(await p.createOffer());await this.gather(p);if(this.closed||this.pc!==p)return;this.signal({type:'offer',sdp:p.localDescription.sdp})}catch{this.fail('negotiation-failed')}}
+  reject(){try{this.signal({type:'reject'})}catch{}this.stop()}
+  bind(dc){this.dc=dc;dc.onopen=()=>{if(this.dc!==dc||this.closed)return;this.opened=true;clearTimeout(this.timeout);clearInterval(this.heartbeat);const ws=this.ws;this.ws=null;try{ws?.close()}catch{}this.timeout=setTimeout(()=>this.fail("handshake-timeout"),12000);this.e.open?.()};
+   dc.onmessage=ev=>{if(this.dc!==dc||this.closed||typeof ev.data!=='string'||ev.data.length>8192)return;try{const m=JSON.parse(ev.data);if(m&&typeof m==='object'&&!Array.isArray(m))this.e.message?.(m)}catch{}};
+   dc.onclose=()=>{if(this.dc===dc&&!this.closed)this.fail('disconnected')};dc.onerror=()=>{if(this.dc===dc&&!this.closed)this.fail('disconnected')};
+  }
+  ready(){if(this.opened)clearTimeout(this.timeout)}
+  send(m){if(this.closed||this.dc?.readyState!=='open'||this.dc.bufferedAmount>32768)return false;try{const s=JSON.stringify(m);if(s.length>8192)return false;this.dc.send(s);return true}catch{return false}}
+  fail(reason){if(this.closed)return;this.stop();this.e.error?.(reason)}
+  stop(){this.closed=true;this.opened=false;this.matched=false;this.negotiated=false;clearTimeout(this.timeout);clearTimeout(this.disconnect);clearInterval(this.heartbeat);const s=this.ws,p=this.pc,d=this.dc;this.ws=this.pc=this.dc=null;try{s?.close()}catch{}try{d?.close()}catch{}try{p?.close()}catch{}}
+ }
+ return {Link,randomHex};
+})();
+/* PWA-first pairing over authenticated WebRTC Data Channels. */
 (()=>{
  if(location.origin!=='https://giannisfanourakis.github.io')return;
  const ja=(navigator.language||'').startsWith('ja'),el=(navigator.language||'').startsWith('el'),tr=(en,jp,gr)=>ja?jp:el?gr:en;
- const words={title:tr('Pair remote','リモコン接続','Σύζευξη τηλεχειριστηρίου'),connected:tr('Remote connected','リモコン接続済み','Τηλεχειριστήριο συνδεδεμένο'),hint:tr('Open Konandai Remote on your phone, tap Add TV and enter this code.','スマートフォンのKonandai Remoteでテレビを追加し、この番号を入力してください。','Ανοίξτε το Konandai Remote στο κινητό, επιλέξτε Προσθήκη TV και εισαγάγετε τον κωδικό.'),allow:tr('Use the same Wi-Fi and allow local network access if asked.','同じWi-Fiに接続し、ローカルネットワークアクセスを許可してください。','Χρησιμοποιήστε το ίδιο Wi-Fi και επιτρέψτε την πρόσβαση στο τοπικό δίκτυο.'),retry:tr('New code','新しい番号','Νέος κωδικός'),close:tr('Close','閉じる','Κλείσιμο'),expired:tr('Code expired. Select New code to try again.','番号の有効期限が切れました。新しい番号を表示してください。','Ο κωδικός έληξε. Επιλέξτε Νέος κωδικός.'),denied:tr('Local network access is blocked. Allow it in the browser app permissions, then try again.','ローカルネットワークアクセスが拒否されました。ブラウザで許可してください。','Η πρόσβαση στο τοπικό δίκτυο έχει αποκλειστεί. Επιτρέψτε την στις ρυθμίσεις του browser.'),forget:tr('Forget paired remote','接続を解除','Κατάργηση σύζευξης'),waiting:tr('Waiting for your phone…','スマートフォンを待っています…','Αναμονή για το κινητό…'),lost:tr('Remote disconnected. Check Wi-Fi and open the remote app.','接続が切れました。Wi-Fiとリモコンアプリを確認してください。','Αποσύνδεση. Ελέγξτε το Wi-Fi και ανοίξτε το τηλεχειριστήριο.')};
- const storageKey='konandai.public.remote',leaseKey='konandai.public.remote.owner',owner=crypto.randomUUID();
- function validBase(b){return /^http:\/\/konandai-\d{4}\.local:44724$/.test(b)||/^http:\/\/(?:10\.\d{1,3}\.\d{1,3}\.\d{1,3}|192\.168\.\d{1,3}\.\d{1,3}|172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3}):44724$/.test(b);}
+ const words={title:tr('Pair remote','リモコン接続','Σύζευξη τηλεχειριστηρίου'),connected:tr('Remote connected','リモコン接続済み','Τηλεχειριστήριο συνδεδεμένο'),hint:tr('Open Konandai Remote, tap Add TV and enter this code.','スマートフォンのKonandai Remoteでテレビを追加し、この番号を入力してください。','Ανοίξτε το Konandai Remote, επιλέξτε Προσθήκη TV και εισαγάγετε τον κωδικό.'),retry:tr('New code','新しい番号','Νέος κωδικός'),close:tr('Close','閉じる','Κλείσιμο'),waiting:tr('Waiting for your phone…','スマートフォンを待っています…','Αναμονή για το κινητό…'),connecting:tr('Connecting…','接続中…','Σύνδεση…'),approve:tr('Allow remote','接続を許可','Να επιτραπεί'),reject:tr('Reject','拒否','Απόρριψη'),verify:tr('Check that this number matches the number on your phone, then allow the connection.','スマートフォンに表示された番号と一致することを確認し、接続を許可してください。','Ελέγξτε ότι ο αριθμός είναι ίδιος στο κινητό και επιτρέψτε τη σύνδεση.'),expired:tr('Pairing ended. Select New code to try again.','接続が終了しました。新しい番号を表示してください。','Η σύζευξη έληξε. Επιλέξτε Νέος κωδικός.'),failed:tr('Direct connection failed. Check that both devices are on the same Wi-Fi and try again.','直接接続できません。同じWi-Fiに接続して再試行してください。','Η απευθείας σύνδεση απέτυχε. Ελέγξτε το ίδιο Wi-Fi και δοκιμάστε ξανά.'),lost:tr('Remote disconnected. Open the remote app to reconnect.','接続が切れました。リモコンアプリを開いてください。','Αποσύνδεση. Ανοίξτε το τηλεχειριστήριο για επανασύνδεση.'),forget:tr('Forget paired remote','接続を解除','Κατάργηση σύζευξης'),other:tr('Close the other Konandai TV window before pairing.','別のテレビ画面を閉じてください。','Κλείστε το άλλο παράθυρο Konandai TV.')};
+ const key='konandai.rtc.pair.v1',lease='konandai.rtc.owner.v1',owner=KonandaiRtc.randomHex(16),actions=new Set(['channel','up','down','volumeUp','volumeDown','mute','standby','wake','guide','back','retry','playPause','info']);
+ let saved=null;try{const x=JSON.parse(localStorage.getItem(key)||'null');if(/^[a-f0-9]{64}$/.test(x?.key)&&/^[a-f0-9]{32}$/.test(x?.id))saved=x}catch{}
  const button=document.createElement('button');button.id='publicPairOpen';button.textContent=words.title;$('controls').append(button);
  const dialog=document.createElement('dialog');dialog.id='publicPairDialog';dialog.setAttribute('aria-labelledby','publicPairTitle');
  const header=document.createElement('div');header.className='guideHead';const title=document.createElement('h2');title.id='publicPairTitle';title.textContent=words.title;const close=document.createElement('button');close.textContent=words.close;header.append(title,close);
- const hint=document.createElement('p');hint.textContent=words.hint;const digits=document.createElement('strong');digits.id='publicPairCode';digits.setAttribute('aria-live','polite');const status=document.createElement('p');status.setAttribute('role','status');const note=document.createElement('p');note.textContent=words.allow;const retry=document.createElement('button');retry.textContent=words.retry;const forget=document.createElement('button');forget.textContent=words.forget;forget.hidden=true;dialog.append(header,hint,digits,status,note,retry,forget);$('tv').append(dialog);
- let base='',token='',ack=0,paired=false,busy=false,pin='',nonce='',expires=0,epoch=0,live=false;
- try{const x=JSON.parse(localStorage.getItem(storageKey)||'null');if(x?.paired===true&&validBase(x.base)&&/^[a-f0-9]{48}$/.test(x.token)){base=x.base;token=x.token;ack=Number.isSafeInteger(x.ack)&&x.ack>=0?x.ack:0;paired=true;}}catch{}
- function persist(){try{if(token&&paired)localStorage.setItem(storageKey,JSON.stringify({base,token,ack,paired:true}));}catch{}}
- function ownsScreen(){if(document.hidden)return false;try{const lease=JSON.parse(localStorage.getItem(leaseKey)||'null'),now=Date.now();if(lease&&lease.owner!==owner&&lease.until>now)return false;localStorage.setItem(leaseKey,JSON.stringify({owner,until:now+12000}));return JSON.parse(localStorage.getItem(leaseKey)||'null')?.owner===owner;}catch{return true;}}
- function releaseScreen(){try{if(JSON.parse(localStorage.getItem(leaseKey)||'null')?.owner===owner)localStorage.removeItem(leaseKey);}catch{}}
- function reset(){const old=token;epoch++;token='';ack=0;paired=false;live=false;pin='';expires=0;try{if(JSON.parse(localStorage.getItem(storageKey)||'null')?.token===old)localStorage.removeItem(storageKey);sessionStorage.removeItem(storageKey);}catch{}button.textContent=words.title;forget.hidden=true;releaseScreen();}
- window.addEventListener('pagehide',releaseScreen);document.addEventListener('visibilitychange',()=>{if(document.hidden)releaseScreen();});
- async function call(host,route,data,key='',timeout=3500){const c=new AbortController(),t=setTimeout(()=>c.abort(),timeout);try{return await fetch(host+route,{method:'POST',headers:{'Content-Type':'application/json','X-Konandai-Token':key},body:JSON.stringify(data),mode:'cors',credentials:'omit',redirect:'error',cache:'no-store',targetAddressSpace:'local',signal:c.signal});}finally{clearTimeout(t)}}
- function code(){let n;const a=new Uint16Array(1);do{crypto.getRandomValues(a);n=a[0];}while(n>=60000);return String(n%10000).padStart(4,'0');}
- function newCode(){if(busy)return;reset();pin=code();nonce=Array.from(crypto.getRandomValues(new Uint8Array(24)),b=>b.toString(16).padStart(2,'0')).join('');base='http://konandai-'+pin+'.local:44724';expires=Date.now()+90000;digits.textContent=pin;hint.hidden=false;note.hidden=false;status.textContent=words.waiting;retry.hidden=false;forget.hidden=true;guardedTick();}
- button.onclick=()=>{hideControls();if(!dialog.open)dialog.showModal();if(paired){digits.textContent='';hint.hidden=true;note.hidden=true;status.textContent=live?words.connected:words.lost;forget.hidden=false;retry.hidden=false;}else if(!pin||Date.now()>=expires)newCode();};
- close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{if(!paired){epoch++;pin='';expires=0;releaseScreen();}});
- retry.onclick=newCode;forget.onclick=()=>{if(!busy){reset();dialog.close();}};
- async function tick(){if(busy||document.hidden||(!paired&&(!pin||!dialog.open))||!ownsScreen())return;const generation=epoch;busy=true;try{
- if(!paired){if(Date.now()>=expires){pin='';digits.textContent='';status.textContent=words.expired;return;}const r=await call(base,'/local/code-pair',{code:pin,nonce},'',4000);if(generation!==epoch)return;if(!r.ok)return;const x=await r.json();if(generation!==epoch||!/^[a-f0-9]{48}$/.test(x.token))return;token=x.token;ack=0;paired=true;persist();digits.textContent='';status.textContent=words.connected;forget.hidden=false;}
- if(typeof catalog==='undefined'||catalog.length!==16)return;const saved=JSON.parse(localStorage.getItem(storageKey)||'null');if(saved?.token!==token){reset();return;}if(Number.isSafeInteger(saved.ack))ack=Math.max(ack,saved.ack);
- const r=await call(base,'/local/tick',{release:0,ready:true,screenName:/iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)?'iPad':/Android/.test(navigator.userAgent)?'Android tablet':'Computer',ack,channel:selected,channels:catalog.map(c=>c.title),volume,muted:actualMute(),standby,playing,guide:$('guide').open},token);if(generation!==epoch)return;if(r.status===401){reset();status.textContent=words.lost;return;}if(!r.ok)throw Error('tick');const x=await r.json();if(generation!==epoch||!x.paired)return;const first=!live;live=true;button.textContent=words.connected;for(const c of x.commands||[]){if(!Number.isSafeInteger(c.id)||c.id<=ack)continue;runControl(c.action,c.channel);ack=c.id;}persist();if(first&&dialog.open){status.textContent=words.connected;dialog.close();}
- }catch{if(generation!==epoch)return;if(paired){live=false;button.textContent=words.title;status.textContent=words.lost;}else{try{const permission=await navigator.permissions.query({name:'local-network'});if(permission.state==='denied')status.textContent=words.denied;}catch{}}}finally{busy=false;}}
- async function guardedTick(){if(busy||document.hidden||(!paired&&!pin))return;if(navigator.locks){try{await navigator.locks.request('konandai-public-remote-tick',{ifAvailable:true},async lock=>{if(lock)await tick();});return;}catch{}}await tick();}
- setInterval(guardedTick,1000);guardedTick();
+ const hint=document.createElement('p'),digits=document.createElement('strong');digits.id='publicPairCode';digits.setAttribute('aria-live','polite');const status=document.createElement('p');status.setAttribute('role','status');
+ const retry=document.createElement('button');retry.textContent=words.retry;const approve=document.createElement('button');approve.textContent=words.approve;const reject=document.createElement('button');reject.textContent=words.reject;const forget=document.createElement('button');forget.textContent=words.forget;dialog.append(header,hint,digits,status,approve,reject,retry,forget);$('tv').append(dialog);
+ let link=null,initial=false,live=false,accepted=false,ready=false,ack=0,pair=null,next=0,delay=3000;
+ function owns(){if(document.hidden)return false;try{const x=JSON.parse(localStorage.getItem(lease)||'null');if(x&&x.owner!==owner&&x.until>Date.now())return false;localStorage.setItem(lease,JSON.stringify({owner,until:Date.now()+15000}));return true}catch{return true}}
+ function release(){try{if(JSON.parse(localStorage.getItem(lease)||'null')?.owner===owner)localStorage.removeItem(lease)}catch{}}
+ function render(message,code='',confirmation=false){status.textContent=message;digits.textContent=code;hint.textContent=confirmation?words.verify:code?words.hint:'';approve.hidden=reject.hidden=!confirmation;retry.hidden=confirmation;forget.hidden=!saved}
+ function save(p){saved=p;try{localStorage.setItem(key,JSON.stringify(p));localStorage.removeItem('konandai.public.remote')}catch{}}
+ function stop(){link?.stop();link=null;live=ready=accepted=false;ack=0;button.textContent=words.title}
+ function failed(reason){stop();if(initial){render(['direct-connection-failed','negotiation-failed'].includes(reason)?words.failed:words.expired);initial=false}else{next=Date.now()+delay;delay=Math.min(30000,delay*2);render(words.lost)}}
+ function state(){if(!ready||!link||!Array.isArray(catalog)||catalog.length!==16)return;link.send({type:'state',name:'Konandai TV',ack,channel:selected,channels:catalog.map(c=>String(c.title).slice(0,120)),volume,muted:actualMute(),standby,playing,guide:$('guide').open})}
+ function start(isNew){if(!owns()){render(words.other);return}stop();initial=isNew;accepted=false;pair=isNew?{key:KonandaiRtc.randomHex(32),id:KonandaiRtc.randomHex(16)}:saved;ack=0;
+  if(!pair)return;render(isNew?words.connecting:words.lost);
+  const x=new KonandaiRtc.Link('tv',{
+   signal:m=>{if(link!==x)return;if(m.type==='code')render(words.waiting,m.code)},
+   match:m=>{if(link!==x)return;if(m.resume&&!initial){accepted=true;x.offer()}else if(initial){render(words.verify,m.verify,true)}},
+   open:()=>{if(link!==x||!accepted){x.stop();return}live=true;x.send({type:'hello',protocol:1,key:pair.key,id:pair.id});},
+   message:m=>{if(link!==x||!accepted)return;
+    if(m.type==='hello-ack'&&!ready&&m.protocol===1){ready=true;x.ready();save(pair);initial=false;delay=3000;button.textContent=words.connected;render(words.connected);dialog.close();state();return}
+    if(!ready||!owns()||m.type!=='command'||!Number.isSafeInteger(m.id)||m.id<=ack||m.id>1000000000||!actions.has(m.action)||(m.action==='channel'&&(!Number.isInteger(m.channel)||m.channel<1||m.channel>16)))return;
+    runControl(m.action,m.channel);ack=m.id;state();
+   },error:reason=>{if(link===x)failed(reason)}
+  });link=x;x.start(isNew?{type:'create'}:{type:'resume',role:'tv',key:pair.key});
+ }
+ button.onclick=()=>{hideControls();if(!dialog.open)dialog.showModal();if(live&&ready){render(words.connected);return}if(initial&&link)return;if(saved){render(words.lost);if(!link)start(false)}else start(true)};
+ retry.onclick=()=>start(true);approve.onclick=()=>{if(initial&&link&&!accepted){accepted=true;render(words.connecting);link.offer()}};
+ reject.onclick=()=>{link?.reject();stop();initial=false;render(words.expired);next=Date.now()+3000};
+ forget.onclick=()=>{stop();initial=false;saved=null;try{localStorage.removeItem(key)}catch{}render(words.expired)};
+ close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{if(initial&&!ready){stop();initial=false;next=Date.now()+3000}});
+ function tick(){if(document.hidden||(!link&&!saved&&!initial))return;if(!owns()){if(link)stop();return}if(!link&&saved&&!initial&&Date.now()>=next)start(false);if(ready)state()}
+ window.addEventListener('pagehide',()=>{stop();release()});document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();initial=false;release()}else{next=0;tick()}});
+ setInterval(tick,850);tick();
 })();
