@@ -9,3 +9,7 @@ Deployment: from this directory, run wrangler deploy --config wrangler.jsonc usi
 Sources: rtc-core.js is the shared engine; rtc-tv.js is the PWA adapter; rtc-remote.js is the Android adapter. The published appliance.js includes the core and TV adapter; the Android rtc-remote.js asset includes the core and remote adapter. Keep these synchronized when changing the protocol. Native Android UI remains separate from the local WebView engine.
 
 Live regression: set PLAYWRIGHT_MODULE to the Playwright module path, then run node test-live.cjs ../tv/releases/8 . . The test uses two real Chromium sessions and the deployed Worker, not a mocked transport. Physical iPad Safari and Android WebView acceptance remain necessary.
+
+The PWA supports multiple independently paired remotes. Each Add remote approval creates a separate key, direct connection, acknowledgement sequence and reconnect state. Existing single-pair storage is migrated on the first change to the saved list. Forget removes only the chosen remote. No remote APK or worker protocol change is required.
+
+Multiple-remote live regression: set PLAYWRIGHT_MODULE to the Playwright module path, then run node tv-signaling/test-multi-remote.cjs from the repository root. The test starts with release 10, upgrades to the canonical TV source, and exercises two real WebRTC remote engines and saved pairing recovery.

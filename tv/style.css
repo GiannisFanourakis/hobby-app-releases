@@ -49,3 +49,7 @@ html.cursor-idle #menuToggle:not([aria-expanded="true"]):not(:focus-visible){opa
 #publicPairDialog label,#publicPairDialog input,#publicPairDialog button:not(.guideHead button){display:block;width:100%;margin:.65rem 0}
 #publicPairDialog input{padding:.75rem;background:#22262c;color:white;border:1px solid #777;border-radius:6px;font-size:1.1rem;box-sizing:border-box}
 #publicPairCode{display:block;color:#f1b85d;font-size:clamp(2rem,10vw,5rem);letter-spacing:.15em;text-align:center}
+
+#publicPairList .publicPairRow{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:4px 0}
+#publicPairDialog .publicPairRow button{width:auto;margin:4px 0 4px auto;flex-shrink:0}
+#publicPairList .publicPairRow span{flex:1;overflow-wrap:anywhere}

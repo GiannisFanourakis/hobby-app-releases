@@ -1,0 +1,2788 @@
+{
+  "schema": 1,
+  "channels": [
+    {
+      "number": 1,
+      "title": "NHKワールド・プレミアム",
+      "kind": "hls",
+      "source": "https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8"
+    },
+    {
+      "number": 2,
+      "title": "懐かしの時代劇",
+      "kind": "recorded",
+      "programmes": [
+        {
+          "id": "9QyhZmSPDts",
+          "title": "暴れん坊将軍 第1話",
+          "seconds": 2791
+        },
+        {
+          "id": "leo46PS45-o",
+          "title": "暴れん坊将軍 第2話",
+          "seconds": 2788
+        },
+        {
+          "id": "ah2c2heF-wY",
+          "title": "大岡越前 第4話",
+          "seconds": 2732
+        },
+        {
+          "id": "8YZojyTbjfQ",
+          "title": "大岡越前 第5話",
+          "seconds": 2734
+        },
+        {
+          "id": "pyeD4MVQhRI",
+          "title": "大岡越前 第6話",
+          "seconds": 2734
+        },
+        {
+          "id": "8Wx-Sa_t6JA",
+          "title": "大岡越前 第7話",
+          "seconds": 2731
+        },
+        {
+          "id": "z7xDCvdyFW8",
+          "title": "大岡越前 第8話",
+          "seconds": 2730
+        },
+        {
+          "id": "ea_6A7_F8xc",
+          "title": "暴れん坊将軍 II 第131話",
+          "seconds": 2760
+        },
+        {
+          "id": "DEorkoSHTWk",
+          "title": "暴れん坊将軍 II 第132話",
+          "seconds": 2760
+        },
+        {
+          "id": "SWN3BMy3SV8",
+          "title": "暴れん坊将軍 II 第133話",
+          "seconds": 2760
+        },
+        {
+          "id": "wUhDjMaphyc",
+          "title": "暴れん坊将軍 II 第134話",
+          "seconds": 2760
+        },
+        {
+          "id": "kWK2oWCVLCk",
+          "title": "暴れん坊将軍 II 第135話",
+          "seconds": 2760
+        },
+        {
+          "id": "YREfIjw79og",
+          "title": "暴れん坊将軍 II 第136話",
+          "seconds": 2760
+        },
+        {
+          "id": "8FBfnA7pAWI",
+          "title": "暴れん坊将軍 II 第137話",
+          "seconds": 2760
+        },
+        {
+          "id": "R1aEbZTwe5Y",
+          "title": "暴れん坊将軍 II 第138話",
+          "seconds": 2760
+        },
+        {
+          "id": "CMHGrWqlvrE",
+          "title": "暴れん坊将軍 II 第139話",
+          "seconds": 2760
+        },
+        {
+          "id": "17lIQqygJnY",
+          "title": "暴れん坊将軍 II 第140話",
+          "seconds": 2760
+        },
+        {
+          "id": "-C69I1K9ZvY",
+          "title": "暴れん坊将軍 II 第141話",
+          "seconds": 2760
+        },
+        {
+          "id": "U_xgUF3zyAo",
+          "title": "暴れん坊将軍 II 第142話",
+          "seconds": 2760
+        },
+        {
+          "id": "JM9vttvCDW4",
+          "title": "暴れん坊将軍 II 第143話",
+          "seconds": 2760
+        },
+        {
+          "id": "yWxseLea9UU",
+          "title": "暴れん坊将軍 II 第144話",
+          "seconds": 2760
+        },
+        {
+          "id": "6it5Z1IjBtk",
+          "title": "暴れん坊将軍 II 第145話",
+          "seconds": 2760
+        },
+        {
+          "id": "aqLv6IRkVJA",
+          "title": "暴れん坊将軍 II 第146話",
+          "seconds": 2760
+        },
+        {
+          "id": "hJNzv1kwK3w",
+          "title": "暴れん坊将軍 II 第147話",
+          "seconds": 2760
+        },
+        {
+          "id": "d7GVGFZfvNo",
+          "title": "暴れん坊将軍 II 第148話",
+          "seconds": 2760
+        },
+        {
+          "id": "B8sb0NFZi3M",
+          "title": "暴れん坊将軍 II 第149話",
+          "seconds": 2760
+        },
+        {
+          "id": "LoIMhbuupio",
+          "title": "暴れん坊将軍 II 第150話",
+          "seconds": 2760
+        },
+        {
+          "id": "ghFzLG61BKw",
+          "title": "暴れん坊将軍 II 第151話",
+          "seconds": 2760
+        },
+        {
+          "id": "fkTLAWWbqmE",
+          "title": "暴れん坊将軍 II 第152話",
+          "seconds": 2760
+        },
+        {
+          "id": "YNTV-Fskw8Y",
+          "title": "暴れん坊将軍 II 第153話",
+          "seconds": 2760
+        },
+        {
+          "id": "Z8xUy5txJGc",
+          "title": "暴れん坊将軍 II 第154話",
+          "seconds": 2760
+        },
+        {
+          "id": "ZJOFeUWOH90",
+          "title": "暴れん坊将軍 II 第155話",
+          "seconds": 2760
+        },
+        {
+          "id": "RlrOO2HoWpg",
+          "title": "暴れん坊将軍 II 第156話",
+          "seconds": 2760
+        },
+        {
+          "id": "ijOHYMtacBs",
+          "title": "暴れん坊将軍 II 第157話",
+          "seconds": 2760
+        },
+        {
+          "id": "mQNePlpqoIE",
+          "title": "暴れん坊将軍 II 第158話",
+          "seconds": 2760
+        },
+        {
+          "id": "VyDJcksA4UA",
+          "title": "暴れん坊将軍 II 第159話",
+          "seconds": 2760
+        },
+        {
+          "id": "ecI2sRLlU-A",
+          "title": "暴れん坊将軍 II 第160話",
+          "seconds": 2760
+        },
+        {
+          "id": "cAH_aMpIZHA",
+          "title": "暴れん坊将軍 II 第161話",
+          "seconds": 2760
+        },
+        {
+          "id": "GK0ujv8D4tQ",
+          "title": "暴れん坊将軍 II 第162話",
+          "seconds": 2761
+        },
+        {
+          "id": "Rqa_u_v4qfA",
+          "title": "暴れん坊将軍 II 第163話",
+          "seconds": 2759
+        },
+        {
+          "id": "LIKyz1QfBc0",
+          "title": "暴れん坊将軍 II 第164話",
+          "seconds": 2759
+        },
+        {
+          "id": "aW3C4B-nipc",
+          "title": "暴れん坊将軍 II 第165話",
+          "seconds": 2759
+        },
+        {
+          "id": "IFLfGRzootQ",
+          "title": "暴れん坊将軍 II 第166話",
+          "seconds": 2759
+        },
+        {
+          "id": "wJ6DMTzvycg",
+          "title": "暴れん坊将軍 II 第167話",
+          "seconds": 2760
+        },
+        {
+          "id": "DBdSofL2kbI",
+          "title": "暴れん坊将軍 II 第168話",
+          "seconds": 2760
+        },
+        {
+          "id": "wSXZgFnJBxQ",
+          "title": "暴れん坊将軍 II 第169話",
+          "seconds": 2760
+        },
+        {
+          "id": "baa8bmzJA-Q",
+          "title": "暴れん坊将軍 II 第170話",
+          "seconds": 2760
+        },
+        {
+          "id": "r7pDO5ULA7s",
+          "title": "暴れん坊将軍 II 第171話",
+          "seconds": 2760
+        },
+        {
+          "id": "4lpyZEOQOx4",
+          "title": "暴れん坊将軍 II 第172話",
+          "seconds": 2760
+        },
+        {
+          "id": "-HuQit4s6Bo",
+          "title": "暴れん坊将軍 II 第173話",
+          "seconds": 2760
+        },
+        {
+          "id": "c_VwoSojjeg",
+          "title": "暴れん坊将軍 II 第174話",
+          "seconds": 2760
+        },
+        {
+          "id": "jXpQhRthjSc",
+          "title": "暴れん坊将軍 II 第175話",
+          "seconds": 2760
+        },
+        {
+          "id": "hWnL6yc6mVg",
+          "title": "暴れん坊将軍 II 第176話",
+          "seconds": 2760
+        },
+        {
+          "id": "uRtLb-rx8ZY",
+          "title": "暴れん坊将軍 II 第177話",
+          "seconds": 2760
+        },
+        {
+          "id": "z8_zSb37PU8",
+          "title": "暴れん坊将軍 II 第178話",
+          "seconds": 2761
+        },
+        {
+          "id": "ZQRZ_7rWgJU",
+          "title": "暴れん坊将軍 II 第179話",
+          "seconds": 2760
+        },
+        {
+          "id": "_H3X1qbEyOg",
+          "title": "暴れん坊将軍 II 第180話",
+          "seconds": 2760
+        },
+        {
+          "id": "54jJlGXwMno",
+          "title": "銭形平次 II 第1-2話",
+          "seconds": 7017
+        },
+        {
+          "id": "zwkXdZ9J5oY",
+          "title": "銭形平次 II 第3-4話",
+          "seconds": 5532
+        },
+        {
+          "id": "-kvEhVELxFA",
+          "title": "銭形平次 II 第5-6話",
+          "seconds": 5531
+        },
+        {
+          "id": "6FZamqz3Wwo",
+          "title": "銭形平次 II 第7–8話",
+          "seconds": 5531
+        },
+        {
+          "id": "YeQ7ETTWXJI",
+          "title": "銭形平次 II 第9–10話",
+          "seconds": 7011
+        },
+        {
+          "id": "ahrVklKHXsk",
+          "title": "銭形平次 II 第11–12話",
+          "seconds": 5531
+        },
+        {
+          "id": "BvPyPKNwQTE",
+          "title": "御家人斬九郎 V 第1–3話",
+          "seconds": 8366
+        },
+        {
+          "id": "pB4WrRXswlg",
+          "title": "The Magistrate’s Justice 第1-2話",
+          "seconds": 5613
+        },
+        {
+          "id": "Kj4QgpZTR5Q",
+          "title": "The Magistrate’s Justice 第3-4話",
+          "seconds": 5616
+        },
+        {
+          "id": "wzFQNeT7B_0",
+          "title": "The Magistrate’s Justice 第5-6話",
+          "seconds": 5611
+        },
+        {
+          "id": "er0MMCUfrRA",
+          "title": "The Magistrate’s Justice 第7-8話",
+          "seconds": 5613
+        },
+        {
+          "id": "xa9M-gX0znQ",
+          "title": "The Magistrate’s Justice 第9-10話",
+          "seconds": 5615
+        },
+        {
+          "id": "ZIZXFMhfq6k",
+          "title": "The Magistrate’s Justice 第11-12話",
+          "seconds": 5612
+        },
+        {
+          "id": "r0hgOo_MZ-c",
+          "title": "The Magistrate’s Justice 第13-14話",
+          "seconds": 5613
+        },
+        {
+          "id": "L1RvqGLdfUw",
+          "title": "Abarenbo Shogun Ⅱ EP100 • Showdown in the Courthouse: Yoshimune vs. Echizen! | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "B0mufjEwixE",
+          "title": "Abarenbo Shogun Ⅱ EP101 • Love Lost in the Spring Breeze | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "zz76OGqZkkA",
+          "title": "Abarenbo Shogun Ⅱ EP102 • The Fight of The Pledged Group | ENG SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "fTgbPa6SEHw",
+          "title": "Abarenbo Shogun Ⅱ EP103 • An Emergency! The Bride Candidates Assemble! | ENG SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "3HZioCTqbHk",
+          "title": "Abarenbo Shogun Ⅱ EP104 • Mother's Tragic Story of the Spider Woman! | ENG SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "R43D18M-f8Y",
+          "title": "Abarenbo Shogun Ⅱ EP105 • A False Love and Revenge After Seven Years! | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "_iF57mkEp6U",
+          "title": "Abarenbo Shogun Ⅱ EP116 • Shuddering Terror! The Hot Spring Village Beauty | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "kwTmfZ1s3jU",
+          "title": "Abarenbo Shogun Ⅱ EP120 • A Narrow Escape! The Beautiful Decoy | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "8G2pyMunTYw",
+          "title": "Abarenbo Shogun Ⅱ EP122 • A Secret Vow of A Dream for 1,000 ryo | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "Zj3aduH5m0c",
+          "title": "Abarenbo Shogun Ⅱ EP123 • The Beauty from the Southern Islands, A Dazzling Revenge! | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "s_Z9Yg2Hj1U",
+          "title": "Abarenbo Shogun Ⅱ EP125 • A sacred refuge for women… The merciless sanctuary! | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "wV0npPG43Lc",
+          "title": "Abarenbo Shogun Ⅱ EP126 • The Festival Music Invites Assassins! | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "6gNfiz5BwK4",
+          "title": "Abarenbo Shogun Ⅱ EP127 • A Man's Promise! The Roar of Kishu | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "xlqExwv6Ihs",
+          "title": "Abarenbo Shogun Ⅱ EP128 • A Presumptuous Husband Carrying a Demon on His Back! | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "iZZ-_btwibA",
+          "title": "Abarenbo Shogun Ⅱ EP129 • The Night Sky Ablaze! The Cursed Comet | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "yLlHXXQ2fU8",
+          "title": "Abarenbo Shogun Ⅱ EP130 • Benten-sama's Sweet Temptation! | MULTI-SUB",
+          "seconds": 2760
+        },
+        {
+          "id": "xZFx2GYEHzU",
+          "title": "Abarenbo Shogun Ⅱ Full Episode 106 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "knpdZyxKoCI",
+          "title": "Abarenbo Shogun Ⅱ Full Episode 107 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "PAXw1w0Lpmw",
+          "title": "Abarenbo Shogun Ⅱ Full Episode 108 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "eFXH-5Bbipk",
+          "title": "Abarenbo Shogun Ⅱ Full Episode 109 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "Av6GzATJZ2o",
+          "title": "Abarenbo Shogun Ⅱ Full Episode 110 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "bggfZC04BcI",
+          "title": "Bloody Account of The Shogun's Guard | Full Episode 1-3 | English Subtitle",
+          "seconds": 11109
+        },
+        {
+          "id": "beJCn8uMAcs",
+          "title": "EPIC SAMURAI DRAMA: A Samurai's Sorrow (Full Episode 1-3) | EN SUB",
+          "seconds": 8375
+        },
+        {
+          "id": "Hw4Rom1dgwY",
+          "title": "Four Beast Guardians 2: The Great Battle | 1990 • Jidaigeki Special • Subtitles",
+          "seconds": 8408
+        },
+        {
+          "id": "d8S-2pOGkaE",
+          "title": "Four Beast Guardians 3: The Great Counterattack | 1991 • Jidaigeki Special • Subtitles",
+          "seconds": 8428
+        },
+        {
+          "id": "tcVQ5ouR8Uc",
+          "title": "Four Beast Guardians 4: Scarecrow Hanbei's Lone Journey | 1992 • Jidaigeki Special • Subtitles",
+          "seconds": 8466
+        },
+        {
+          "id": "YVkeugYKn5w",
+          "title": "Four Beast Guardians 5: Scarecrow Hanbei's Lawless Journey | 1993 • Jidaigeki Special • Subtitles",
+          "seconds": 8471
+        },
+        {
+          "id": "hplZCNBIbRM",
+          "title": "Four Beast Guardians: Duel at Hell's Fortress | 1990 • Jidaigeki Special • Subtitles",
+          "seconds": 8434
+        },
+        {
+          "id": "RzeXCWi03Z4",
+          "title": "FURIN KAZAN | 2006 • Full Movie • Subtitles",
+          "seconds": 7172
+        },
+        {
+          "id": "2brI2qw1Gwk",
+          "title": "Hachobori Seven Full Episode 1-3 | English Sub",
+          "seconds": 8066
+        },
+        {
+          "id": "srq52czWLKU",
+          "title": "Hayato is Coming Full Episode 1-3 | 24/7 SAMURAI-SHINOBI | English Sub",
+          "seconds": 8346
+        },
+        {
+          "id": "WrBFKs2mggs",
+          "title": "Hayato is Coming Full Episode 3 | SAMURAI VS NINJA | English Sub",
+          "seconds": 2794
+        },
+        {
+          "id": "4-mx8GM2QdM",
+          "title": "Hayato is Coming Full Episode 4 | SAMURAI VS NINJA | English Sub",
+          "seconds": 2797
+        },
+        {
+          "id": "AemxInP7RQ8",
+          "title": "Hayato is Coming Full Episode 5 | SAMURAI VS NINJA | English Sub",
+          "seconds": 2795
+        },
+        {
+          "id": "L13p_6pUDaQ",
+          "title": "Magistrate Ooka Eichizen Season 2 | Full Episode 1-3 | English Subtitle",
+          "seconds": 8184
+        },
+        {
+          "id": "Tj8-1IJZAe8",
+          "title": "Masked Blade #1 • The Double-Sided Notebook | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "vHwYhGq1imU",
+          "title": "Masked Blade #2 • The Distinguished Event of the Falcon Presentation | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "NkNvl2gkrBQ",
+          "title": "Masked Blade #3 • The Elegant Festival | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "ALUpvfX2ycI",
+          "title": "Masked Blade #4 • The Elegant Ronin's Poetic Song | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "MY9DMWEwxb8",
+          "title": "Masked Blade #5 • An Exquisite Midarebayashi | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "0_HLMygBonc",
+          "title": "Masked Blade #6 • An Elegant Play About Revenge | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "XuxdPcL13Zw",
+          "title": "Masked Blade #7 • The Elegant Song of Azuma | MULTI-SUB",
+          "seconds": 2790
+        },
+        {
+          "id": "C0GiKUTIjro",
+          "title": "Masked Blade #8 • The Elegant Transformation of the Emblem of the Three Leaves | MULTI-SUB",
+          "seconds": 2790
+        },
+        {
+          "id": "_D2oFmijJRw",
+          "title": "Masked Blade #9 • The Elegant Ruffian Hunt | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "JeCRkaRgKMU",
+          "title": "Masked Blade #10 • An Elegant Temari Story | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "sFt3CgzYQdM",
+          "title": "Masked Blade #11 • The Elegant Destruction of the Ukyo-e | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "yyluGzdLUGU",
+          "title": "Masked Blade #12 • The Elegant Scandal of the Snake Woman | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "9cfBGCRHGNw",
+          "title": "Masked Blade #13 • An Elegant Love for a Maiden | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "qbfNMpspuQA",
+          "title": "Masked Blade #14 • Unusual Stories of the Ryukyu Envoys | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "mko5qH-I9rE",
+          "title": "Masked Blade #15 • Come in, Kotaro | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "5X6VPE95vbE",
+          "title": "Masked Blade #16 • Certificate of Vengeance | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "2sk5_RG3XrQ",
+          "title": "Masked Blade #17 • The Wayward Bird | MULTI-SUB",
+          "seconds": 2794
+        },
+        {
+          "id": "9Vxn-cXjILo",
+          "title": "Masked Blade #18 • Friendship, The Dance of Snow | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "9vFUNe_x-PE",
+          "title": "Masked Blade #19 • Apology for The Betrayal | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "nxXpfYB34eU",
+          "title": "Masked Blade #20 • The Strange Story of the Refuge Temple | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "zYcDSShBBPY",
+          "title": "Masked Blade #21 • Longing for Motherly Love | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "t3epJ4tAkHg",
+          "title": "Masked Blade #22 • The Harassed Princess | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "dJuFMQZvFuA",
+          "title": "Masked Blade #23 • The Song of Dawn | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "inh4LOzjUY8",
+          "title": "Masked Blade #24 • The Snapper Offering | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "j03SBJ-WtLk",
+          "title": "Masked Blade #25 • The Melody of Solitude | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "aFSq3ugZ6BM",
+          "title": "Masked Blade #26 • The Day Uheiji Will Be Beheaded | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "B6-oiPRMCs4",
+          "title": "Masked Blade #27 • Vengeful Flower Dancing in the Wind | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "w__fpuiErZg",
+          "title": "Masked Blade #28 • End of Darkness in the Moonlit Night | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "30-emSO1wbU",
+          "title": "Masked Blade #29 • The Yellow Crow | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "pqqaW1fVmUs",
+          "title": "Masked Blade #30 • The Compassion of the Swordsman | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "lpHDs3rJbmw",
+          "title": "Masked Blade #31 • The Flower that Blooms in the Shadow | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "cMK-Nj5VWBs",
+          "title": "Masked Blade #32 • Choshichiro Gets Captured | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "VdpNmd6WARc",
+          "title": "Masked Blade #33 • Shadows | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "X4x4UNVGjs8",
+          "title": "Masked Blade #34 • The Star That Will Shine in Sado | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "Rx_TqWH6hWQ",
+          "title": "Masked Blade #35 • The Samurai Newspaper | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "NSheEtpDy0E",
+          "title": "Masked Blade #36 • The Strange Story of the Crimson Camellia | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "k4Vm-ERiInQ",
+          "title": "Masked Blade #37 • The Mischievous Little Bird | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "uPe0ggVVTDE",
+          "title": "Masked Blade #38 • The Fuma Clan Conspiracy | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "tnj48mBSfnk",
+          "title": "Masked Blade #39 • The Criminal Hatamoto | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "cn-0-xBhRjI",
+          "title": "Masked Blade #40 • Nostalgia | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "tIcRQQOirtY",
+          "title": "Masked Blade #41 • My Land Is Calling Me | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "cvJPilM-GAc",
+          "title": "Masked Blade #42 • Lament in Edo | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "F3_d6RiQXXo",
+          "title": "Masked Blade #43 • Takubei's Lullaby | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "WMJeZtJ85P0",
+          "title": "Masked Blade #44 • Compassion of a Kunoichi | MULTI-SUB",
+          "seconds": 2806
+        },
+        {
+          "id": "GejlR01ynlY",
+          "title": "Masked Blade #45 • Newspaper Report | MULTI-SUB",
+          "seconds": 2805
+        },
+        {
+          "id": "pkeyt9bN8VM",
+          "title": "Nohime 2: The Samurai Bride (Full Movie) | ENG SUB",
+          "seconds": 6420
+        },
+        {
+          "id": "A66irkIGD3g",
+          "title": "Nohime: The Samurai Bride (Full Movie) | ENG SUB",
+          "seconds": 7157
+        },
+        {
+          "id": "lgdNJeEEJQ4",
+          "title": "PINWHEEL HAMAKICHI'S SPELL | Full Episode 1-2 | English Subtitle",
+          "seconds": 6999
+        },
+        {
+          "id": "xdw65pKbZTw",
+          "title": "Please Hire Me! Full Episode 1-3 | English Sub",
+          "seconds": 8388
+        },
+        {
+          "id": "ARlMzXyPETI",
+          "title": "SAMURAI COURIER | Full Episode 1-4 | English Subtitle",
+          "seconds": 11401
+        },
+        {
+          "id": "HWhbgqH5ymk",
+          "title": "SAMURAI DETECTIVE ONIHEI S2:E1 • One Last Wish | MULTI-SUB",
+          "seconds": 3835
+        },
+        {
+          "id": "rdxQtDaXqzs",
+          "title": "SAMURAI DETECTIVE ONIHEI S2:E2 • White Plum Allure | 2025 • Jidaigeki • Subtitles",
+          "seconds": 3426
+        },
+        {
+          "id": "DklxPX8XD1Y",
+          "title": "SAMURAI DETECTIVE ONIHEI S2:E3 • Two Righteous Swords | 2026 • Jidaigeki • Subtitles",
+          "seconds": 3682
+        },
+        {
+          "id": "Ug1IlCyeMd4",
+          "title": "Sanada Yukimura: The Man Shogun Ieyasu Feared Most | Full Episode 1-3",
+          "seconds": 8201
+        },
+        {
+          "id": "-LA5slaHyBk",
+          "title": "The Bored Samurai (1973) Full Episode 21 | ENG SUB",
+          "seconds": 2781
+        },
+        {
+          "id": "-CDDhSv8UdU",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 13 | ENG SUB",
+          "seconds": 2781
+        },
+        {
+          "id": "-aFvplRs-cs",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 14 | ENG SUB",
+          "seconds": 2782
+        },
+        {
+          "id": "veVd1HTpNSI",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 15 | ENG SUB",
+          "seconds": 2776
+        },
+        {
+          "id": "aDIspI6-guQ",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 16 | ENG SUB",
+          "seconds": 2782
+        },
+        {
+          "id": "5XhhtFst6bI",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 17 | ENG SUB",
+          "seconds": 2783
+        },
+        {
+          "id": "zp2PRcrHC2k",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 18 | ENG SUB",
+          "seconds": 2782
+        },
+        {
+          "id": "e2GTYQhwWSU",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 19 | ENG SUB",
+          "seconds": 2783
+        },
+        {
+          "id": "L2b5ZNVKXZg",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 20 | ENG SUB",
+          "seconds": 2782
+        },
+        {
+          "id": "GajuXX1wWY0",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 22 | ENG SUB",
+          "seconds": 2779
+        },
+        {
+          "id": "dulz7xjQwpQ",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 23 | ENG SUB",
+          "seconds": 2777
+        },
+        {
+          "id": "CVVyhXLS3kU",
+          "title": "The Bored Samurai (1973) Season 1 Full Episode 24 | ENG SUB",
+          "seconds": 2782
+        },
+        {
+          "id": "ruo4TeCK5LA",
+          "title": "The Edo Murders: Sasachi's First Case (Full Movie) | English Subtitle",
+          "seconds": 5598
+        },
+        {
+          "id": "o7Oy8KR8bXw",
+          "title": "The Edo Murders: Sashichi’s First Case (Full Movie) | English Subtitle",
+          "seconds": 5740
+        },
+        {
+          "id": "VZw7Vtrmp5I",
+          "title": "The Priest of Darkness - Kochiyama Soshun Full Episode 1-3 | English Sub",
+          "seconds": 8372
+        },
+        {
+          "id": "p6jSCId9YlM",
+          "title": "The Samurai's Justice Full Episode 1 | SAMURAI VS NINJA | English Sub",
+          "seconds": 2879
+        },
+        {
+          "id": "Gb-tgS3Ii_A",
+          "title": "The Samurai's Justice Full Episode 2 | SAMURAI VS NINJA | English Sub",
+          "seconds": 2876
+        },
+        {
+          "id": "M30iboTrdyM",
+          "title": "The Samurai's Justice Full Episode 3 | SAMURAI VS NINJA | English Sub",
+          "seconds": 2877
+        },
+        {
+          "id": "2s2httS92tk",
+          "title": "The Samurai's Justice Full Episode 4 | SAMURAI VS NINJA | English Sub",
+          "seconds": 2881
+        },
+        {
+          "id": "EeQKN4mP6C4",
+          "title": "The Veteran Trio Full Episode 1-5 | English Sub",
+          "seconds": 13436
+        },
+        {
+          "id": "78SxLDF4UWw",
+          "title": "The Yagyu Code 3: Conspiracy in Kyoto (Full Movie) | English Sub",
+          "seconds": 7011
+        },
+        {
+          "id": "nrMcGJ0ZZL8",
+          "title": "The Yagyu Conspiracy (Full Movie) | English Sub",
+          "seconds": 6786
+        },
+        {
+          "id": "rVU0p8ASrWo",
+          "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 111 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "w66I3ujYXBg",
+          "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 112 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "ipTJ4K8dMns",
+          "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 113 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "-nsPXGxXScA",
+          "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 114 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "mGsqQUSQjsI",
+          "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 115 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "J6BsU_pBKTU",
+          "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 117 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "l0jSZnrgobY",
+          "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 118 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "nSnQEyGOevc",
+          "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 119 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "7x2UyLxwAI0",
+          "title": "The Yoshimune Chronicle: Abarenbo Shogun II Full Episode 124 | English Sub",
+          "seconds": 2760
+        },
+        {
+          "id": "ehk4Yfj1k5A",
+          "title": "Undercover Geisha  Full Episode 1-3 | English Subtitled",
+          "seconds": 8531
+        },
+        {
+          "id": "hx8rcdD805k",
+          "title": "Undercover Spy Asahina 2 | Full Episode 1-3 | English Sub",
+          "seconds": 8381
+        },
+        {
+          "id": "Cg4LkLAl-0o",
+          "title": "Undercover Spy Asahina Full Episode 1~3 | English Sub",
+          "seconds": 8381
+        },
+        {
+          "id": "ryFEc2Gx2Ys",
+          "title": "Unified Shadows Season 1 | Full Episode 1-3 | ENG SUB",
+          "seconds": 8510
+        },
+        {
+          "id": "fBFciVaPqkg",
+          "title": "Unified Shadows Season 2 | Full Episode 1-3 | ENG SUB",
+          "seconds": 8509
+        },
+        {
+          "id": "mqnH2SQ2CM0",
+          "title": "Wandering Wolf: Ryu The Branded Cross | Full Episode 1-5 | English Subtitle",
+          "seconds": 14195
+        },
+        {
+          "id": "_wLpek5XJ70",
+          "title": "Warlord of the Underworld (FULL MOVIE) | ENG SUB",
+          "seconds": 8721
+        },
+        {
+          "id": "O2li_ZBqEO8",
+          "title": "ZANKURO Season 2: Samurai Action with a Playboy Twist | Full Episode 1-3 (Eng Sub)",
+          "seconds": 9797
+        },
+        {
+          "id": "g0XuU-xHoJc",
+          "title": "ZANKURO Season 4 | Full Episode 1-3 (Eng Sub)",
+          "seconds": 9801
+        },
+        {
+          "id": "zBaH9ljSKsQ",
+          "title": "ZANKURO: Samurai Action with a Playboy Twist | Full Episode 1-3 (Eng Sub)",
+          "seconds": 9841
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "日テレNEWS LIVE",
+      "kind": "live",
+      "handle": "ntv_news",
+      "source": "https://www.youtube.com/@ntv_news/live",
+      "videoId": "HiJH5mit9zs",
+      "programmeTitle": "【“私的訓練”陸自隊員死亡】小泉防衛相への詳細報告は報道後に  “空白の2か月半”報告体制に「課題」も──ニュースまとめ （日テレNEWS LIVE） 2026-12-16 08:38",
+      "checked": "2026-12-16T06:38:15.517Z"
+    },
+    {
+      "number": 4,
+      "title": "ANNニュース",
+      "kind": "live",
+      "handle": "ANNnewsCH",
+      "source": "https://www.youtube.com/@ANNnewsCH/live",
+      "videoId": "qmI4q1RhNMI",
+      "programmeTitle": "【私的訓練で陸自隊員死亡】指導役の「相部屋」に運ばれたか/高市総理「報告のあり方含め反省を」/など【ニュースまとめ】(2026年12月15日～16日) ANN/テレ朝 LIVE 2026-12-16 08:38",
+      "checked": "2026-12-16T06:38:15.705Z"
+    },
+    {
+      "number": 5,
+      "title": "TBS NEWS DIG",
+      "kind": "live",
+      "handle": "tbsnewsdig",
+      "source": "https://www.youtube.com/@tbsnewsdig/live",
+      "videoId": "erWnX5Shd9I",
+      "programmeTitle": "【“私的訓練”で25歳自衛官死亡】高市総理「厳正に対処する」小泉防衛大臣「知らないことを隠蔽するわけない」/なぜ「格闘技イベント」と報告？陸自トップの釈明【最新ニュースまとめ】 2026-12-16 08:38",
+      "checked": "2026-12-16T06:38:15.859Z"
+    },
+    {
+      "number": 6,
+      "title": "FNNニュース",
+      "kind": "live",
+      "handle": "FNNnewsCH",
+      "source": "https://www.youtube.com/@FNNnewsCH/live",
+      "videoId": "oYVMXtlJspQ",
+      "programmeTitle": "【イッキ見】最新ニュース 12月16日昼〈FNNプライムオンライン〉 2026-12-16 08:38",
+      "checked": "2026-12-16T06:38:18.928Z"
+    },
+    {
+      "number": 7,
+      "title": "ウェザーニュースLiVE",
+      "kind": "live",
+      "handle": "weathernews",
+      "source": "https://www.youtube.com/@weathernews/live",
+      "videoId": "ySPcPVeojs0",
+      "programmeTitle": "【ライブ】最新天気ニュース・地震情報 2026年12月16日(水)／西日本は天気下り坂 雨が降り出す関東は南部ほど雲多く寒い〈ウェザーニュースLiVEアフタヌーン・駒木結衣／宇野沢達也〉 2026-12-16 08:38",
+      "checked": "2026-12-16T06:38:19.556Z"
+    },
+    {
+      "number": 8,
+      "title": "テレビ神奈川 ニュース（録画）",
+      "kind": "recorded",
+      "handle": "tvknewslink",
+      "source": "https://www.youtube.com/@tvknewslink/videos",
+      "programmes": [
+        {
+          "id": "3DRg64dwk3M",
+          "title": "【記者が見た2026】「横浜市政」前市長パワハラ問題・新市長誕生・動物園の赤ちゃん 等【News Linkオンライン】",
+          "seconds": 626
+        },
+        {
+          "id": "uS3_gDfPyyw",
+          "title": "清川村長選　現職と元村議の男性が出馬会見",
+          "seconds": 140
+        },
+        {
+          "id": "WC2uc77pY7M",
+          "title": "横浜高校・織田翔希投手が巨人入り決断「松井監督のもとで野球がしたい」",
+          "seconds": 147
+        },
+        {
+          "id": "CTs4J-ry7W4",
+          "title": "武豊騎手「デビュー４０周年記念展」内覧会に登場　有馬記念へ意気込み",
+          "seconds": 129
+        },
+        {
+          "id": "qzPtwWssmF8",
+          "title": "【出演】逗子市長選挙で初当選を果たした高野毅氏に今後の市政を聞く【News Linkオンライン】",
+          "seconds": 568
+        },
+        {
+          "id": "aoqDmNMd2V4",
+          "title": "【記者が見た2026】「神奈川県政」衆院選で自民全勝・やまゆり園事件10年・ベトナムとの関係強化 等【News Linkオンライン】",
+          "seconds": 685
+        },
+        {
+          "id": "uuoVw1XNcUk",
+          "title": "巨人・松井監督「ご縁があること願っている」ドラ１横浜高・織田と面談",
+          "seconds": 171
+        },
+        {
+          "id": "eNYb1fJmmXY",
+          "title": "【記者が見た2026】「川崎市政」1年の振り返り・官製談合事件・視聴者が見たニュースは【News Linkオンライン】",
+          "seconds": 611
+        },
+        {
+          "id": "bbMxGMUSLSU",
+          "title": "【記者が見た2026】「神奈川県の司法」1年の裁判振り返り・闇バイトによる強盗致死事件の判決 等【News Linkオンライン】",
+          "seconds": 649
+        },
+        {
+          "id": "XRlrOQAawMk",
+          "title": "【出演】大井町長選挙で初当選を果たした熊沢清治氏に今後の町政を聞く【News Linkオンライン】",
+          "seconds": 571
+        },
+        {
+          "id": "uy3XbAASoxY",
+          "title": "横浜DeNAベイスターズ新入団選手記者発表会 6人のルーキーが活躍誓う【News Linkオンライン】",
+          "seconds": 212
+        },
+        {
+          "id": "dYZ_2qwxN4U",
+          "title": "【きょうの！KANAGAWA大発見】“未(ひつじ)”の干支だるま作りがピーク / 平塚市 荒井だるま屋　2026年12月OA【News Linkオンライン】",
+          "seconds": 320
+        },
+        {
+          "id": "cu2JW8rhGKI",
+          "title": "くぼてんきのお天気LINK  2026年12月「年末年始の天気」【News Linkオンライン】",
+          "seconds": 175
+        },
+        {
+          "id": "dDkT1-VSvjU",
+          "title": "【解説】宮城県の山中で2人遺体発見から1週間　事件の経緯・捜査の焦点【News Linkオンライン】",
+          "seconds": 263
+        },
+        {
+          "id": "AR7g0oJXx_o",
+          "title": "海産物の不漁や価格高騰のなか 横須賀市の電気工事会社がクルマエビ養殖　突拍子もない発想で異業種に挑む【News Linkオンライン】",
+          "seconds": 554
+        },
+        {
+          "id": "Sad3r8KMRhk",
+          "title": "これまで3度の日本一 “全日本女子”2連覇へ 神奈川県警の女性剣士・高橋萌子さんの挑戦【News Linkオンライン】",
+          "seconds": 548
+        },
+        {
+          "id": "TLWHHU9tFFg",
+          "title": "【出演】大磯町長選挙で再選を果たした池田東一郎町長に今後の町政を聞く【News Linkオンライン】",
+          "seconds": 559
+        },
+        {
+          "id": "B2sOXyzSr-M",
+          "title": "横浜みなとみらいに集結！ライダーたちのチャリティーイベント LONG LEGS RYDERS RUN【News Linkオンライン】",
+          "seconds": 521
+        },
+        {
+          "id": "ZnnfY3tZxTs",
+          "title": "ベイ契約更改　石田裕は背番号１８に　三森２００万円増　浜地１８００万円増",
+          "seconds": 153
+        },
+        {
+          "id": "AR_39EE_-7U",
+          "title": "バドミントンS/Jリーグ ほねごり相模原が悲願の1部昇格へ！リーグ戦に挑む【News Linkオンライン】",
+          "seconds": 173
+        },
+        {
+          "id": "IJjJxYcJt0k",
+          "title": "全線開通へ向け　圏央道「よこかんみなみ」工事の裏側は【News Linkオンライン】",
+          "seconds": 590
+        },
+        {
+          "id": "AdNZKbeMmPc",
+          "title": "【TOP INTERVIEW】株式会社安田物産 安田幹仁代表取締役社長 2026年11月27日放送",
+          "seconds": 631
+        },
+        {
+          "id": "o2xvH1pyvEk",
+          "title": "【解説】衆議院の定数31削減をめぐり法案審議の行方は 神奈川新聞社 有吉編集委員に聞く【News Linkオンライン】",
+          "seconds": 491
+        },
+        {
+          "id": "FDmoh5cFiIo",
+          "title": "“書道”が無形文化遺産登録へ 神奈川県内の書道関係者からは期待の声【News Linkオンライン】",
+          "seconds": 589
+        },
+        {
+          "id": "8kkDxFtswIY",
+          "title": "大井町笑顔特派員10周年 お笑い芸人スベリィ・マーキュリーさんの活動と素顔に迫る【News Linkオンライン】",
+          "seconds": 342
+        },
+        {
+          "id": "xvWpBqoExEk",
+          "title": "来園40周年！横浜市立金沢動物園のコアラ【News Linkオンライン】",
+          "seconds": 308
+        },
+        {
+          "id": "C_3P6_o61j8",
+          "title": "家系ラーメン「吉村家」がドンキとコラボ　吉村会長がラーメン試食",
+          "seconds": 120
+        },
+        {
+          "id": "pXxc_CFVo98",
+          "title": "神社に描く白狐物語　84歳絵師の最後の挑戦 / シャッタープロジェクトはだの【News Linkオンライン】",
+          "seconds": 613
+        },
+        {
+          "id": "JuG9dbp5Tso",
+          "title": "【食欲の秋】栃木県 荒廃した里山を救う茂木町のユズ【News Linkオンライン】",
+          "seconds": 463
+        },
+        {
+          "id": "cW8Vhf0r-74",
+          "title": "【出演】二宮町長選挙で4選を果たした村田邦子町長に今後の町政を聞く【News Linkオンライン】",
+          "seconds": 571
+        },
+        {
+          "id": "XsmxlVV8My8",
+          "title": "第106回全国高校ラグビー大会県予選決勝 花園行き1枚の切符の行方は…【News Linkオンライン】",
+          "seconds": 174
+        },
+        {
+          "id": "koJkr9aGAds",
+          "title": "【食欲の秋】神奈川県 城下町が育んだ旨味 “小田原おでん”【News Linkオンライン】",
+          "seconds": 495
+        },
+        {
+          "id": "WsuXMmVFcyw",
+          "title": "【食欲の秋】千葉県 発酵王国・米どころ多古町でぬか漬け作り【News Linkオンライン】",
+          "seconds": 472
+        },
+        {
+          "id": "hKctqkssLNo",
+          "title": "【食欲の秋】埼玉県 起源は100年以上前！ 行田市のご当地グルメ「ゼリーフライ」【News Linkオンライン】",
+          "seconds": 439
+        },
+        {
+          "id": "0dXmhalCLGk",
+          "title": "【食欲の秋】群馬県 実はきのこ王国！地元ブランドを使用した貴重なきのこ料理【News Linkオンライン】",
+          "seconds": 467
+        },
+        {
+          "id": "i1NZ_5w9QiU",
+          "title": "第105回全国高校サッカー選手権 県決勝 桐光学園VS日大藤沢 全国への切符は【News Linkオンライン】",
+          "seconds": 186
+        },
+        {
+          "id": "gB5cfL-VdF0",
+          "title": "発生から7年・床上浸水1800件超 多摩川水害訴訟が結審 「過失を認めて」原告の思い【News Linkオンライン】",
+          "seconds": 695
+        },
+        {
+          "id": "2d2K44t7o9Y",
+          "title": "【きょうの！KANAGAWA大発見】神奈川県6カ所めの道の駅 松田町 ・やどりきテラス 清流の里　2026年11月OA【News Linkオンライン】",
+          "seconds": 398
+        },
+        {
+          "id": "cT-NMQVl9c8",
+          "title": "くぼてんきのお天気LINK  2026年11月「紅葉」【News Linkオンライン】",
+          "seconds": 172
+        },
+        {
+          "id": "A9TIVdtCGys",
+          "title": "中日ドラゴンズ3位指名・前嶋藍選手 亜細亜大学進学から4年 念願のプロ入りへ【News Linkオンライン】",
+          "seconds": 483
+        },
+        {
+          "id": "UYFwHLuXXK0",
+          "title": "火星衛星探査機(MMX)打ち上げ「宇宙を感じられるまち」相模原市の盛り上がり【News Linkオンライン】",
+          "seconds": 289
+        },
+        {
+          "id": "KfBjpNhLJAA",
+          "title": "【ふるさと、この一品】三浦市 三崎のねぎとろ / 厚木のジェラート GELATO808【News Linkオンライン】",
+          "seconds": 468
+        },
+        {
+          "id": "f-sjrw8E9uU",
+          "title": "【出演】中井町長選挙で再選を果たした戸村裕司町長に今後の町政を聞く【News Linkオンライン】",
+          "seconds": 523
+        },
+        {
+          "id": "OtUO-97isRw",
+          "title": "第49回NHK杯全日本カヌースラローム競技大会で相模原出身兄弟が活躍！【News Linkオンライン】",
+          "seconds": 236
+        },
+        {
+          "id": "HccX1KlLZfg",
+          "title": "【解説】10月からカスハラ対策が義務化 企業の取り組みは？【News Linkオンライン】",
+          "seconds": 559
+        },
+        {
+          "id": "Nz3t5CaEcDo",
+          "title": "今月31日開幕！第3回7人制デフラグビー世界大会 日本代表小林建太選手の思い【News Linkオンライン】",
+          "seconds": 316
+        },
+        {
+          "id": "YTINxwPMyMQ",
+          "title": "おいしいそばを多くの人に “そばのまち秦野” 農家の取り組みに迫る【News Linkオンライン】",
+          "seconds": 505
+        },
+        {
+          "id": "s-yT2ALsLag",
+          "title": "ドラフト会議　神奈川県内ゆかりの選手もプロの世界へ",
+          "seconds": 350
+        },
+        {
+          "id": "WyYjwj8tu08",
+          "title": "ドラフト会議　ベイスターズの指名一覧",
+          "seconds": 148
+        },
+        {
+          "id": "OGahAXSQZk8",
+          "title": "横浜市・原澤敦美新市長が初登庁 新たな市政始まる  新市長の経歴・期待すること/専門家・川崎市長は 【News Linkオンライン】",
+          "seconds": 585
+        },
+        {
+          "id": "RMNeN4mcUmc",
+          "title": "ビーチサッカーJBSL Premier レーヴェ横浜が初代王者へ 【News Linkオンライン】",
+          "seconds": 167
+        },
+        {
+          "id": "UMA_HiyBwsM",
+          "title": "ベイスターズ２年ぶり日本シリーズ進出　ハマスタＰＶ歓喜に包まれる",
+          "seconds": 125
+        },
+        {
+          "id": "uOe-Vv0NRP0",
+          "title": "CSファイナル開幕！ハマスタからベイスターズ選手に熱いエールを",
+          "seconds": 145
+        },
+        {
+          "id": "J-uienxdtxY",
+          "title": "CSキーマン！横浜DeNAベイスターズ リリーフ浜地真澄投手に聞く【News Linkオンライン】",
+          "seconds": 335
+        },
+        {
+          "id": "gCGjoZlLvzM",
+          "title": "葉山の海に海藻の森を取り戻す“藻場再生活動 ” ダイバーたちの思い【News Linkオンライン】",
+          "seconds": 492
+        },
+        {
+          "id": "0gmYvw9SOeE",
+          "title": "「日常をともに歩んでいきたい」指定難病 “進行性筋ジストロフィー ”を患う24時間全介助の男性 夫婦のくらしとは【News Linkオンライン】",
+          "seconds": 511
+        },
+        {
+          "id": "bdTNQW9zprc",
+          "title": "野村香さん行方不明から35年 「まだ探しているから早く帰ってきてほしい」捜し続ける両親の思い【News Linkオンライン】",
+          "seconds": 659
+        },
+        {
+          "id": "qm_ge3mur6o",
+          "title": "【TOP INTERVIEW】公益社団法人2027年国際園芸博覧会協会 河村正人事務総長 2026年10月2日放送",
+          "seconds": 360
+        },
+        {
+          "id": "AqSoqzfKjto",
+          "title": "【きょうの！KANAGAWA大発見】横浜イングリッシュガーデン 庭園のハロウィン展示 2026年10月OA【News Linkオンライン】",
+          "seconds": 361
+        },
+        {
+          "id": "_wImbNQ5b_0",
+          "title": "くぼてんきのお天気LINK  2026年10月「土砂災害」【News Linkオンライン】",
+          "seconds": 208
+        },
+        {
+          "id": "SutD0gd16qY",
+          "title": "台風25号による大雨 三浦半島で土砂崩れ多数 なぜ住宅街で？土砂災害から命を守る【News Linkオンライン】",
+          "seconds": 624
+        },
+        {
+          "id": "dSp6SXicVEs",
+          "title": "交通事故で片足を失った“義足の和太鼓奏者” 秦野たばこ祭のステージ復活への道のり【News Linkオンライン】",
+          "seconds": 588
+        },
+        {
+          "id": "YOb5MXlYoWA",
+          "title": "川崎から世界へ！ブレイキン B-Girl・AYANEの新たな挑戦【News Linkオンライン】",
+          "seconds": 529
+        },
+        {
+          "id": "eXqP6PwDDBE",
+          "title": "【TOP INTERVIEW】株式会社ミドルウッド 中野讓治代表取締役兼社長 2026年9月25日放送",
+          "seconds": 631
+        },
+        {
+          "id": "g96oMMJeuZg",
+          "title": "ベトナムフェスタ 多国籍チームがよさこいでつながる“絆” / ベトナムフェスタ in 神奈川 2026 横浜よさこい祭り【News Linkオンライン】",
+          "seconds": 553
+        },
+        {
+          "id": "yfJfuvWIanY",
+          "title": "2027年国際園芸博覧会(GREEN×EXPO)まで約半年 開催までの道のり・見どころを推進戦略室長に聞く【News Linkオンライン】",
+          "seconds": 610
+        },
+        {
+          "id": "fobGgaAbKkg",
+          "title": "厳しい残暑 今後の天候と熱中症対策・障害者雇用の現場で新たに導入したものとは【News Linkオンライン】",
+          "seconds": 448
+        },
+        {
+          "id": "PyWfoaQkk9Q",
+          "title": "横浜高校野球部の元監督・渡辺元智さんお別れの会　名将を悼む",
+          "seconds": 199
+        },
+        {
+          "id": "rEzL7JqN5iE",
+          "title": "千葉豪雨から1カ月 大雨で相次ぐ道路冠水 車の危険と神奈川県内の対策は【News Linkオンライン】",
+          "seconds": 539
+        },
+        {
+          "id": "H0D9V9ReCQ8",
+          "title": "半世紀超の歴史に幕 相鉄ムービルが9月末で閉館【News Linkオンライン】",
+          "seconds": 540
+        },
+        {
+          "id": "oCHipiuh020",
+          "title": "【救急の日】小田原市消防本部 救急ワークステーションで奮闘する救急救命士に密着！【News Linkオンライン】",
+          "seconds": 764
+        },
+        {
+          "id": "N5YWmjK6Cw4",
+          "title": "【解説】イラン攻撃から半年… 緊張が続く中東情勢と神奈川の米軍基地は【News Linkオンライン】",
+          "seconds": 615
+        },
+        {
+          "id": "_fgejMreDFk",
+          "title": "【きょうの！KANAGAWA大発見】いまが旬の「湘南梨」 2026年9月OA【News Linkオンライン】",
+          "seconds": 373
+        },
+        {
+          "id": "pKaF7Cy36WQ",
+          "title": "くぼてんきのお天気LINK  2026年9月「台風と線状降水帯」【News Linkオンライン】",
+          "seconds": 280
+        },
+        {
+          "id": "DHYka_LCmmE",
+          "title": "視野が狭まっていく指定難病“網膜色素変性症”を患いながら海へ 女性サーファーの挑戦【News Linkオンライン】",
+          "seconds": 514
+        },
+        {
+          "id": "Xbn8zHSs-4U",
+          "title": "ロシアの名門ボリショイバレエ学校へ留学 横浜から世界へ飛び立つ高校生バレリーナの挑戦【News Linkオンライン】",
+          "seconds": 542
+        },
+        {
+          "id": "4QseKUK0N1Y",
+          "title": "横浜の今と昔を写真を通じて伝える 街の歴史に魅了された青年の思い / 横濱今昔写真【News Linkオンライン】",
+          "seconds": 573
+        },
+        {
+          "id": "Lw1iLbD8KT8",
+          "title": "インターハイ初の全国制覇！高校女子バレー 横浜隼人の強さに迫る【News Linkオンライン】",
+          "seconds": 301
+        },
+        {
+          "id": "kbeAMHhBYwU",
+          "title": "障害の程度に関わらず一緒に踊るダンスチーム・FUNSTARが神奈川県の“ともいきマイスター”に就任  チームが目指す「分けない社会」とは【News Linkオンライン】",
+          "seconds": 559
+        },
+        {
+          "id": "jFoAAm_p33A",
+          "title": "【TOP INTERVIEW】株式会社エヌエスピージャパン 山口雅矢代表取締役社長 2026年8月28日放送",
+          "seconds": 391
+        },
+        {
+          "id": "jVOWDJM49hA",
+          "title": "【記者解説】就活の入口「インターンシップ」の現場 企業の採用戦略は【News Linkオンライン】",
+          "seconds": 612
+        }
+      ],
+      "checked": "2026-12-18T13:28:21.914Z"
+    },
+    {
+      "number": 9,
+      "title": "東映時代劇（録画）",
+      "kind": "recorded",
+      "handle": "toei_jidaigeki",
+      "source": "https://www.youtube.com/@toei_jidaigeki/videos",
+      "programmes": [
+        {
+          "id": "_2SkMjFoiz4",
+          "title": "地獄の辰捕物控　第01話 [公式]",
+          "seconds": 2747
+        },
+        {
+          "id": "V1OjgLW6JPg",
+          "title": "地獄の辰捕物控　第02話 [公式]",
+          "seconds": 2749
+        },
+        {
+          "id": "x7068h3bcjc",
+          "title": "【ENGLISH SUB】Yagyu Abaretabi(Starring Shinichi Sonny Chiba) (Episode 2)",
+          "seconds": 2779
+        },
+        {
+          "id": "ollxPLjUl0w",
+          "title": "【ENGLISH SUB】Yagyu Abaretabi(Starring Shinichi Sonny Chiba) (Episode 1)",
+          "seconds": 2779
+        },
+        {
+          "id": "dkjmQ2zaqQQ",
+          "title": "【ENGLISH SUB】Henshin Ninja Arashi (Episode 2)",
+          "seconds": 1474
+        },
+        {
+          "id": "KRn9u9977bQ",
+          "title": "【ENGLISH SUB】Henshin Ninja Arashi (Episode1)",
+          "seconds": 1475
+        },
+        {
+          "id": "eoYgAKK7R4s",
+          "title": "【ENGLISH SUB】Kutsukake Tokijiro(Hasegawa Shin Series) Part 2",
+          "seconds": 2696
+        },
+        {
+          "id": "8zRkdiJ_B_c",
+          "title": "【ENGLISH SUB】Kutsukake Tokijiro(Hasegawa Shin Series) Part 1",
+          "seconds": 2698
+        },
+        {
+          "id": "ekki1yDuQfA",
+          "title": "【ENGLISH SUB】Shogun's Samurai(Starring Shinichi Sonny Chiba) Episode 1",
+          "seconds": 2804
+        },
+        {
+          "id": "W7eeP9gkLm0",
+          "title": "【ENGLISH SUB】Shogun's Samurai(Starring Shinichi Sonny Chiba) Episode 2",
+          "seconds": 2804
+        },
+        {
+          "id": "t3WOGxojKuY",
+          "title": "桃太郎侍　第01話[公式]",
+          "seconds": 2794
+        },
+        {
+          "id": "OB-gAyUPcDU",
+          "title": "【ENGLISH SUB】Surounin Daikichi Hanayama Episode1",
+          "seconds": 2868
+        },
+        {
+          "id": "wowwG6rdY_s",
+          "title": "桃太郎侍　第02話[公式]",
+          "seconds": 2794
+        },
+        {
+          "id": "YvvFqZDiXF0",
+          "title": "【ENGLISH SUB】Surounin Daikichi Hanayama Episode2",
+          "seconds": 2868
+        },
+        {
+          "id": "I2glFaO_fqw",
+          "title": "【ENGLISH SUB】Youjutsu Bugeicho（ Episode1）",
+          "seconds": 1518
+        },
+        {
+          "id": "K9fi0lseBuk",
+          "title": "【ENGLISH SUB】Youjutsu Bugeicho Episode 2",
+          "seconds": 1518
+        },
+        {
+          "id": "TQHjD-5v3ac",
+          "title": "【ENGLISH SUB】The Shadow Warriors(Starring Shinichi Sonny Chiba) Episode2",
+          "seconds": 2810
+        },
+        {
+          "id": "pgFIZDOFIZY",
+          "title": "【ENGLISH SUB】Ninja Akakage:Red Shadow Episode 1",
+          "seconds": 1577
+        },
+        {
+          "id": "n3J0PEQEy9M",
+          "title": "【ENGLISH SUB】Red Swallow: Oyuki (Episode2)",
+          "seconds": 2883
+        },
+        {
+          "id": "e24DI-QRhkc",
+          "title": "【ENGLISH SUB】Red Swallow: Oyuki (Episode 1)",
+          "seconds": 2879
+        },
+        {
+          "id": "Tksu38RQOKE",
+          "title": "【ENGLISH SUB】The Lethal Three ! Episode 1",
+          "seconds": 2692
+        },
+        {
+          "id": "7Elus275KWc",
+          "title": "素浪人月影兵庫（第1シリーズ）　第01話[公式]",
+          "seconds": 2873
+        },
+        {
+          "id": "4r6dVlTAOW8",
+          "title": "【ENGLISH SUB】Ninja Akakage: Red Shadow Episode 2",
+          "seconds": 1571
+        },
+        {
+          "id": "ynnHXEESEwM",
+          "title": "【ENGLISH SUB】The Lethal Three ! Episode 2",
+          "seconds": 2692
+        },
+        {
+          "id": "aJhmV_Bdne4",
+          "title": "【ENGLISH SUB】The Yoshimune Cronicle: Abarenbo Shogun (Episode 1)",
+          "seconds": 2793
+        },
+        {
+          "id": "8clEVfjP7Y0",
+          "title": "【ENGLISH SUB】The Yoshimune Cronicle: Abarenbo Shogun (Episode 2)",
+          "seconds": 2790
+        },
+        {
+          "id": "am_hhvPRAEk",
+          "title": "素浪人月影兵庫（第1シリーズ）　第02話[公式]",
+          "seconds": 2872
+        }
+      ],
+      "checked": "2026-12-18T13:28:38.215Z"
+    },
+    {
+      "number": 10,
+      "title": "懐かしの忍者時代劇",
+      "kind": "recorded",
+      "programmes": [
+        {
+          "id": "nCaKuPfRntk",
+          "title": "忍法かげろう斬り 第1–2話",
+          "seconds": 5601
+        },
+        {
+          "id": "QEHQzkF_oBQ",
+          "title": "忍法かげろう斬り 第3–4話",
+          "seconds": 5598
+        },
+        {
+          "id": "UTHtwe-Im3M",
+          "title": "忍法かげろう斬り 第5–6話",
+          "seconds": 5601
+        },
+        {
+          "id": "oCIEKJq9UFc",
+          "title": "忍法かげろう斬り 第7–8話",
+          "seconds": 5598
+        },
+        {
+          "id": "q4qeFp119Is",
+          "title": "忍法かげろう斬り 第9–10話",
+          "seconds": 5600
+        },
+        {
+          "id": "iuF2d_JHHO8",
+          "title": "忍法かげろう斬り 第11–12話",
+          "seconds": 5601
+        },
+        {
+          "id": "qKL9rvBlgsM",
+          "title": "NINJA KILLER | 2008 • Censored • Subtitles",
+          "seconds": 4944
+        },
+        {
+          "id": "tGKYgFKcag8",
+          "title": "SEVENTEEN NINJA | 1990 • Jidaigeki Special • Subtitles",
+          "seconds": 5680
+        },
+        {
+          "id": "IpqSTnpFxME",
+          "title": "Tattooed Kin-san vs Miss Ninja Thief Ⅱ Full Episode 3 | English Sub",
+          "seconds": 2734
+        },
+        {
+          "id": "Bqbw73qOWxs",
+          "title": "Tattooed Kin-san vs Miss Ninja Thief Ⅱ Full Episode 4 | English Sub",
+          "seconds": 2734
+        },
+        {
+          "id": "qcQFkIJ2400",
+          "title": "The Ninja Vixens 2: Veil of Illusions | 1990 • Jidaigeki Special • Subtitles",
+          "seconds": 5471
+        },
+        {
+          "id": "0DfHPB2IpPo",
+          "title": "The Ninja Vixens 3: The Final Conspiracy | 1991 • Jidaigeki Special • Subtitles",
+          "seconds": 5486
+        },
+        {
+          "id": "AvsrRqrxLtw",
+          "title": "The Ninja Vixens: The Kagero Squad (Full Movie) |  ENG SUB",
+          "seconds": 5661
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "HTB北海道ニュース",
+      "kind": "live",
+      "handle": "HTBnews",
+      "source": "https://www.youtube.com/@HTBnews/live",
+      "videoId": "tvgbZZYS4Nk",
+      "programmeTitle": "【北海道ニュース24〜HTBニュースLIVE】北海道で起きた事件や事故、災害などを24時間配信中！ 2026-12-16 08:38",
+      "checked": "2026-12-16T06:38:22.803Z"
+    },
+    {
+      "number": 12,
+      "title": "RKB福岡ニュース",
+      "kind": "live",
+      "handle": "RKBnews",
+      "source": "https://www.youtube.com/@RKBnews/live",
+      "videoId": "JbqPrWTsZPM",
+      "programmeTitle": "RKB NEWS @ 福岡＆佐賀　12月16日昼ニュース～福岡県議会　第7回百条委員会　・冬の北海道展始まる　大丸福岡天神店　・高校生が海で溺れていた女性を救助　感謝状贈呈式 2026-12-16 08:38",
+      "checked": "2026-12-16T06:38:22.579Z"
+    },
+    {
+      "number": 13,
+      "title": "MBS関西ニュース",
+      "kind": "live",
+      "handle": "mbsnews",
+      "source": "https://www.youtube.com/@mbsnews/live",
+      "videoId": "5sJbHWurzg0",
+      "programmeTitle": "【LIVE】大阪・伊丹空港ライブカメラ　飛行機の離着陸や空港の様子は？ OSAKA  Itami Airport【生配信】 2026-12-16 08:38",
+      "checked": "2026-12-16T06:38:26.897Z"
+    },
+    {
+      "number": 14,
+      "title": "BS-TBS（録画）",
+      "kind": "recorded",
+      "handle": "bstbsOfficial",
+      "source": "https://www.youtube.com/@bstbsOfficial/videos",
+      "programmes": [
+        {
+          "id": "0ZrgIrl1Gv4",
+          "title": "\"Asami Kumakiri's Retro Stroll\" #11 [Toden Arakawa Line: Kishibojimmae Station] Visiting Kishimoj...",
+          "seconds": 271
+        },
+        {
+          "id": "RPnAYJ8DZWM",
+          "title": "関口宏の人生の金言（香川京子）",
+          "seconds": 319
+        },
+        {
+          "id": "eC2Qx14wpuQ",
+          "title": "Asami Kumakiri’s Retro Stroll #10 [Toden Arakawa Line: Kishimojin-mae Station] Visiting \"Namiki H...",
+          "seconds": 271
+        },
+        {
+          "id": "2k7MIOiQ0yk",
+          "title": "関口宏の人生の金言（山崎拓）",
+          "seconds": 274
+        },
+        {
+          "id": "QazA0wj4kMg",
+          "title": "\"Asami Kumakiri's Retro Stroll\" #9 [Chichibu Railway, Ohanabatake Station] Enjoy Chichibu Horumon...",
+          "seconds": 271
+        },
+        {
+          "id": "vR_rfhMGYLA",
+          "title": "関口宏の人生の金言（有馬稲子）",
+          "seconds": 241
+        },
+        {
+          "id": "cYfY0e2U9Zs",
+          "title": "\"Asami Kumakiri's Retro Stroll\" #8 [Chichibu Railway Mitsumineguchi Station / Okumiya Summit] Ove...",
+          "seconds": 271
+        },
+        {
+          "id": "0KPYzli-Xtk",
+          "title": "関口宏の人生の金言（神津善行）",
+          "seconds": 291
+        },
+        {
+          "id": "zclii6HMYnE",
+          "title": "「熊切あさ美のレトロぶらり旅」#7【秩父鉄道　三峰口駅・三峯神社　奥宮】妙法ヶ岳山頂の奥宮を目指して約1時間半の山歩き！腹ごしらえは秩父名物「みそぽてと」",
+          "seconds": 271
+        },
+        {
+          "id": "yYgYkiYiUpA",
+          "title": "関口宏の人生の金言（立木義浩）",
+          "seconds": 254
+        },
+        {
+          "id": "uF7tHi2SOi4",
+          "title": "\"Asami Kumakiri's Retro Stroll\" #6 [Chichibu Railway Mitsumineguchi Station / Mitsumine Shrine] T...",
+          "seconds": 271
+        },
+        {
+          "id": "OxDbo4-g9bE",
+          "title": "関口宏の人生の金言（堀威夫）",
+          "seconds": 271
+        },
+        {
+          "id": "XRkqn3WvCAU",
+          "title": "「熊切あさ美のレトロぶらり旅」#5【秩父鉄道　三峰口駅】SL転車台公園で珍しい転車台と対面／秩父発祥の名物・わらじカツ丼を絶景を眺めながら味わう",
+          "seconds": 271
+        },
+        {
+          "id": "NaT0tTeCrR4",
+          "title": "関口宏の人生の金言（三宅義信）",
+          "seconds": 238
+        },
+        {
+          "id": "FaGCtDl7o3Q",
+          "title": "「熊切あさ美のレトロぶらり旅」#4【銚子電気鉄道　外川駅】8つの坂道がある港町…創業117年の豆腐店で豆乳プリンを堪能／新鮮な魚介と旬のサルエビの天ぷらにビールで乾杯♪",
+          "seconds": 271
+        },
+        {
+          "id": "RqyZ-OoQDSc",
+          "title": "関口宏の人生の金言（坂東元）",
+          "seconds": 441
+        },
+        {
+          "id": "rZwN9uuZlhY",
+          "title": "「熊切あさ美のレトロぶらり旅」#3【銚子電気鉄道　犬吠駅】自虐から生まれた名物駄菓子「まずい棒」そのお味は？／犬吠埼灯台からの360度大パノラマ！",
+          "seconds": 271
+        },
+        {
+          "id": "JyZ8RDJuetc",
+          "title": "関口宏の人生の金言（亀渕昭信）",
+          "seconds": 207
+        },
+        {
+          "id": "p2ciDwDr9O8",
+          "title": "\"Asami Kumakiri's Retro Stroll\" #2 [Choshi Electric Railway, Kasagami-Kurose Station] Enjoy Chosh...",
+          "seconds": 271
+        },
+        {
+          "id": "kd8Z-1pvYsM",
+          "title": "関口宏の人生の金言（安藤忠雄）",
+          "seconds": 292
+        },
+        {
+          "id": "pBBfcJb_NAc",
+          "title": "\"Asami Kumakiri's Retro Stroll\" #1 [Choshi Electric Railway - Kannon Station] Enjoying an exquisi...",
+          "seconds": 271
+        },
+        {
+          "id": "LJlKnpd-5xg",
+          "title": "関口宏の人生の金言（岩崎究香）",
+          "seconds": 281
+        },
+        {
+          "id": "oZQ4EYTAj2o",
+          "title": "関口宏の人生の金言（奈良岡朋子）",
+          "seconds": 320
+        },
+        {
+          "id": "qRphmtu2tCg",
+          "title": "関口宏の人生の金言（ボニージャックス）",
+          "seconds": 232
+        },
+        {
+          "id": "AIguNPoIlMU",
+          "title": "関口宏の人生の金言（永山久夫）",
+          "seconds": 275
+        },
+        {
+          "id": "rUat2ajVDRk",
+          "title": "関口宏の人生の金言（佐藤信夫）",
+          "seconds": 207
+        },
+        {
+          "id": "xSiKzCznC_Y",
+          "title": "関口宏の人生の金言（明石康）",
+          "seconds": 327
+        },
+        {
+          "id": "woyok9hiKYs",
+          "title": "関口宏の人生の金言（保阪正康）",
+          "seconds": 252
+        },
+        {
+          "id": "zmYq9NFihiU",
+          "title": "\"Aiming for Zero Cavities: Dedicating Efforts to Xylitol Awareness.\" What is the History and Habi...",
+          "seconds": 1330
+        },
+        {
+          "id": "OwhnKsZxw9Y",
+          "title": "「週刊！腸からのお便り」#1　排泄物からエネルギーを生み出す「うんこ電池」をご存じですか？／本屋さんに行くとトイレに行きたくなるのはナゼ？",
+          "seconds": 270
+        },
+        {
+          "id": "hix_HQrWGSg",
+          "title": "「週刊！腸からのお便り」#2　虫のフンがお茶に！？驚きの発想から生まれたお茶をご紹介／企業で進む「腸活」支援！腸内環境の検査で会社の売上がアップ！？",
+          "seconds": 270
+        },
+        {
+          "id": "G099C0jR_VQ",
+          "title": "「週刊！腸からのお便り」#3　腸がスゴいと持久力がアップ!?アスリートの知られざる腸内環境／都会に暮らすタヌキはトイレを我慢していた!?ユニークなトイレ事情",
+          "seconds": 270
+        },
+        {
+          "id": "ukcp4qJ0ytU",
+          "title": "「週刊！腸からのお便り」#4　排便満足度1位はアノ都道府県！腸活アプリの調査で都道府県別の違いを発表／TOTOが開発！便をスキャンする最新トイレが登場！",
+          "seconds": 270
+        },
+        {
+          "id": "xjGsQ-pZZd4",
+          "title": "「週刊！腸からのお便り」#5　「うんこフェス2026」を紹介！小学生の便秘問題をきっかけに企画されたイベント…歌やクイズのほか「うんこ川柳コーナー」まで！",
+          "seconds": 270
+        },
+        {
+          "id": "1GxRTHg7FUc",
+          "title": "「週刊！腸からのお便り」#6　コアラの赤ちゃんはママのお便りを食べて成長する！？／ヒトはお尻から呼吸できる！？最前線の研究に注目！",
+          "seconds": 270
+        },
+        {
+          "id": "6f0L5tg5Jg4",
+          "title": "「週刊！腸からのお便り」#7　排便後の方が運動パフォーマンスがアップ!?／シロアリの腸内にはもう1つの生物がいる!?腸内の微生物との意外な関係とは？",
+          "seconds": 270
+        },
+        {
+          "id": "vFqFlwz3fX4",
+          "title": "「週刊！腸からのお便り」#8　クジラの排泄物が超高級品に！？数千万円の価値がつくものも…意外な利用法とは！？／排便満足度ランキング星座編！1位は…アノ星座",
+          "seconds": 270
+        },
+        {
+          "id": "6QIa0WKWdSU",
+          "title": "「週刊！腸からのお便り」#9　あのベストセラー『うんこドリル』は脳を活性化する！？／動物の排便時間は平均12秒！なぜ早い納得の理由を紹介！",
+          "seconds": 270
+        },
+        {
+          "id": "SYD_Lx6TGso",
+          "title": "「週刊！腸からのお便り」#10　正しい排便のフォームは“考える人”の姿勢！？／コーヒーを飲むと増える腸内細菌がある！？飲まない人に比べ6～8倍も腸内細菌が多い？",
+          "seconds": 270
+        },
+        {
+          "id": "oHsY-5PfdZI",
+          "title": "「週刊！腸からのお便り」#11　100歳まで生きる人に多い腸内細菌が判明！？1000種類以上いると推定される腸内細菌のヒミツ／お便りの気持ちが分かるプロジェクト！？",
+          "seconds": 270
+        },
+        {
+          "id": "VvQ2VzgfCX8",
+          "title": "「週刊！腸からのお便り」#12　“腸活”が業務パフォーマンスを上げる！？集中力アップにつながった食材とは？／おなかの不調を軽減させる食材がある！？",
+          "seconds": 270
+        },
+        {
+          "id": "a5nQVyN1o-w",
+          "title": "【旅マニアに聞く節約旅を楽しむ方法】「薬丸マネー塾」番外編！放送に入りきらなかったお得な節約旅行術を大公開！",
+          "seconds": 686
+        }
+      ],
+      "checked": "2026-12-18T13:28:57.813Z"
+    },
+    {
+      "number": 15,
+      "title": "BS朝日（録画）",
+      "kind": "recorded",
+      "handle": "BSAsahi",
+      "source": "https://www.youtube.com/@BSAsahi/videos",
+      "programmes": [
+        {
+          "id": "rDju8nU4LH0",
+          "title": "Ballroom Dance Instructor Kento Ebihara's Diary | Life Documentary \"Traveling Diary\"",
+          "seconds": 606
+        },
+        {
+          "id": "rFT0pvkWXPo",
+          "title": "【期間限定配信中】青木さやかが一大決心！（後編）過去の自分にさようなら【ウチ、断捨離しました！】",
+          "seconds": 2815
+        },
+        {
+          "id": "HynzROBeApw",
+          "title": "トップの源流  #192",
+          "seconds": 1520
+        },
+        {
+          "id": "dL63gLUqlIs",
+          "title": "【Fresh Faces #606】Mai Yoshida & Yui Yoshida (Yoshida Cast Co., Ltd. KOROMO STUDIO)",
+          "seconds": 181
+        },
+        {
+          "id": "LTff7iAyvLw",
+          "title": "A Diary from the Owner of twilight, an Independent Bookstore in Sangenjaya | A Documentary on Obs...",
+          "seconds": 751
+        },
+        {
+          "id": "8IBHvEBg1bU",
+          "title": "【期間限定配信中】青木さやかが一大決心！（前編）過去の自分にさようなら【ウチ、断捨離しました！】",
+          "seconds": 2815
+        },
+        {
+          "id": "9JEDAhY7aCQ",
+          "title": "トップの源流 #191",
+          "seconds": 1520
+        },
+        {
+          "id": "JQU8ySo6O4I",
+          "title": "【Fresh Faces #605】Komei Medoruma (CEO, MOTTAINAI BATON Inc.)",
+          "seconds": 181
+        },
+        {
+          "id": "BvnmapeV99s",
+          "title": "Diaries of Miki Sumiyoshi and Emiko Kawamura / Voice: Masanobu Katsumura | A Documentary on Daily...",
+          "seconds": 1496
+        },
+        {
+          "id": "aco_vJXjs5k",
+          "title": "【期間限定配信中】離れられない！母娘の葛藤【ウチ、断捨離しました！】",
+          "seconds": 2377
+        },
+        {
+          "id": "vqUD98d20BQ",
+          "title": "トップの源流  #190",
+          "seconds": 1520
+        },
+        {
+          "id": "Ax49uGdfaJA",
+          "title": "[Fresh Faces #604] Tomofumi Yamamoto (CEO, Playing Inc.)",
+          "seconds": 181
+        },
+        {
+          "id": "7MHK6T_jUOE",
+          "title": "Cinema, Beautiful Women, Dreams, and Romance. The Diary of Shinjuku Tiger | A Documentary Observi...",
+          "seconds": 751
+        },
+        {
+          "id": "JG-szqSzcDk",
+          "title": "トップの源流  #189",
+          "seconds": 1520
+        },
+        {
+          "id": "5oCzXmW4CfQ",
+          "title": "Fresh Faces #603: Jinshi Watanabe (CEO, yuppa Inc.)",
+          "seconds": 181
+        },
+        {
+          "id": "YR_JagFuOzY",
+          "title": "Emiko Kawamura's Diary. Living Life My Way, Easy and Gentle. | A Documentary Examining Daily Life...",
+          "seconds": 1336
+        },
+        {
+          "id": "Vw92swGJCok",
+          "title": "トップの源流  #188",
+          "seconds": 1520
+        },
+        {
+          "id": "s2GTnhgi3OU",
+          "title": "【Fresh Faces #602】Kenpei Monna (Representative Director and CEO, Kauche, Inc.)",
+          "seconds": 181
+        },
+        {
+          "id": "AM2fsOZcm_M",
+          "title": "The Happiness Beyond Muscle: Diary of an East Japan Bodybuilding Champion | A Documentary on Life...",
+          "seconds": 965
+        },
+        {
+          "id": "ab3rGl3sgjU",
+          "title": "トップの源流  #187",
+          "seconds": 1521
+        },
+        {
+          "id": "nHQ5GJF3JLE",
+          "title": "【Fresh Faces #601】Conoca (Dot Art Contemporary Artist)",
+          "seconds": 181
+        },
+        {
+          "id": "tVm32HscX4s",
+          "title": "Miki Sumiyoshi's Diary: In My 50s. Where I Found Happiness | A Documentary on Daily Life: \"Travel...",
+          "seconds": 1904
+        },
+        {
+          "id": "CJHbz6-E50g",
+          "title": "トップの源流  #186",
+          "seconds": 1521
+        },
+        {
+          "id": "nDHnlEmok-Q",
+          "title": "【Fresh Faces #600】Genki Ishihara (CEO, 12 Pharmacy Co., Ltd. / Ph.D. in Agriculture)",
+          "seconds": 181
+        },
+        {
+          "id": "4AdeL2yiGAg",
+          "title": "Delicious Days with My Rice Bran Bed: Naoko Ichikawa’s Diary Part 2 | \"Traveling Diary,\" A Docume...",
+          "seconds": 630
+        },
+        {
+          "id": "M4tbHw2Ng3Q",
+          "title": "トップの源流  #185",
+          "seconds": 1521
+        },
+        {
+          "id": "BbPs8QhtK0E",
+          "title": "【Fresh Faces #599】 Yuki Kido (CEO of Nessu Inc.)",
+          "seconds": 181
+        },
+        {
+          "id": "-gJUs31F4Bc",
+          "title": "ぬか床は生き物。だから名前をつける・市川菜緒子さんの日記・前編｜暮らしを見つめるドキュメント「旅する日記」",
+          "seconds": 828
+        },
+        {
+          "id": "Luk1EOJoqUA",
+          "title": "トップの源流  #184",
+          "seconds": 1521
+        },
+        {
+          "id": "1OLozKM8-FI",
+          "title": "[Fresh Faces #598] Masahiro Takakuwa (Doctor at Orange Home Care Clinic / CEO of Clinic Restauran...",
+          "seconds": 181
+        },
+        {
+          "id": "hoW7pBvnmwU",
+          "title": "Living Life My Own Way in Kamakura: The Journal of Aya Goto, Kamakura Greengrocer, Part 2 | \"Trav...",
+          "seconds": 685
+        },
+        {
+          "id": "safbuy-hgr8",
+          "title": "トップの源流  #183",
+          "seconds": 1521
+        },
+        {
+          "id": "m-RtGDjC_Ww",
+          "title": "【Fresh Faces #597】 Keisuke Hase (LA Rainforest Horticulture, Botanical Explorer)",
+          "seconds": 181
+        },
+        {
+          "id": "AgYS2F6tXsQ",
+          "title": "To Preserve Community Bonds / The Diary of Aya Goto, a Greengrocer in Kamakura: Part 1 | A Docume...",
+          "seconds": 724
+        },
+        {
+          "id": "Banf8P9C1ac",
+          "title": "トップの源流  #182",
+          "seconds": 1521
+        },
+        {
+          "id": "3oWH_-l3VCI",
+          "title": "[Fresh Faces #596] Shinnosuke Ishiwatari (CEO/Co-founder, Mantra Inc.)",
+          "seconds": 181
+        },
+        {
+          "id": "VfcohAkefX4",
+          "title": "Living with My Indigo: The Diary of Noriko Nobuoka, Indigo Dyer | A Documentary on Daily Life, \"T...",
+          "seconds": 639
+        },
+        {
+          "id": "xaYwk6NcjoM",
+          "title": "【Fresh Faces #595】中野あゆみ・竹岡望（株式会社わたしたち 代表取締役／取締役）",
+          "seconds": 181
+        },
+        {
+          "id": "WDK8oQrbYEE",
+          "title": "To Keep Loving Indigo: The Diary of Indigo Dyer Noriko Nobuoka | \"The Traveling Diary,\" A Documen...",
+          "seconds": 661
+        },
+        {
+          "id": "XBnYPfWm9Vc",
+          "title": "[Fresh Faces #594] Mayama (Lead Distiller, Kyotango Maiwagen Distillery)",
+          "seconds": 181
+        },
+        {
+          "id": "jLOGn_eVQKU",
+          "title": "Wearing Comfort: A Diary of Kimono Expert Hitomi Ito | \"The Traveling Diary,\" a Documentary Obser...",
+          "seconds": 898
+        },
+        {
+          "id": "VT53YSWhgQg",
+          "title": "【Fresh Faces #593】Masahiro Fujimoto (Representative, RIAS design lab. / Fisherman-Architect)",
+          "seconds": 181
+        },
+        {
+          "id": "ivFU6BCu9Es",
+          "title": "The Cycle of Happiness Found in Nagano: Designer Midori Sanada's Diary | \"Traveling Diary,\" A Doc...",
+          "seconds": 651
+        },
+        {
+          "id": "pNtAYQbUaQU",
+          "title": "[Fresh Faces #392] Nobuya Miyata (Representative Director, Ashitasuki General Incorporated Associ...",
+          "seconds": 181
+        },
+        {
+          "id": "0F85rY3IDlA",
+          "title": "Living with the Mountains, Working with the Mountains: A Diary by Designer Midori Sanada | \"Trave...",
+          "seconds": 993
+        },
+        {
+          "id": "cqGC6bbA-rQ",
+          "title": "【Fresh Faces #591】Keiichi Hosaka (Dentist, amidex Inc.)",
+          "seconds": 181
+        },
+        {
+          "id": "6uawPvuyN-s",
+          "title": "Things Made Through Struggle Are Surely Good. / Model Miyako Takayama’s Diary Full | A Documentar...",
+          "seconds": 1224
+        },
+        {
+          "id": "9ukYwhOsa9E",
+          "title": "【Fresh Faces #590】Fumiaki Omote (Representative of the Marine Debris Instrument Group \"Gominzoku\")",
+          "seconds": 181
+        },
+        {
+          "id": "xfywV5_C6VU",
+          "title": "A Documentary of Diaries Looking at Life / Narrated by Yuriko Ishida / Miyako Takayama, Anne, Asa...",
+          "seconds": 1525
+        },
+        {
+          "id": "zjUfn0jWI6s",
+          "title": "【Fresh Faces #589】Aiko Sugihara (Representative Director, TRyAS Inc. / Professional Gymnast)",
+          "seconds": 181
+        },
+        {
+          "id": "qyO98VRJpJ0",
+          "title": "[Thailand & Vietnam Trip] Back to Basics at Markets and Street Corners | Culinary Researcher Asam...",
+          "seconds": 1252
+        },
+        {
+          "id": "lg8-zJ1P8qQ",
+          "title": "【Fresh Faces #588】Nanami Kamata (CEO/Founder, anohi LLC)",
+          "seconds": 181
+        },
+        {
+          "id": "V2ssRz33BeI",
+          "title": "Travel makes you want to share / The Journal of Culinary Researcher Asami Kuchio | A documentary ...",
+          "seconds": 787
+        },
+        {
+          "id": "EzNITabtwKA",
+          "title": "【Fresh Faces #587】Yoshio Suzuki (CEO/Creative Director, TOUFU Inc.)",
+          "seconds": 181
+        },
+        {
+          "id": "s-2nwL1PA8M",
+          "title": "Picture Books as a Guide to Finding Inner Peace / Picture Book Sommelier Anne's Diary | A Documen...",
+          "seconds": 1137
+        },
+        {
+          "id": "WViy4KsF1ws",
+          "title": "Sometimes Adults Need Encouragement Too / Picture Book Sommelier Anne's Diary | \"Traveling Diary,...",
+          "seconds": 957
+        },
+        {
+          "id": "sxSpTedsVOs",
+          "title": "二人で作り続けていく / オーダーメイド革靴nakamura ・中村隆司と民の交換日記 | 暮らしを見つめるドキュメント「旅する日記」",
+          "seconds": 628
+        },
+        {
+          "id": "OL6o1tAYJ2E",
+          "title": "Making a pair of shoes together as a couple / A diary exchanged between Takashi Nakamura, owner o...",
+          "seconds": 711
+        },
+        {
+          "id": "EmxvkHTneKk",
+          "title": "So That I Can Start Running Again / A Week in the Life of a Bicycle Mechanic at EFFECT | Document...",
+          "seconds": 672
+        },
+        {
+          "id": "O84-HiUrobk",
+          "title": "Organizing My Life Through Embroidery / An Anime Director's Weekly Diary | Observing Daily Life D...",
+          "seconds": 820
+        },
+        {
+          "id": "DS28COUg3fo",
+          "title": "For My Daughter. Cooking Okonomiyaki Again Today / A Week in the Life of an Okonomiyaki Shop Owne...",
+          "seconds": 913
+        },
+        {
+          "id": "jviF0n8zXls",
+          "title": "Flowers and Records: The Shape of Happiness in a Couple’s Shop | \"Traveling Diary,\" A Documentary...",
+          "seconds": 915
+        },
+        {
+          "id": "XNSlEacxsN8",
+          "title": "One day, I’ll give back through dance. But… I’m still a little anxious.18-Year-Old Part-Time Worker",
+          "seconds": 814
+        },
+        {
+          "id": "MT0AufIlMcM",
+          "title": "Left His Job and Headed to the Mountains — A Former Salaryman’s One-Week Diary  in Japan",
+          "seconds": 688
+        },
+        {
+          "id": "PBOVs1BphPc",
+          "title": "Living with Onigiri: A Week in the Life of an Onigiri Shop Worker in Japan.",
+          "seconds": 801
+        },
+        {
+          "id": "W0tWhqUojXw",
+          "title": "Turning His Wife’s Story into a Picture Book: A Week in the Life of a Picture Book Author in Japan.",
+          "seconds": 1005
+        },
+        {
+          "id": "SIB-3AqzvaY",
+          "title": "Thank you for coming this far./A Week in the Life of a Taxi Driver inJapan,Yokohama",
+          "seconds": 733
+        },
+        {
+          "id": "3-mV6DwW1OY",
+          "title": "Japanese Actor Rena Matsui: A Full Week Diary Documentary | Traveling Diary Episode 1",
+          "seconds": 861
+        },
+        {
+          "id": "5uECzNxeKQA",
+          "title": "A Documentary Told Through a One-Week Diary in Japan /Rena Matsui / Yuriko Ishida (Narration)",
+          "seconds": 1515
+        },
+        {
+          "id": "UhOg9_ZSLgM",
+          "title": "【Fresh Faces #515】菅本香菜（旅するおむすび屋）",
+          "seconds": 180
+        },
+        {
+          "id": "NCk2CvJ53Ig",
+          "title": "The Fate of Keeping a Diary | Nikkiya Tsukihi: A \"Diary-Loving Clerk's\" Favorite Selections",
+          "seconds": 241
+        },
+        {
+          "id": "EdXWHE3ZTTI",
+          "title": "トップの源流  #180",
+          "seconds": 1520
+        },
+        {
+          "id": "kZ9MGsTeATg",
+          "title": "トップの源流  #181",
+          "seconds": 1520
+        }
+      ],
+      "checked": "2026-12-18T13:28:58.137Z"
+    },
+    {
+      "number": 16,
+      "title": "TOKYO MX NEWS（ライブ）",
+      "kind": "live",
+      "handle": "tokyomxnews9813",
+      "source": "https://www.youtube.com/@tokyomxnews9813/live",
+      "videoId": "CS9Nv_ncHqc",
+      "programmeTitle": "【LIVE】TOKYO MX 報道局 24時間配信 2026-12-16 08:38",
+      "checked": "2026-12-16T06:38:38.030Z",
+      "fallbackProgrammes": [
+        {
+          "id": "HsgNx8mjcyk",
+          "title": "Hachioji Sewer Rates to Increase by ~26% in April, First Revision in ~29 Years—An Extra 500 Yen p...",
+          "seconds": 121
+        },
+        {
+          "id": "7rygGbEUDmc",
+          "title": "Spotlight in the AI Era! What is a \"World ID\"? [Hot Biz]",
+          "seconds": 183
+        },
+        {
+          "id": "ybpSrY9S9jE",
+          "title": "Moving to resolve \"tax revenue disparity\"... Governor Koike and Prime Minister Takaichi hold talk...",
+          "seconds": 120
+        },
+        {
+          "id": "8w1_5t_jugM",
+          "title": "Chiyoda Ward Considers 50,000 Yen Fine and Public Naming for \"Illegal Solicitation\"—The Reality o...",
+          "seconds": 258
+        },
+        {
+          "id": "gYlsG8c4z0w",
+          "title": "Wolf Briefly Escapes at Tama Zoological Park: Despite New Measures, It Happens Again Following La...",
+          "seconds": 120
+        },
+        {
+          "id": "smTa__jbNR0",
+          "title": "One Year Since the Start of \"Non-Invasive Breast Cancer Treatment\": Less Physical Burden, But Sti...",
+          "seconds": 283
+        },
+        {
+          "id": "yyGfl05uG04",
+          "title": "Food Tax Cut Bill Passes in Rare 47-Year Upset; Famous Supermarket CEO Says \"There Are Parts I Ca...",
+          "seconds": 177
+        },
+        {
+          "id": "6RC3dYGlxJU",
+          "title": "Tokyo Governor Koike once again fiercely refutes calls for \"correcting tax inequality,\" expressin...",
+          "seconds": 150
+        },
+        {
+          "id": "riVyBy-nw00",
+          "title": "Governor Koike’s Press Conference Erupts Over \"Anti-Japanese Films\" Remarks Following Bakurocho S...",
+          "seconds": 148
+        },
+        {
+          "id": "Nvh9oz2WMdM",
+          "title": "What is the “2027 Fluorescent Lamp Phase-out” and How to Switch to LED? [Household Budget Lab]",
+          "seconds": 216
+        },
+        {
+          "id": "DRu_-lPbp7M",
+          "title": "With Christmas just around the corner, chicken specialty shops are in trouble due to soaring chic...",
+          "seconds": 275
+        },
+        {
+          "id": "F5mgu9q5xfk",
+          "title": "Sudden \"City-Run Nursery\" Takeover: Staff in Distress over \"Uncertain Future,\" Parents Express Co...",
+          "seconds": 254
+        },
+        {
+          "id": "xszg4KbSE1c",
+          "title": "Influenza outbreak…6th consecutive week of record highs; some cases reported as \"second infection...",
+          "seconds": 210
+        },
+        {
+          "id": "TFTkRNcyDg8",
+          "title": "Tokyo Metropolitan Assembly Representative Questioning: Debate over Supplementary Budget Bill Tot...",
+          "seconds": 168
+        },
+        {
+          "id": "cdu1rA7kUqo",
+          "title": "Nishi Tokyo Bus to Discontinue \"Okutama Station - Kosuge no Yu\" Route Amid Shift in Local Living ...",
+          "seconds": 191
+        },
+        {
+          "id": "FnIbDjZilI4",
+          "title": "New Rules Clarify: Taxi Drivers Can Now \"Refuse Service\" or \"Demand Exit\" for Abusive Customers",
+          "seconds": 161
+        },
+        {
+          "id": "o31NT7L8sfE",
+          "title": "Meguro River illuminated with 410,000 LEDs to create a \"cherry blossom\" illumination, but... sing...",
+          "seconds": 175
+        },
+        {
+          "id": "eouW8-3uupM",
+          "title": "15 Years After the Great East Japan Earthquake: \"Supporting Recovery Through Food\" from Fukushima...",
+          "seconds": 274
+        },
+        {
+          "id": "IntwvTfGRfM",
+          "title": "【Wake Up 7】 Trend Topics! Regional Noodles Inheriting Tradition Are Opening All Over Tokyo!",
+          "seconds": 454
+        },
+        {
+          "id": "LyvmyAIp4Pw",
+          "title": "Nakano Sunplaza Redevelopment: Concert Hall Significantly Downsized, Housing and Hotels No Longer...",
+          "seconds": 142
+        },
+        {
+          "id": "fOSEyOPIEA4",
+          "title": "Tokyo and Shibuya Ward at Odds Over Jingumae 5-Chome Redevelopment: \"Library\" Plan by Tokyo vs. \"...",
+          "seconds": 442
+        },
+        {
+          "id": "J3_DUFPco8M",
+          "title": "Reflecting the Times: This Year's Food Trend is \"Guilty Pleasure Gourmet\" — \"Reward Spending\" Gro...",
+          "seconds": 133
+        },
+        {
+          "id": "WT_bQdUz_cM",
+          "title": "Rising Prices Drive Interest in Fail-Proof \"Trial Consumption\" [Household Budget Lab]",
+          "seconds": 230
+        },
+        {
+          "id": "BDYZ_2B51Uw",
+          "title": "Following a series of troubles with short-term rentals, the Tokyo Metropolitan Assembly has annou...",
+          "seconds": 135
+        },
+        {
+          "id": "PnKteLWEdtI",
+          "title": "The New Word/Buzzword of the Year award goes to \"Rikuryu,\" along with other words that symbolize ...",
+          "seconds": 152
+        },
+        {
+          "id": "AX9eq3_slMk",
+          "title": "【Newglobal】22-Year-Old Woman Allegedly Held Captive Overseas… Partner’s Plea",
+          "seconds": 222
+        },
+        {
+          "id": "x1DAmcCUOxs",
+          "title": "Christmas Toy Battle: Spotlight on Digital x Physical \"Plus Alpha\" Toys!",
+          "seconds": 219
+        },
+        {
+          "id": "uF2nGotOC68",
+          "title": "Asahi Shimbun Pulls Analysis of Prime Minister Takaichi After Disclosures of ¥13 Million Payment ...",
+          "seconds": 122
+        },
+        {
+          "id": "4mLCEQTiEJc",
+          "title": "Governor Koike of Tokyo strongly opposes the National Governors' Association's call for \"correcti...",
+          "seconds": 298
+        },
+        {
+          "id": "lxgKk2nGjFY",
+          "title": "French Fries Go from Side Dish to Main Event! Why? [Hot Biz]",
+          "seconds": 198
+        },
+        {
+          "id": "iLApPvaueXE",
+          "title": "6 Years Since Tokyo's Passive Smoking Prevention Ordinance: What's the Current Situation at Shibu...",
+          "seconds": 165
+        },
+        {
+          "id": "R_sSgsLBHL0",
+          "title": "The Evolution of Physical AI: World’s First “Remote Haptic” Tech Learns Human Delicacy",
+          "seconds": 194
+        },
+        {
+          "id": "zRdBwtZUa98",
+          "title": "Niijima Island, Izu Islands: Bonds forged through the peak harvest of \"American sweet potatoes\" -...",
+          "seconds": 180
+        },
+        {
+          "id": "iDv_T-6MsYI",
+          "title": "[Newglobal] Beyond the War: A Refugee’s Mission to Share Ukraine",
+          "seconds": 219
+        },
+        {
+          "id": "DrsEoAQkzzI",
+          "title": "The Tama Monorail's fare to the next station will double from March next year due to anticipated ...",
+          "seconds": 186
+        },
+        {
+          "id": "n8xc4i5Ua4k",
+          "title": "New Mixed-Use Building Directly Connected to Shinjuku Station Opens on the 28th, Aiming to Be a \"...",
+          "seconds": 145
+        },
+        {
+          "id": "FlkSjB8QuKw",
+          "title": "[Newglobal] \"Genocide\" Ruling: The Hopes of Rohingya Refugees",
+          "seconds": 200
+        },
+        {
+          "id": "4iLqHmLoGqY",
+          "title": "Governor Koike Pushes Back Against \"Tax Redistribution\" Debate; Tokyo and Kanagawa Clash Over Int...",
+          "seconds": 188
+        },
+        {
+          "id": "it3mLM_vZ9s",
+          "title": "The number of vacant houses that \"cannot be sold even if you want to\" is increasing... \"The obsta...",
+          "seconds": 220
+        },
+        {
+          "id": "Rzq4w0azdb8",
+          "title": "【Wake Up 7】 Trend Topics! Developing New Products Through Corporate Fandom!?",
+          "seconds": 418
+        },
+        {
+          "id": "JCKT6Ip6ncs",
+          "title": "Starting Next Year: What's Changing with the Junior NISA?【Household Finance Lab】",
+          "seconds": 212
+        },
+        {
+          "id": "rvJgQ6NApkQ",
+          "title": "LDP Begins Formal Tax Reform Discussions: \"Regional Tax Redistribution\" Exposes \"Tokyo vs. Region...",
+          "seconds": 147
+        },
+        {
+          "id": "uUju6P6bduk",
+          "title": "Mid-December Chill Hits Tokyo: Oden Demand Rises as Temperature Swings Damage Winter Crops",
+          "seconds": 273
+        },
+        {
+          "id": "4aJEycp5Gck",
+          "title": "Tackling the \"Youth Blood Donation Gap\": A College Student’s Initiative to Take That First Step",
+          "seconds": 206
+        },
+        {
+          "id": "667WoSgGiq0",
+          "title": "All-You-Can-Eat Mapo Tofu Restaurant \"Really Tough\"... Tofu Prices Soar, Shops Reach Their Limit ...",
+          "seconds": 228
+        },
+        {
+          "id": "MUFZUcNT-kA",
+          "title": "Alcohol Consumption Increases During the Holidays: Tokyo Hosts Awareness Event to Connect People ...",
+          "seconds": 137
+        },
+        {
+          "id": "JlhdnsepR8A",
+          "title": "Hands Shibuya Store to Close November 15… Ending 48 Years of History, Sign Changes from \"HANDS\" t...",
+          "seconds": 206
+        },
+        {
+          "id": "RSDVnukFMVA",
+          "title": "Which Payment App Offers the Best Rewards? Navigating the Cutthroat World of Code Payments [House...",
+          "seconds": 233
+        },
+        {
+          "id": "MaLaFdf8xqQ",
+          "title": "Amidst a Surge in Vacation Rental Complaints, Tokyo Launches Its First \"Proper Operations Enforce...",
+          "seconds": 198
+        },
+        {
+          "id": "dvJ4G_p2wqc",
+          "title": "Shinjuku Mayoral Election: 4 Candidates Run, 3 Newcomers Challenge Incumbent; Short-term Rental R...",
+          "seconds": 223
+        },
+        {
+          "id": "8XfmjBD6bAk",
+          "title": "Koganei Mayoral Election: Incumbent Seeking Second Term Faces Two Challengers... Stalled New City...",
+          "seconds": 258
+        },
+        {
+          "id": "sO4W0R0yb0k",
+          "title": "Up to 20,000 Yen Fine for Street Smoking and Littering; Heated Tobacco Also Banned: Toshima Ward,...",
+          "seconds": 150
+        },
+        {
+          "id": "p_WmsGZCQGo",
+          "title": "\"Shorter office hours\" are spreading nationwide: Ota Ward to implement next fiscal year… What is ...",
+          "seconds": 374
+        },
+        {
+          "id": "J0_dILdPnDU",
+          "title": "小池知事が推進　都道では約5割が「無電柱化」も…都内全体では6％　東京都が重点整備エリアを拡大",
+          "seconds": 256
+        },
+        {
+          "id": "T-wig5XLC4M",
+          "title": "\"Special fraud\" cases in Tokyo are increasing rapidly...approximately 54.4 billion yen by the end...",
+          "seconds": 243
+        },
+        {
+          "id": "n4o1mIn-Yy8",
+          "title": "Machida, Tokyo to Scale Back and Delay Public Works Due to Soaring Construction Costs; Mayor Call...",
+          "seconds": 174
+        },
+        {
+          "id": "G6bcpqtkQu4",
+          "title": "「119番の日」高尾山で大規模消防演習、俳優・要潤さんが一日消防署長に　人命救助・消火手順を確認",
+          "seconds": 190
+        },
+        {
+          "id": "cKJhzBNeurI",
+          "title": "String of Bear Sightings in Ome and Hachioji: Cub Charges at Front Door, Multiple Appearances at ...",
+          "seconds": 214
+        },
+        {
+          "id": "jHGZIwMBomE",
+          "title": "【Wake Up 7】Trend Topics! Trending Now! Robot Attractions",
+          "seconds": 435
+        },
+        {
+          "id": "sH7o8vrF11E",
+          "title": "Steakhouse forced to raise prices due to soaring imported beef costs amid prolonged yen depreciat...",
+          "seconds": 127
+        },
+        {
+          "id": "IDEq5zLNBeI",
+          "title": "Rapid Growth! The Amusement Market: Classic Games \"Evolve,\" Disaster Relief Initiatives, and the ...",
+          "seconds": 207
+        },
+        {
+          "id": "AnhUXVS7uvg",
+          "title": "2027 \"Lucky Bags\": Subscription Models and Price Cuts to Tackle Inflation—Plus \"Sheep\"-Themed Exp...",
+          "seconds": 165
+        },
+        {
+          "id": "01wTtZF3v-Q",
+          "title": "Tokyo's Hachijojima island enforces \"Second Drink is Shochu\" ordinance: All 4 local distilleries ...",
+          "seconds": 221
+        },
+        {
+          "id": "69pBwtvIOWw",
+          "title": "災害対応の“司令塔”「防災庁」が発足　国民などに備蓄確保求める「緊急要請」も",
+          "seconds": 194
+        },
+        {
+          "id": "4CAwo2j7VR0",
+          "title": "For the first time in six years, Shibuya Ward is under strict security measures for Saturday Hall...",
+          "seconds": 264
+        },
+        {
+          "id": "0QB2pIXfx50",
+          "title": "30% Reduction in Public Facilities: Tokyo's Hamura City Faces Leaking Community Centers and Fundi...",
+          "seconds": 193
+        },
+        {
+          "id": "FgALzxkl8B8",
+          "title": "Winter electricity rates hit record highs; rising gas prices and the end of subsidies leave dry c...",
+          "seconds": 179
+        },
+        {
+          "id": "OQDBJFcsuw4",
+          "title": "Debate Over Benefits for Farmers and Fishermen Facing \"Income Loss\" from Consumption Tax Cut: ¥20...",
+          "seconds": 133
+        },
+        {
+          "id": "c7SHJZ4MtO0",
+          "title": "Measures against customer harassment are progressing... In the field of home nursing, one month h...",
+          "seconds": 168
+        },
+        {
+          "id": "klK_V9OrhrY",
+          "title": "\"A 7% Tax Hike After Two Years of Consumption Tax Cuts Is a Huge Blow\": Famous Supermarket CEO Vo...",
+          "seconds": 248
+        },
+        {
+          "id": "SDhICXoXu-4",
+          "title": "2年連続中止の『江東花火大会』開催時期の変更を検討…天候リスクを考慮　「時期変更でも開催して」望む声",
+          "seconds": 201
+        },
+        {
+          "id": "aZrMRICRdpc",
+          "title": "Journalist Jun Hori's On-site Report: [Sudan Civil War: \"Gold\" as a Funding Source for Armed Grou...",
+          "seconds": 231
+        },
+        {
+          "id": "a1eLxkk93Iw",
+          "title": "Data breaches suspected even at the Digital Agency, a key information management hub; up to 53.23...",
+          "seconds": 223
+        },
+        {
+          "id": "6aC3ssTal9A",
+          "title": "【Wake Up 7】 Trend Topics! The Growing World of Latest Customizations",
+          "seconds": 469
+        },
+        {
+          "id": "qFKdilvDwjE",
+          "title": "Cyberattacks Escalate Due to AI Advancements… Including Camera Hacking; Metropolitan Police Hold ...",
+          "seconds": 288
+        },
+        {
+          "id": "FfbNj0ZFP98",
+          "title": "Shinjuku Police Form Special Unit to \"Clean Up Kabukicho\": Warning Against Underage Drinking and ...",
+          "seconds": 166
+        },
+        {
+          "id": "4hPHZZ3e5wM",
+          "title": "New Year's mochi in trouble? Glutinous rice prices stay high despite falling rice costs [Househol...",
+          "seconds": 182
+        },
+        {
+          "id": "Qn4FQuhS7sU",
+          "title": "Out-of-Season Cherry Blossoms Bloom in Ueno Park: \"First Time I've Seen So Many\" – Tokyo Sees Lat...",
+          "seconds": 219
+        },
+        {
+          "id": "emnbfVGpFeg",
+          "title": "Rising interest rates and soaring housing prices are leading to an increase in \"ultra-long-term l...",
+          "seconds": 210
+        },
+        {
+          "id": "Dck2CfTiIdc",
+          "title": "\"First in Japan\": Residents to sue developer, seeking injunction against Akishima City data cente...",
+          "seconds": 133
+        },
+        {
+          "id": "zzvyF8XWB7U",
+          "title": "Cheaper than the Grocery Store? The Trending \"Food-Prize\" Arcade Games [Household Budget Lab]",
+          "seconds": 195
+        },
+        {
+          "id": "dxRQhFIINP0",
+          "title": "Wave of Data Breaches at Times Car, JR East, and Others: An Alarming \"60 Million\" Leaked Records ...",
+          "seconds": 229
+        },
+        {
+          "id": "cqYhLHjl0fc",
+          "title": "Governor Koike takes the first test ride on the maglev train, expressing hope for its early openi...",
+          "seconds": 217
+        },
+        {
+          "id": "_8xGmgY8T34",
+          "title": "Frequent Bear Sightings: Tokyo Holds First-Ever Emergency Hunting Drill to Strengthen Coordination",
+          "seconds": 157
+        },
+        {
+          "id": "8P74Oh7d-Sk",
+          "title": "Journalist Jun Hori's on-the-ground report: [Sudan Civil War: Stolen Families and Lessons Learned...",
+          "seconds": 232
+        },
+        {
+          "id": "jCZtiwBhTsY",
+          "title": "Journalist Jun Hori On-Site Report: [Sudan Civil War: \"National Memories\" Destroyed] \"Jun Hori Li...",
+          "seconds": 245
+        },
+        {
+          "id": "2t_VS0iJZSc",
+          "title": "A false alarm was issued during the earthquake early warning system... but it was canceled 8 minu...",
+          "seconds": 244
+        },
+        {
+          "id": "mFsv_igg4MY",
+          "title": "【Wake Up 7】 Trend Topics! The Evolved \"Japanese Bagel\"",
+          "seconds": 342
+        },
+        {
+          "id": "zidrA2QWsO4",
+          "title": "東京23区で広がる“民泊規制”の動き　住民生活と観光どう両立？",
+          "seconds": 349
+        }
+      ],
+      "fallbackChecked": "2026-12-18T13:29:04.528Z"
+    }
+  ]
+}
