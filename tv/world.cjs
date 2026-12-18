@@ -51,7 +51,7 @@ async function discover(catalog,archive,request,now=Date.now()){
  for(const [id,topic,min,max] of sources){
   const url='https://www.youtube.com/'+(id.startsWith('@')?id:'channel/'+id)+'/videos';
   try{const rows=await archive(url,10,x=>eligible(x)&&x.seconds>=min&&x.seconds<=max,request);
-   for(const x of rows){if(known.has(x.id)||!eligible(x)||x.seconds<min||x.seconds>max)continue;
+   for(const x of rows){if(known.has(x.id)||!eligible(x)||x.seconds<min||x.seconds>max||!require('./quality.cjs').acceptNew(x,[...c.programmes,...fresh]))continue;
     known.add(x.id);fresh.push({...x,topic:classify(x.title,topic)});break}
   }catch{console.log('Retaining previously checked programmes for '+topic)}
  }
