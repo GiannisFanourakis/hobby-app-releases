@@ -12,3 +12,11 @@ assert.equal(acceptNew({...p,seconds:20},[]),false);
 assert.equal(audit(require('./channels.json')).length,17);
 console.log('PASS quality policy and 17-channel audit');
 
+
+const {language}=require('./quality.cjs');
+assert.equal(language({...p,topic:'rail',caption:true}),'unverified');
+assert.equal(language({defaultAudioLanguage:'ja-JP'}),'japaneseAudio');
+assert.equal(language({defaultAudioLanguage:'en',subtitleLanguages:['ja']}),'japaneseSubtitles');
+assert.equal(language({defaultAudioLanguage:'zxx'}),'noSpeech');
+assert.equal(language({defaultAudioLanguage:'en',title:p.title}),'unverified');
+for(const row of audit(require('./channels.json')))assert.equal(Object.values(row.languages).reduce((a,b)=>a+b),row.count);

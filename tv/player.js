@@ -8,15 +8,27 @@ let catalog=[],selected=1,run=0,yt=null,video=null,hls=null,api=null,timer=null,
 try{selected=Math.min(17,Math.max(1,Number(localStorage.getItem('konandai.web.channel'))||1));muted=localStorage.getItem('konandai.web.muted')==='true';}catch{}
 const state=()=>catalog.find(c=>c.number===selected);
 let fallbackActive=false,fallbackRetryAt=0;
-const playableList=c=>fallbackActive&&c?.number===16?c.fallbackProgrammes||[]:c?.kind==="recorded"?c.programmes||[]:[];
+const playableList=c=>fallbackActive&&c?.number===16?c.fallbackProgrammes||[]:c?.kind==="recorded"?(c.number===17&&c.activeOrder||c.programmes||[]):[];
 const isRecorded=c=>c?.kind==="recorded"||(fallbackActive&&c?.number===16);
 let previousChannel=selected,standby=false,volume=100,digitTimer=null,pendingDigit='',volumeTimer;let recoveryRun=-1,goodSince=0;
 try{const v=localStorage.getItem('konandai.web.volume');if(v!==null&&Number.isFinite(Number(v)))volume=Math.max(0,Math.min(100,Number(v)));}catch{}
 const boot=window.__konandaiBoot;let restoreStandby=false;try{restoreStandby=localStorage.getItem('konandai.web.standby')==='true';}catch{}if(boot){selected=boot.channel;previousChannel=selected;volume=boot.volume;muted=boot.muted;restoreStandby=boot.standby;}
+
+let preferences={limit:100,cc:false,stars:[]};
+try{
+ const saved=JSON.parse(localStorage.getItem('konandai.preferences'));
+ if(saved){
+  if([30,40,50,60,70,80,90,100].includes(saved.limit))preferences.limit=saved.limit;
+  preferences.cc=saved.cc===true;
+  if(Array.isArray(saved.stars))preferences.stars=saved.stars.filter(Number.isInteger);
+ }
+}catch{}
+function savePreferences(){try{localStorage.setItem('konandai.preferences',JSON.stringify(preferences))}catch{}}
+volume=Math.min(volume,preferences.limit);
 function applyAudio(){if(video){try{video.volume=volume/100;video.muted=actualMute();}catch{}}if(yt&&ytReady){try{yt.setVolume(volume);actualMute()?yt.mute():yt.unMute();}catch{}}}
 function syncMuteBadge(){const badge=$('muteBadge');badge.hidden=standby||!actualMute()||!$('volumeOsd').hidden;}
 function hideVolume(){clearTimeout(volumeTimer);$('volumeOsd').hidden=true;syncMuteBadge();}
-function audio(delta,toggleMute=false){if(standby)return;if(toggleMute){muted=autoMuted?false:!muted;}else{volume=Math.max(0,Math.min(100,volume+delta));muted=false;}setAutoMuted(false);persist();applyAudio();$('mute').textContent=muted?'消音解除':'消音';$('volumeLabel').textContent=muted?'消音':'音量';$('volumeLevel').textContent=muted?'—':String(volume);$('volumeOsd').classList.toggle('muted',muted);$('volumeMeter').value=muted?0:volume;document.body.dataset.volume=String(volume);document.body.dataset.muted=String(muted);$('volumeOsd').hidden=false;syncMuteBadge();clearTimeout(volumeTimer);volumeTimer=setTimeout(hideVolume,3000);if(video&&Math.abs(video.volume-volume/100)>.01)notice('音量は端末で調整してください。');}
+function audio(delta,toggleMute=false){if(standby)return;if(toggleMute){muted=autoMuted?false:!muted;}else{volume=Math.max(0,Math.min(preferences.limit,volume+delta));muted=false;}setAutoMuted(false);persist();applyAudio();$('mute').textContent=muted?'消音解除':'消音';$('volumeLabel').textContent=muted?'消音':'音量';$('volumeLevel').textContent=muted?'—':String(volume);$('volumeOsd').classList.toggle('muted',muted);$('volumeMeter').value=muted?0:volume;document.body.dataset.volume=String(volume);document.body.dataset.muted=String(muted);$('volumeOsd').hidden=false;syncMuteBadge();clearTimeout(volumeTimer);volumeTimer=setTimeout(hideVolume,3000);if(video&&Math.abs(video.volume-volume/100)>.01)notice('音量は端末で調整してください。');}
 function power(){if(!catalog.length)return;if(!standby){standby=true;$('enableSound').hidden=true;++run;persist();clearTimeout(digitTimer);pendingDigit='';dispose();$('empty').hidden=true;$('notice').hidden=true;hideVolume();$('osd').classList.remove('visible');if($('guide').open)$('guide').close();if($('settingsDialog').open)$('settingsDialog').close();hideControls();document.body.dataset.standby='true';$('power').textContent='電源オン';}else{standby=false;document.body.dataset.standby='false';$('power').textContent='電源オフ';tune(selected,true);}}
 function userTune(n){clearTimeout(digitTimer);pendingDigit='';tune(n,true);}
 function numberTune(digit){clearTimeout(digitTimer);if(pendingDigit){const n=Number(pendingDigit+digit);pendingDigit='';if(n>=1&&n<=catalog.length)userTune(n);return;}if(digit==='1'){pendingDigit='1';digitTimer=setTimeout(()=>{pendingDigit='';userTune(1);},650);return;}if(digit==='0')userTune(previousChannel);else userTune(Number(digit));}
@@ -35,7 +47,38 @@ async function loadCatalog(refresh=false){
  for(const url of sources){try{const controller=new AbortController();const stop=setTimeout(()=>controller.abort(),8000);let r;try{r=await fetch(url,{cache:'no-store',signal:controller.signal});}finally{clearTimeout(stop)}if(!r.ok)continue;const list=validCatalog(await r.json());return list;}catch{}}
  throw Error('catalogue unavailable');
 }
-function rotate(c,at=Date.now()){const list=c.programmes||[],sum=list.reduce((s,x)=>s+x.seconds,0);if(!sum)return null;let t=((at-(c.number===17?Date.UTC(2026,11,18,4):EPOCH+(c.number-2)*3600000))/1000%sum+sum)%sum;for(let i=0;i<list.length;i++){const x=list[i];if(t<x.seconds)return {item:x,offset:t,next:list[(i+1)%list.length]};t-=x.seconds;}return null;}
+function rotate(c,at=Date.now()){const list=scheduled(c,at),sum=list.reduce((s,x)=>s+x.seconds,0);if(!sum)return null;let t=((at-(c.number===17?Date.UTC(2026,11,18,4):EPOCH+(c.number-2)*3600000))/1000%sum+sum)%sum;for(let i=0;i<list.length;i++){const x=list[i];if(t<x.seconds)return {item:x,offset:t,next:list[(i+1)%list.length]};t-=x.seconds;}return null;}
+
+const cycles=new WeakMap();
+function scheduled(c,at=Date.now()){
+ const rows=c.programmes||[];
+ if(c.number!==17||rows.length<4)return rows;
+ const span=rows.reduce((t,x)=>t+x.seconds*1000,0);
+ const epoch=Date.UTC(2026,11,18,4);
+ const start=epoch+Math.floor((at-epoch)/span)*span;
+ const cached=cycles.get(rows);
+ if(cached?.start===start)return cached.list;
+ const clock=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Athens',hour:'2-digit',hourCycle:'h23'});
+ const list=[rows[0]];
+ let cursor=start+rows[0].seconds*1000;
+ // Keep the cycle endpoints fixed and rearrange only nearby programmes.
+ for(let i=1;i<rows.length-1;){
+  const pool=[];
+  let duration=0;
+  while(i<rows.length-1&&duration<43200){duration+=rows[i].seconds;pool.push(rows[i++])}
+  while(pool.length){
+   const h=Number(clock.format(cursor));
+   const themes=h<6?['rail','travel']:h<9?['nature','garden']:h<12?['world','greece']:h<15?['food','craft']:h<18?['travel','rail']:h<21?['history','world','nature']:['music','craft','travel'];
+   const score=x=>Number(themes.includes(x.topic))*4+Number(h>=18&&h<21&&x.seconds>=1500&&themes.includes(x.topic))*2-Number(x.topic===list.at(-1).topic)*3;
+   const best=pool.reduce((a,x,i)=>score(x)>score(pool[a])?i:a,0);
+   const [item]=pool.splice(best,1);
+   list.push(item);cursor+=item.seconds*1000;
+  }
+ }
+ list.push(rows.at(-1));
+ cycles.set(rows,{start,list});
+ return list;
+}
 function renderChannels(){const div=$('channels');div.replaceChildren();for(const c of catalog){const b=document.createElement('button');b.className='channel';b.dataset.channel=c.number;b.setAttribute('aria-current',String(c.number===selected));const n=document.createElement('strong');n.textContent=String(c.number).padStart(2,'0');const t=document.createElement('span');t.textContent=c.title;b.append(n,t);b.addEventListener('click',()=>runControl('channel',c.number));div.append(b);}}
 function renderTitle(){const c=state();if(!c)return;$('number').textContent=String(c.number).padStart(2,'0');$('station').textContent=fallbackActive&&c.number===16?c.title.replace('（ライブ）','（録画）'):c.title;$('mode').textContent=isRecorded(c)?'録画':'ライブ';$('programme').textContent=slot?.item.title||c.programmeTitle||'';for(const b of $('channels').children)b.setAttribute('aria-current',String(Number(b.dataset.channel)===selected));const a=$('official');let url=slot?'https://www.youtube.com/watch?v='+slot.item.id:c.source;try{const u=new URL(url);if(u.protocol==='https:'&&['www.youtube.com','masterpl.hls.nhkworld.jp'].includes(u.hostname)){a.href=url;a.hidden=false;}else a.hidden=true;}catch{a.hidden=true;}}
 function dispose(keepYT=false){clearTimeout(timer);clearTimeout(playbackTimer);clearTimeout(recoveryTimer);timer=null;playbackTimer=null;recoveryTimer=null;lastPosition=null;stalledSince=0;goodSince=0;if(yt&&!keepYT){const old=yt;yt=null;ytReady=false;ytRequest=null;try{old.destroy()}catch{}}if(hls){hls.destroy();hls=null;}if(video){video.pause();video.removeAttribute('src');video.load();video=null;}if(!keepYT||!yt)$('videoSlot').replaceChildren();setPlaying(false);}
@@ -56,6 +99,7 @@ function handleBlocked(id){
  if(!mutedRetry&&!muted){mutedRetry=true;setAutoMuted(true);try{if(yt){yt.mute();yt.playVideo();}else if(video){video.muted=true;video.play().catch(()=>{if(id===run){blocked=true;video.controls=true;notice('再生ボタンを押してください。');}});}return;}catch{}}
  blocked=true;setPlaying(false);if(video)video.controls=true;notice('動画内の再生ボタンを押してください。');
 }
+let frameCC=false;
 function startYTRequest(){
  const req=ytRequest;if(!req||req.id!==run||!ytReady||!yt)return;
  try{applyAudio();yt.loadVideoById({videoId:req.vid,startSeconds:req.offset});yt.playVideo();}catch{error(req.id,'動画に接続できません。',true);}
@@ -86,7 +130,7 @@ async function advanceRecorded(c){
   c=await boundaryCatalogue(c,nextId);
   if(nextId!==run||standby||explicitPause)return;
   if(checkLive){fallbackRetryAt=Date.now()+600000;if(c.videoId&&(c.videoId!==priorLive||Date.parse(c.checked||'')>(Date.parse(priorChecked||'')||0))){tune(c.number,true);return;}}
-  const fresh=playableList(c);if(fresh.length){const at=wrap?0:Math.max(0,fresh.findIndex(x=>x.id===item.id));item=fresh[at];next=fresh[(at+1)%fresh.length];}
+  if(c.number===17)c.activeOrder=scheduled(c);const fresh=playableList(c);if(fresh.length){const at=wrap?0:Math.max(0,fresh.findIndex(x=>x.id===item.id));item=fresh[at];next=fresh[(at+1)%fresh.length];}
  }
  if(nextId!==run||standby||explicitPause)return;
  slot=healthySlot(playableList(c),{item,offset:0,next});renderTitle();playYT(c,nextId);
@@ -94,12 +138,12 @@ async function advanceRecorded(c){
 async function playYT(c,id){
  const vid=slot?.item.id||c.videoId;if(!ID.test(vid||'')){error(id,'現在視聴できる番組がありません。');return;}
  ytRequest={id,vid,offset:slot?Math.floor(slot.offset):0};showMedia();
- if(yt&&ytReady){startYTRequest();return;}
+ if(yt&&frameCC!==preferences.cc){const old=yt;yt=null;ytReady=false;try{old.destroy()}catch{}$('videoSlot').replaceChildren()}if(yt&&ytReady){startYTRequest();return;}
  if(yt)return;
  try{await loadYT();if(id!==run||yt)return;
  const frame=document.createElement('iframe');frame.title='YouTube';frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;
- const url=new URL('https://www.youtube.com/embed/'+vid);for(const [k,v] of Object.entries({enablejsapi:'1',autoplay:'0',playsinline:'1',controls:'1',rel:'0',origin:location.origin}))url.searchParams.set(k,v);
- frame.src=url.href;$('videoSlot').append(frame);
+ const url=new URL('https://www.youtube.com/embed/'+vid);for(const [k,v] of Object.entries({...(preferences.cc?{cc_lang_pref:'ja',cc_load_policy:'1'}:{}),enablejsapi:'1',autoplay:'0',playsinline:'1',controls:'1',rel:'0',origin:location.origin}))url.searchParams.set(k,v);
+ frameCC=preferences.cc;frame.src=url.href;$('videoSlot').append(frame);
  const instance=new YT.Player(frame,{events:{
  onReady:e=>{if(yt!==e.target)return;ytReady=true;startYTRequest();},
  onAutoplayBlocked:e=>{if(yt!==e.target||!ytRequest||ytRequest.id!==run)return;handleBlocked(run);},
@@ -115,7 +159,7 @@ function playHLS(c,id){const v=document.createElement('video');v.playsInline=tru
  const play=()=>v.play().catch(e=>{if(id!==run)return;if(e.name==='NotAllowedError')handleBlocked(id);else error(id,'NHKの配信に接続できません。');});
  if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=c.source;play();}else if(window.Hls?.isSupported()){hls=new Hls({liveSyncDurationCount:3});hls.on(Hls.Events.MANIFEST_PARSED,play);hls.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)error(id,'NHKの配信に接続できません。');});hls.loadSource(c.source);hls.attachMedia(v);play();}else error(id,'このブラウザはHLSに対応していません。');
 }
-function tune(n,autoplay,keepRecovery=false){if(!catalog.length)return;if(standby){standby=false;document.body.dataset.standby='false';$('power').textContent='電源オフ';}const id=++run;fallbackActive=false;const target=((n-1+catalog.length)%catalog.length)+1;const next=catalog.find(c=>c.number===target);dispose(next.kind!=='hls'&&Boolean(yt));if(!keepRecovery)recoveryAttempts=0;explicitPause=false;mutedRetry=false;if(target!==selected)previousChannel=selected;selected=target;attempted=new Set();persist();const c=state();slot=c.kind==='recorded'?healthySlot(c.programmes,rotate(c)):null;renderTitle();notice('');blocked=false;started=autoplay;document.body.dataset.channel=String(selected);syncMuteBadge();if(!autoplay){showStart('視聴するにはボタンを押してください。');return;}showStart('接続中…');$('watch').hidden=true;if(c.kind==='hls')playHLS(c,id);else playYT(c,id);}
+function tune(n,autoplay,keepRecovery=false){if(!catalog.length)return;if(standby){standby=false;document.body.dataset.standby='false';$('power').textContent='電源オフ';}const id=++run;fallbackActive=false;const target=((n-1+catalog.length)%catalog.length)+1;const next=catalog.find(c=>c.number===target);dispose(next.kind!=='hls'&&Boolean(yt));if(!keepRecovery)recoveryAttempts=0;explicitPause=false;mutedRetry=false;if(target!==selected)previousChannel=selected;selected=target;attempted=new Set();persist();const c=state();const at=Date.now();if(c.number===17)c.activeOrder=scheduled(c,at);slot=c.kind==='recorded'?healthySlot(playableList(c),rotate(c,at)):null;renderTitle();notice('');blocked=false;started=autoplay;document.body.dataset.channel=String(selected);syncMuteBadge();if(!autoplay){showStart('視聴するにはボタンを押してください。');return;}showStart('接続中…');$('watch').hidden=true;if(c.kind==='hls')playHLS(c,id);else playYT(c,id);}
 function playToggle(){if(!started||(!yt&&!video)){tune(selected,true);return;}if(playing){explicitPause=true;if(video)video.pause();else yt?.pauseVideo?.();}else{explicitPause=false;blocked=false;stalledSince=0;if(video)video.play().catch(()=>{blocked=true;video.controls=true;notice('再生ボタンを押してください。');});else yt?.playVideo?.();}}
 $('watch').onclick=()=>runControl('retry');$('previous').onclick=()=>runControl('down');$('next').onclick=()=>runControl('up');$('pause').onclick=()=>runControl('playPause');$('retry').onclick=()=>runControl('retry');
 $('enableSound').onclick=()=>{muted=false;setAutoMuted(false);persist();$('mute').textContent='消音';if(video){video.muted=false;video.play().catch(()=>handleBlocked(run));}if(yt){yt.unMute();yt.playVideo();}};

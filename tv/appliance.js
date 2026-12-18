@@ -4,7 +4,39 @@ const panel=$('controls'),guide=$('guide'),toggle=$('menuToggle');
 function showOsd(){if(!state()||standby)return;clearTimeout(osdTimer);$('osd').classList.add('visible');osdTimer=setTimeout(()=>$('osd').classList.remove('visible'),3500);}
 function hideControls(){clearTimeout(controlsTimer);panel.hidden=true;toggle.setAttribute('aria-expanded','false');}
 function revealControls(){panel.hidden=false;toggle.setAttribute('aria-expanded','true');showOsd();clearTimeout(controlsTimer);controlsTimer=setTimeout(hideControls,6500);}
-function fillGuide(){for(const b of $('channels').children){const c=catalog.find(x=>x.number===Number(b.dataset.channel));if(!c)continue;const line=b.querySelector('span');if(!line)continue;let detail=line.querySelector('small');if(!detail){detail=document.createElement('small');line.append(detail);}const r=c.number===selected&&slot?slot:c.kind==='recorded'?rotate(c):null;detail.textContent=r?.item.title||c.programmeTitle||(c.kind==='hls'?'ライブ放送':'ライブ');}}
+
+const limitControl=$('limit');
+for(let n=30;n<=100;n+=10)limitControl.add(new Option(n+'%',n));
+limitControl.value=preferences.limit;
+limitControl.onchange=()=>{
+ preferences.limit=Number(limitControl.value);
+ volume=Math.min(volume,preferences.limit);
+ savePreferences();persist();applyAudio();hideVolume();
+};
+$('cc').checked=preferences.cc;
+$('cc').onchange=()=>{preferences.cc=$('cc').checked;savePreferences()};
+function starLabel(){
+ $('star').textContent=(preferences.stars.includes(selected)?'\u2605 ':'\u2606 ')+selected+' '+(state()?.title||'')+'  \u304a\u6c17\u306b\u5165\u308a';
+ $('star').setAttribute('aria-pressed',String(preferences.stars.includes(selected)));
+}
+$('star').onclick=()=>{
+ preferences.stars=preferences.stars.includes(selected)?preferences.stars.filter(n=>n!==selected):[...preferences.stars,selected];
+ savePreferences();starLabel();
+};
+function fillGuide(){
+ const container=$('channels');
+ const ordered=[...container.children].sort((a,b)=>Number(preferences.stars.includes(+b.dataset.channel))-Number(preferences.stars.includes(+a.dataset.channel))||a.dataset.channel-b.dataset.channel);
+ container.append(...ordered);
+for(const b of $('channels').children){const c=catalog.find(x=>x.number===Number(b.dataset.channel));if(!c)continue;const line=b.querySelector('span');if(!line)continue;let detail=line.querySelector('small');if(!detail){detail=document.createElement('small');line.append(detail);}const fav=preferences.stars.includes(c.number);
+ b.style.order=fav?'-1':'0';
+ b.querySelector('strong').textContent=(fav?'\u2605':'')+String(c.number).padStart(2,'0');
+ const r=c.number===selected&&slot?slot:c.kind==='recorded'?healthySlot(scheduled(c),rotate(c)):null;
+ let after=line.querySelector('.upNext');
+ if(!after){after=document.createElement('small');after.className='upNext';line.append(after)}
+ const next=r?.next&&healthySlot(c.number===selected?playableList(c):scheduled(c),{item:r.next})?.item;
+ after.textContent=next&&next.id!==r.item.id?'\u6b21  '+next.title:'';
+ after.hidden=!after.textContent;
+detail.textContent=r?.item.title||c.programmeTitle||(c.kind==='hls'?'ライブ放送':'ライブ');}}
 function openGuide(){if(standby)return;fillGuide();hideControls();guide.showModal();const active=guide.querySelector('[aria-current=true]');active?.focus({preventScroll:true});active?.scrollIntoView({block:'nearest'});}
 toggle.onclick=()=>panel.hidden?revealControls():hideControls();
 $('guideOpen').onclick=openGuide;$('guideClose').onclick=()=>guide.close();
@@ -16,7 +48,7 @@ for(const edge of [$('gestureLeft'),$('gestureRight')]){
  edge.addEventListener('pointercancel',()=>edgeStart=null);
  edge.addEventListener('pointerup',e=>{if(!edgeStart||e.pointerId!==edgeStart.id)return;const dy=e.clientY-edgeStart.y,dx=e.clientX-edgeStart.x;edgeStart=null;if(Math.max(Math.abs(dy),Math.abs(dx))>35){runControl(Math.abs(dy)>Math.abs(dx)?(dy<0?'up':'down'):(dx<0?'up':'down'));hideControls();}else revealControls();});
 }
-function openSettings(){if(guide.open)guide.close();hideControls();$('settingsDialog').showModal();$('settingsClose').focus();}
+function openSettings(){starLabel();if(guide.open)guide.close();hideControls();$('settingsDialog').showModal();$('settingsClose').focus();}
 $('settingsClose').onclick=()=>$('settingsDialog').close();
 $('settingsOpen').onclick=()=>runControl('settings');
 $('guideOpen').onclick=()=>runControl('guide');

@@ -53,3 +53,5 @@ html.cursor-idle #menuToggle:not([aria-expanded="true"]):not(:focus-visible){opa
 #publicPairList .publicPairRow{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:4px 0}
 #publicPairDialog .publicPairRow button{width:auto;margin:4px 0 4px auto;flex-shrink:0}
 #publicPairList .publicPairRow span{flex:1;overflow-wrap:anywhere}
+
+#comfort{display:grid;gap:1rem;margin:1rem 0;font-size:1.15rem}#comfort select,#comfort button{font:inherit;padding:.45rem}#comfort input{width:1.35rem;height:1.35rem;vertical-align:middle}#channels .upNext{color:#ffd593}#channels .upNext[hidden]{display:none}#channels .channel{height:auto}

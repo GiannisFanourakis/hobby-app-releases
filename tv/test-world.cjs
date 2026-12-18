@@ -22,3 +22,11 @@ console.log('PASS automatic discovery rejects duplicate IDs and previews, keeps 
 
 for(const startHour of [0,6,12,18,23]){const rows=mix(c.programmes,{startHour});assert.equal(rows.length,c.programmes.length);assert.equal(new Set(rows.map(x=>x.id)).size,rows.length);assert.equal(rows.reduce((s,x)=>s+x.seconds,0),total);}
 console.log('PASS scheduling at multiple local start hours without programme loss');
+
+for(const at of [Date.UTC(2027,2,28),Date.UTC(2027,9,31),start+total*1000]){
+ const sample=require('./releases/14/channels.json').channels[16];
+ const ordered=ctx.scheduled(sample,at);
+ assert.deepEqual([...ordered].map(x=>x.id).sort(),sample.programmes.map(x=>x.id).sort());
+ assert.equal(ctx.scheduled(sample,at),ordered);
+ assert.equal(ctx.scheduled(cat.channels[1],at),cat.channels[1].programmes);
+}
