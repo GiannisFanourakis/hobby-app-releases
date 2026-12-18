@@ -35,6 +35,11 @@ jobs:
           elif [ "$status" -ne 0 ]; then
             exit "$status"
           fi
+      - name: Audit programme quality
+        run: |
+          node tv/test-quality.cjs
+          node tv/test-archive-policy.cjs
+          node tv/quality.cjs >> "$GITHUB_STEP_SUMMARY"
       - name: Publish catalogue only
         run: |
           if git diff --quiet -- tv/channels.json; then exit 0; fi

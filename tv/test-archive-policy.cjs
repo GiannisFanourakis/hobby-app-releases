@@ -17,3 +17,8 @@ const {withoutExpired}=require('./archive-policy.cjs');
 const timed={...b,expires:'2027-02-28T15:00:00Z'};
 assert.deepEqual(withoutExpired([a,timed],Date.parse(timed.expires)-1),[a,timed]);
 assert.deepEqual(withoutExpired([a,timed],Date.parse(timed.expires)),[a]);
+
+const duplicate={...a,id:'z'.repeat(11)};
+assert.deepEqual(mergeArchive('BSAsahi',[a,b],[duplicate,c,b]),[a,b,c]);
+assert.deepEqual(mergeArchive('tvknewslink',[a,b],[{...c,title:'Trailer'},b]),[a,b]);
+console.log('PASS quality gate preserves archive and rejects duplicate titles');

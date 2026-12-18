@@ -9,7 +9,9 @@ const programmeOK=x=>x&&typeof x.id==='string'&&/^[A-Za-z0-9_-]{11}$/.test(x.id)
 const unique=rows=>[...new Map(rows.filter(programmeOK).map(x=>[x.id,x])).values()];
 function mergeArchive(handle,old,fresh,{invalidIds=[]}={}){
  const invalid=new Set(invalidIds), previous=unique(old||[]).filter(x=>!invalid.has(x.id));
- const next=unique(fresh||[]).filter(x=>!invalid.has(x.id));
+ const next=[];
+ const rolling=handle==='tvknewslink'||handle==='tokyomxnews9813';
+ for(const x of unique(fresh||[])){if(invalid.has(x.id))continue;const peers=[...(rolling?[]:previous),...next].filter(p=>p.id!==x.id);if(require('./quality.cjs').acceptNew(x,peers,{minSeconds:rolling?120:180}))next.push(x);}
  if(next.length<2)return previous;
  if(handle==='tvknewslink'||handle==='tokyomxnews9813')return next.slice(0,limitFor(handle));
  return unique([...previous,...next]).slice(0,limitFor(handle));
