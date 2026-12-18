@@ -47,6 +47,7 @@ async function refresh(c){
  c.programmes=mergeArchive(c.handle,c.programmes,fresh,{invalidIds:exclusions});c.checked=new Date().toISOString();return true;
 }
 (async()=>{let changed=0;const jobs=catalog.channels.filter(c=>c.kind==='live'||c.handle);for(let i=0;i<jobs.length;i+=3){const rs=await Promise.all(jobs.slice(i,i+3).map(refresh));changed+=rs.filter(Boolean).length;}
+for(const c of catalog.channels){if(!c.programmes)continue;const kept=require('./archive-policy.cjs').withoutExpired(c.programmes);if(kept.length&&kept.length<c.programmes.length){c.programmes=kept;changed++}}
 if(changed){fs.writeFileSync(file,JSON.stringify(catalog,null,2)+'\n');}
 for(const c of catalog.channels)console.log(JSON.stringify({n:c.number,kind:c.kind,id:c.videoId||null,count:c.programmes?.length||0,checked:c.checked||null}));
 console.log('Refreshed '+changed+' sources');if(!changed)process.exitCode=2;

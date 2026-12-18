@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": 12,
+  "version": 13,
   "minHost": 1,
   "files": [
     {
       "name": "index.html",
       "size": 5389,
-      "sha256": "d45821ede109383466d2166e1ccb1efe27474bfd14380cb002ebd5303ac39ef4"
+      "sha256": "ef4d97606196717ee0a459f12ce690dce283601c2475b1bcc4b0826db2920d4b"
     },
     {
       "name": "player.js",
@@ -25,8 +25,8 @@
     },
     {
       "name": "channels.json",
-      "size": 104587,
-      "sha256": "342149cc40255656f0a94d55200edf4d9e6cf242de871890c6a62aff6fec1053"
+      "size": 382135,
+      "sha256": "378807c164a12c9055fdebc7932ce99c2c115d2f93ebfb455425a9f773b2910c"
     },
     {
       "name": "hls.light.min.js",
