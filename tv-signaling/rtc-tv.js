@@ -47,16 +47,17 @@
  function current(s,x){return s.link===x&&(pending===s||records.get(s.pair.id)===s)}
  function state(s){if(!s.ready||!s.link||!Array.isArray(catalog)||catalog.length!==16)return;s.link.send({type:'state',name:'Konandai TV',ack:s.ack,channel:selected,channels:catalog.map(c=>String(c.title).slice(0,120)),volume,muted:actualMute(),standby,playing,guide:$('guide').open})}
  function broadcast(){for(const s of records.values())state(s)}
- function failed(s,reason){stop(s);if(pending===s){pending=null;render(['direct-connection-failed','negotiation-failed'].includes(reason)?words.failed:words.expired)}else{s.next=Date.now()+s.delay;s.delay=Math.min(30000,s.delay*2)}refresh()}
+ function failed(s,reason){const quick=s.ready||reason==='expired';stop(s);if(pending===s){pending=null;render(['direct-connection-failed','negotiation-failed'].includes(reason)?words.failed:words.expired)}else{s.next=Date.now()+(quick?0:s.delay);s.delay=quick?3000:Math.min(15000,s.delay*2)}refresh()}
  function start(s){stop(s);
   const x=new KonandaiRtc.Link('tv',{
    signal:m=>{if(current(s,x)&&pending===s&&m.type==='code')render(words.waiting,m.code)},
    match:m=>{if(!current(s,x)||!owns()||!current(s,x))return;if(m.resume&&!s.initial){s.accepted=true;x.offer()}else if(pending===s&&s.initial){render(words.verify,m.verify,true)}},
    open:()=>{if(!current(s,x)||!s.accepted||!owns()||!current(s,x)){x.stop();return}x.send({type:'hello',protocol:1,key:s.pair.key,id:s.pair.id})},
    message:m=>{if(!current(s,x)||!s.accepted||!owns()||!current(s,x))return;
-    if(m.type==='hello-ack'&&!s.ready&&m.protocol===1){s.ready=true;x.ready();s.delay=3000;
+    if(m.type==='hello-ack'&&!s.ready&&m.protocol===1){s.ready=true;s.heartbeat=m.heartbeat===true;s.seen=Date.now();x.ready();s.delay=3000;
      if(pending===s){pending=null;s.initial=false;records.set(s.pair.id,s);persist();render();if(dialog.open)dialog.close()}
      refresh();broadcast();return}
+    if(s.ready&&m.type==='alive'){s.seen=Date.now();return}
     if(!s.ready||m.type!=='command'||!Number.isSafeInteger(m.id)||m.id<=s.ack||m.id>1000000000||!actions.has(m.action)||(m.action==='channel'&&(!Number.isInteger(m.channel)||m.channel<1||m.channel>16)))return;
     runControl(m.action,m.channel);s.ack=m.id;broadcast();
    },error:reason=>{if(current(s,x))failed(s,reason)}
@@ -67,7 +68,8 @@
  retry.onclick=add;approve.onclick=()=>{if(owns()&&pending?.link&&!pending.accepted){pending.accepted=true;render(words.connecting);pending.link.offer()}};
  reject.onclick=()=>{pending?.link?.reject();cancelPending();render(words.expired);refresh()};
  close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{if(!dialog.open){cancelPending();render();refresh()}});
- function tick(){if(document.hidden||(!records.size&&!pending)||!owns())return;const now=Date.now();for(const s of records.values()){if(!s.link&&now>=s.next)start(s)}broadcast()}
+ function tick(){if(document.hidden||(!records.size&&!pending)||!owns())return;const now=Date.now();for(const s of records.values()){if(s.ready&&s.heartbeat&&now-s.seen>15000)s.link.fail('remote-timeout');if(!s.link&&now>=s.next)start(s)}broadcast()}
  window.addEventListener('pagehide',()=>{stopAll();release()});document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAll();release()}else{tick();if(dialog.open)render()}});
+ window.addEventListener('online',()=>{for(const s of records.values()){if(!s.ready&&!s.accepted){stop(s);s.next=0;s.delay=3000}}tick()});
  loadPairs();render();refresh();setInterval(tick,850);tick();
 })();

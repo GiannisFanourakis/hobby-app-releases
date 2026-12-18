@@ -42,9 +42,22 @@ async function command(q,id,action,channel){await q.evaluate(m=>remoteCommand(m)
  await p.close();p=await tvPage(ctx);await count(q,3);await count(z,3);await state(q,{ack:0});await state(z,{ack:0});await p.waitForFunction(()=>document.querySelector('#publicPairOpen').textContent==='2 remotes connected',{},wait);
  await command(q,1,'mute');await state(q,{ack:1});await state(z,{ack:0});
  console.log('PASS TV restart restores both pairings and independent command sequences');
+ // Leave both open without commands for multiple heartbeat deadlines.
+ await p.waitForTimeout(33000);
+ assert.equal(await q.evaluate(()=>events.filter(e=>e.type==='paired').length),3);
+ assert.equal(await z.evaluate(()=>events.filter(e=>e.type==='paired').length),3);
+ await command(q,2,'volumeUp');await state(q,{ack:2});
+ console.log('PASS idle remotes remain responsive without button presses');
+ // Simulate a silent outbound failure without closing the browser or data channel.
+ await z.evaluate(()=>{const send=RTCDataChannel.prototype.send;let blocked=null;
+  RTCDataChannel.prototype.send=function(data){if(!blocked&&JSON.parse(data).type==='alive')blocked=this;if(blocked!==this)return send.call(this,data)}});
+ await count(z,4);await state(z,{ack:0});await command(z,1,'volumeDown');await state(z,{ack:1});
+ assert.equal(await q.evaluate(()=>events.filter(e=>e.type==='paired').length),3);
+ await command(q,3,'volumeUp');await state(q,{ack:3});
+ console.log('PASS silent outbound loss repaired without re-pairing or interrupting the other remote');
  await open(p);await p.getByRole('button',{name:'Forget Remote 2',exact:true}).click();await p.waitForFunction(()=>document.querySelector('#publicPairOpen').textContent==='Remote connected',{},wait);
  assert.equal(await p.evaluate(()=>JSON.parse(localStorage.getItem('konandai.rtc.pairs.v2')).length),1);
- await z.evaluate(()=>remoteStop());await p.locator('#publicPairDialog .guideHead button').click();await command(q,2,'volumeDown');await state(q,{ack:2});
+ await z.evaluate(()=>remoteStop());await p.locator('#publicPairDialog .guideHead button').click();await command(q,4,'volumeDown');await state(q,{ack:4});
  console.log('PASS removing one remote preserves the other');
  assert.deepEqual(errors,[]);await q.evaluate(()=>remoteStop());await p.close();console.log('PASS all multiple-remote regressions');
  }finally{await b?.close()}})().catch(e=>{console.error(e);process.exitCode=1});

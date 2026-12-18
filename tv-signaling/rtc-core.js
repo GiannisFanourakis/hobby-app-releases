@@ -6,8 +6,8 @@ const KonandaiRtc=(()=>{
   constructor(role,events){this.role=role;this.e=events;this.closed=true;}
   start(message){this.stop();this.closed=false;this.ws=new WebSocket(SIGNAL);const s=this.ws;this.initial=message;
    this.timeout=setTimeout(()=>this.fail('signalling-timeout'),15000);
-   s.onopen=()=>{if(this.ws!==s||this.closed)return;clearTimeout(this.timeout);this.signal(message);this.heartbeat=setInterval(()=>{if(s.readyState===1)s.send('ping')},30000)};
-   s.onmessage=ev=>{if(this.ws!==s||this.closed||ev.data==='pong')return;this.receive(ev.data).catch(()=>this.fail('negotiation-failed'))};
+   s.onopen=()=>{if(this.ws!==s||this.closed)return;clearTimeout(this.timeout);this.signal(message);this.lastSignal=Date.now();this.heartbeat=setInterval(()=>{if(this.ws!==s||this.closed)return;if(Date.now()-this.lastSignal>35000){this.fail('signalling-timeout');return}try{if(s.readyState===1)s.send('ping')}catch{this.fail('signalling-failed')}},15000)};
+   s.onmessage=ev=>{if(this.ws!==s||this.closed)return;this.lastSignal=Date.now();if(ev.data==='pong')return;this.receive(ev.data).catch(()=>this.fail('negotiation-failed'))};
    s.onerror=()=>{if(this.ws===s&&!this.opened)this.fail('signalling-failed')};
    s.onclose=()=>{if(this.ws===s&&!this.opened){this.ws=null;clearInterval(this.heartbeat);if(!this.pc||!this.negotiated)this.fail('peer-left')}};
   }
@@ -15,7 +15,7 @@ const KonandaiRtc=(()=>{
   async receive(raw){if(typeof raw!=='string'||raw.length>65536)return;const m=JSON.parse(raw);
    if(m.type==='error'){this.fail(m.code||'signalling-failed');return}
    if(m.type==='code'||m.type==='waiting'){this.e.signal?.(m);return}
-   if(m.type==='matched'){this.matched=true;this.e.match?.(m);return}
+   if(m.type==='matched'){this.matched=true;if(m.resume)this.timer();this.e.match?.(m);return}
    if(m.type==='offer'&&this.role==='remote'&&this.matched&&!this.pc){this.timer();const p=this.makePeer();await p.setRemoteDescription({type:'offer',sdp:m.sdp});await p.setLocalDescription(await p.createAnswer());await this.gather(p);if(this.closed||this.pc!==p)return;this.signal({type:'answer',sdp:p.localDescription.sdp});this.negotiated=true;return}
    if(m.type==='answer'&&this.role==='tv'&&this.pc&&!this.negotiated){await this.pc.setRemoteDescription({type:'answer',sdp:m.sdp});this.negotiated=true;}
   }
