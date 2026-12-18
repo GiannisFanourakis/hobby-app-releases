@@ -14,7 +14,7 @@ const sources=[
 function eligible(x){return /^[\w-]{11}$/.test(x.id)&&Number.isFinite(x.seconds)&&x.seconds>0&&typeof x.title==='string'&&!/ラブホテル|BGM集|地獄の|クイズ|命がけ|最悪|閲覧注意|後継者|お問い合わせ|SNSには|撮影にこだ|新時代|パチンコ|風俗|心霊|悲報|謝罪|動画編集|予告|ライブ配信|お知らせ|報告会|募集|インターン|後継者|総合フェア|手術|閲覧注意|放送事故|緊急|炎上|廃墟|詐欺|決算|記者会見|殺人|グロい|残酷|告知|生配信|特報|ダイジェスト|PR動画|質問コーナー|プレゼント|ランキング|告白|お詫び|謝罪|shorts|クロスフェード|購入品紹介|活動休止|報告があります/i.test(x.title)}
 function classify(title,topic){if(/ギリシャ|ロードス島/.test(title))return 'greece';if(topic==='travel'&&/列車|鉄道|寝台|鉄旅|車窓|新幹線/.test(title))return 'rail';return topic}
 // Space each category throughout a single continuous cycle. Never cut a programme.
-function mix(rows){
+function mix(rows,{startHour=6}={}){
  const groups=new Map(),output=[];let elapsed=0;
  for(const x of rows){if(!groups.has(x.topic))groups.set(x.topic,[]);groups.get(x.topic).push(x)}
  const targets={garden:7,craft:15,food:11,history:13,nature:10,music:14,greece:12,world:16};
@@ -25,13 +25,13 @@ function mix(rows){
   const long=topic==='travel'||topic==='rail';
   for(let i=0;i<list.length;i++){
    const x=list[i],day=Math.floor(i*days/list.length);
-   const at=long?(i+.5)*total/list.length:(day*24+(targets[topic]??12)-6)*3600+(i*1501%2700);
+   const at=long?(i+.5)*total/list.length:(day*24+(targets[topic]??12)-startHour)*3600+(i*1501%2700);
    planned.push({x,at});
   }
  }
  const queue=planned.sort((a,b)=>a.at-b.at);
  while(queue.length){
-  const hour=(6+elapsed/3600)%24;
+  const hour=(startHour+elapsed/3600)%24;
   let best=0,score=Infinity;
   for(let i=0;i<Math.min(50,queue.length);i++){
    const {x,at}=queue[i],target=targets[x.topic];
@@ -60,7 +60,10 @@ async function discover(catalog,archive,request,now=Date.now()){
  const next=fresh.slice(0,room);
  if(!next.length)return 0;
  const old=c.programmes.length;
- c.programmes.push(...mix(next));
+ const epoch=Date.UTC(2026,11,18,4);
+ const end=epoch+c.programmes.reduce((sum,p)=>sum+p.seconds,0)*1000;
+ const startHour=Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Athens',hour:'2-digit',hourCycle:'h23'}).format(end));
+ c.programmes.push(...mix(next,{startHour}));
  while(c.programmes.length>old&&Buffer.byteLength(JSON.stringify(catalog,null,2))>925000)c.programmes.pop();
  if(c.programmes.length>old)c.checked=new Date(now).toISOString();
  return c.programmes.length-old;

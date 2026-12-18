@@ -19,3 +19,6 @@ const r=await discover(cat,async()=>[c.programmes[0],{id:'abcdefghijk',title:'äº
 assert.equal(r,1);assert.equal(c.programmes.length,before+1);
 assert.equal(await discover(cat,async()=>{throw Error('offline')},null,now+86400001),0);assert.equal(c.programmes.length,before+1);
 console.log('PASS automatic discovery rejects duplicate IDs and previews, keeps schedule offline')})().catch(e=>{console.error(e);process.exitCode=1});
+
+for(const startHour of [0,6,12,18,23]){const rows=mix(c.programmes,{startHour});assert.equal(rows.length,c.programmes.length);assert.equal(new Set(rows.map(x=>x.id)).size,rows.length);assert.equal(rows.reduce((s,x)=>s+x.seconds,0),total);}
+console.log('PASS scheduling at multiple local start hours without programme loss');
