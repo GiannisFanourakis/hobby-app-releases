@@ -9,3 +9,5 @@ for(let i=0;i<205;i++)ctx.recordHealth(17,'abcdefghijk',150,now+i);
 const rows=JSON.parse(store.get(key));assert.equal(rows.length,200);assert.equal(rows[0].at,now+5);assert.equal(rows[0].code,150);
 store.set(key,'invalid');assert.doesNotThrow(()=>ctx.recordHealth(17,'abcdefghijk',150,now));
 console.log('PASS bounded local playback health history and storage failure safety');
+
+store.delete(key);ctx.recordHealth(17,'abcdefghijk',150,now);assert.equal(ctx.unavailableProgramme('abcdefghijk',now),false);ctx.recordHealth(17,'abcdefghijk',100,now);assert.equal(ctx.unavailableProgramme('abcdefghijk',now),true);assert.equal(ctx.unavailableProgramme('abcdefghijk',now+86400001),false);assert.equal(ctx.unavailableProgramme('other',now),false);console.log('PASS repeated permanent errors expire after 24 hours');
