@@ -11,3 +11,5 @@ store.set(key,'invalid');assert.doesNotThrow(()=>ctx.recordHealth(17,'abcdefghij
 console.log('PASS bounded local playback health history and storage failure safety');
 
 store.delete(key);ctx.recordHealth(17,'abcdefghijk',150,now);assert.equal(ctx.unavailableProgramme('abcdefghijk',now),false);ctx.recordHealth(17,'abcdefghijk',100,now);assert.equal(ctx.unavailableProgramme('abcdefghijk',now),true);assert.equal(ctx.unavailableProgramme('abcdefghijk',now+86400001),false);assert.equal(ctx.unavailableProgramme('other',now),false);console.log('PASS repeated permanent errors expire after 24 hours');
+
+const a={id:'abcdefghijk'},b={id:'bbbbbbbbbbb'},planned={item:a,offset:42,next:b};const pick=ctx.healthySlot([a,b],planned);assert.equal(pick.item.id,b.id);assert.equal(pick.offset,0);assert.equal(ctx.healthySlot([a],planned),planned);assert.equal(ctx.healthySlot([a,b],{item:b,offset:12,next:a}).offset,12);console.log('PASS healthy slot selection preserves healthy offsets and all-failed fallback');

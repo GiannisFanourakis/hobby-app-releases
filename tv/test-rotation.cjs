@@ -2,6 +2,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const src=fs.readFileSync(require('node:path').join(__dirname,'player.js'),'utf8');
 const parts=[
+src.slice(src.indexOf('function unavailableProgramme('),src.indexOf('function error(')),
 src.slice(src.indexOf('const playableList='),src.indexOf('let previousChannel=')),
 src.slice(src.indexOf('function validProgrammes('),src.indexOf('async function loadCatalog(')),
 src.slice(src.indexOf('function rotate('),src.indexOf('function renderChannels(')),
@@ -13,10 +14,11 @@ const make=(number,programmes)=>({number,kind:'recorded',title:'Recorded',progra
 const base=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'channels.json'),'utf8'));
 function harness(channel,last,options={}){
  const ctx={catalog:base.channels.map(x=>x.number===channel.number?channel:x),selected:channel.number,run:1,slot:last?{item:last,offset:0}:null,standby:false,explicitPause:false,fallbackActive:!!options.fallback,fallbackRetryAt:options.retryAt??Date.now()+600000,attempted:new Set(),navigator:{onLine:true},remoteCatalog:'https://example.test/catalogue',AbortSignal,ID:/^[A-Za-z0-9_-]{11}$/,NHK:base.channels[0].source,EPOCH:Date.UTC(2026,11,14,15),Date,calls:[],fetches:0};
- ctx.dispose=()=>ctx.calls.push(['dispose']);ctx.renderTitle=()=>{};ctx.notice=()=>{};ctx.playYT=(c,id)=>ctx.calls.push(['play',ctx.slot.item.id,id]);ctx.tune=(n,auto)=>ctx.calls.push(['tune',n,auto]);ctx.fetch=async()=>{ctx.fetches++;return{ok:true,json:async()=>({schema:1,channels:ctx.catalog.map(x=>x.number===channel.number?(options.fresh||channel):x)})}};
+ ctx.localStorage={getItem:()=>JSON.stringify(options.health||[])};ctx.dispose=()=>ctx.calls.push(['dispose']);ctx.renderTitle=()=>{};ctx.notice=()=>{};ctx.playYT=(c,id)=>ctx.calls.push(['play',ctx.slot.item.id,id]);ctx.tune=(n,auto)=>ctx.calls.push(['tune',n,auto]);ctx.fetch=async()=>{ctx.fetches++;return{ok:true,json:async()=>({schema:1,channels:ctx.catalog.map(x=>x.number===channel.number?(options.fresh||channel):x)})}};
  vm.createContext(ctx);vm.runInContext(parts.join('\n'),ctx);return ctx;
 }
 (async()=>{
+ let filtered=harness(make(2,[a,b,c]),a,{health:[{videoId:b.id,code:150,at:Date.now()},{videoId:b.id,code:150,at:Date.now()}]});await filtered.advanceRecorded(filtered.catalog[1]);assert.equal(filtered.slot.item.id,c.id);
  let h=harness(make(2,[a,b]),a);await h.advanceRecorded(h.catalog[1]);assert.equal(h.slot.item.id,b.id);assert.equal(h.fetches,0);
  h=harness(make(2,[a,b]),b);await h.advanceRecorded(h.catalog[1]);assert.equal(h.slot.item.id,a.id);assert.equal(h.fetches,0);
  h=harness(make(8,[a,b]),b,{fresh:make(8,[c,d])});await h.advanceRecorded(h.catalog[7]);assert.equal(h.slot.item.id,c.id);assert.equal(h.slot.next.id,d.id);assert.equal(h.fetches,1);

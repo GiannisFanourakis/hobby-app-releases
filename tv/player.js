@@ -41,6 +41,7 @@ function renderTitle(){const c=state();if(!c)return;$('number').textContent=Stri
 function dispose(keepYT=false){clearTimeout(timer);clearTimeout(playbackTimer);clearTimeout(recoveryTimer);timer=null;playbackTimer=null;recoveryTimer=null;lastPosition=null;stalledSince=0;goodSince=0;if(yt&&!keepYT){const old=yt;yt=null;ytReady=false;ytRequest=null;try{old.destroy()}catch{}}if(hls){hls.destroy();hls=null;}if(video){video.pause();video.removeAttribute('src');video.load();video=null;}if(!keepYT||!yt)$('videoSlot').replaceChildren();setPlaying(false);}
 function recordHealth(channel,videoId,code,at=Date.now()){try{const key='konandai.web.health';let rows=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(rows))rows=[];rows=rows.filter(x=>x&&Number.isFinite(x.at)&&x.at>at-7*86400000);rows.push({channel,videoId,code,at});localStorage.setItem(key,JSON.stringify(rows.slice(-200)));}catch{}}
 function unavailableProgramme(videoId,at=Date.now()){try{const rows=JSON.parse(localStorage.getItem('konandai.web.health')||'[]');return rows.filter(x=>x.videoId===videoId&&[100,101,150].includes(x.code)&&x.at>at-86400000).length>=2;}catch{return false;}}
+function healthySlot(list,planned){if(!planned||!unavailableProgramme(planned.item.id))return planned;const i=list.findIndex(x=>x.id===planned.item.id);for(let n=1;n<list.length;n++){const j=(i+n)%list.length;if(!unavailableProgramme(list[j].id))return {item:list[j],offset:0,next:list[(j+1)%list.length]};}return planned;}
 function error(id,message,skip=false){if(id!==run)return;const c=state();if(navigator.onLine&&!standby&&!explicitPause&&!fallbackActive&&c?.number===16&&c.fallbackProgrammes?.length&&startFallback(c,id))return;if(navigator.onLine&&skip&&isRecorded(c)&&slot&&attempted.size<8){attempted.add(slot.item.id);const list=playableList(c);const i=list.findIndex(x=>x.id===slot.item.id);const next=Array.from({length:list.length},(_,n)=>list[(i+n+1)%list.length]).find(x=>!attempted.has(x.id)&&!unavailableProgramme(x.id))||list.find(x=>!attempted.has(x.id));if(next){const nextId=++run;dispose(true);slot={item:next,offset:0,next:list[(list.indexOf(next)+1)%list.length]};renderTitle();notice('別の公式番組に切り替えています…');showStart('接続中…');$('watch').hidden=true;playYT(c,nextId);return;}}
  dispose();showStart(message);notice('自動的に再接続しています…');scheduleRecovery(id);}
 function canRecover(id){return id===run&&started&&!standby&&!explicitPause&&!blocked;}
@@ -62,7 +63,7 @@ function startYTRequest(){
 function startFallback(c,id){
  if(id!==run||standby||explicitPause||!c.fallbackProgrammes?.length)return false;
  fallbackActive=true;fallbackRetryAt=Date.now()+600000;const nextId=++run;dispose(true);attempted=new Set();
- slot=rotate({...c,programmes:c.fallbackProgrammes});if(!slot){fallbackActive=false;return false;}
+ slot=healthySlot(c.fallbackProgrammes,rotate({...c,programmes:c.fallbackProgrammes}));if(!slot){fallbackActive=false;return false;}
  renderTitle();notice('ライブ配信の再開まで録画ニュースを放送します。');playYT(c,nextId);return true;
 }
 async function boundaryCatalogue(c,id){
@@ -88,7 +89,7 @@ async function advanceRecorded(c){
   const fresh=playableList(c);if(fresh.length){const at=wrap?0:Math.max(0,fresh.findIndex(x=>x.id===item.id));item=fresh[at];next=fresh[(at+1)%fresh.length];}
  }
  if(nextId!==run||standby||explicitPause)return;
- slot={item,offset:0,next};renderTitle();playYT(c,nextId);
+ slot=healthySlot(playableList(c),{item,offset:0,next});renderTitle();playYT(c,nextId);
 }
 async function playYT(c,id){
  const vid=slot?.item.id||c.videoId;if(!ID.test(vid||'')){error(id,'現在視聴できる番組がありません。');return;}
@@ -114,7 +115,7 @@ function playHLS(c,id){const v=document.createElement('video');v.playsInline=tru
  const play=()=>v.play().catch(e=>{if(id!==run)return;if(e.name==='NotAllowedError')handleBlocked(id);else error(id,'NHKの配信に接続できません。');});
  if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=c.source;play();}else if(window.Hls?.isSupported()){hls=new Hls({liveSyncDurationCount:3});hls.on(Hls.Events.MANIFEST_PARSED,play);hls.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)error(id,'NHKの配信に接続できません。');});hls.loadSource(c.source);hls.attachMedia(v);play();}else error(id,'このブラウザはHLSに対応していません。');
 }
-function tune(n,autoplay,keepRecovery=false){if(!catalog.length)return;if(standby){standby=false;document.body.dataset.standby='false';$('power').textContent='電源オフ';}const id=++run;fallbackActive=false;const target=((n-1+catalog.length)%catalog.length)+1;const next=catalog.find(c=>c.number===target);dispose(next.kind!=='hls'&&Boolean(yt));if(!keepRecovery)recoveryAttempts=0;explicitPause=false;mutedRetry=false;if(target!==selected)previousChannel=selected;selected=target;attempted=new Set();persist();const c=state();slot=c.kind==='recorded'?rotate(c):null;renderTitle();notice('');blocked=false;started=autoplay;document.body.dataset.channel=String(selected);syncMuteBadge();if(!autoplay){showStart('視聴するにはボタンを押してください。');return;}showStart('接続中…');$('watch').hidden=true;if(c.kind==='hls')playHLS(c,id);else playYT(c,id);}
+function tune(n,autoplay,keepRecovery=false){if(!catalog.length)return;if(standby){standby=false;document.body.dataset.standby='false';$('power').textContent='電源オフ';}const id=++run;fallbackActive=false;const target=((n-1+catalog.length)%catalog.length)+1;const next=catalog.find(c=>c.number===target);dispose(next.kind!=='hls'&&Boolean(yt));if(!keepRecovery)recoveryAttempts=0;explicitPause=false;mutedRetry=false;if(target!==selected)previousChannel=selected;selected=target;attempted=new Set();persist();const c=state();slot=c.kind==='recorded'?healthySlot(c.programmes,rotate(c)):null;renderTitle();notice('');blocked=false;started=autoplay;document.body.dataset.channel=String(selected);syncMuteBadge();if(!autoplay){showStart('視聴するにはボタンを押してください。');return;}showStart('接続中…');$('watch').hidden=true;if(c.kind==='hls')playHLS(c,id);else playYT(c,id);}
 function playToggle(){if(!started||(!yt&&!video)){tune(selected,true);return;}if(playing){explicitPause=true;if(video)video.pause();else yt?.pauseVideo?.();}else{explicitPause=false;blocked=false;stalledSince=0;if(video)video.play().catch(()=>{blocked=true;video.controls=true;notice('再生ボタンを押してください。');});else yt?.playVideo?.();}}
 $('watch').onclick=()=>runControl('retry');$('previous').onclick=()=>runControl('down');$('next').onclick=()=>runControl('up');$('pause').onclick=()=>runControl('playPause');$('retry').onclick=()=>runControl('retry');
 $('enableSound').onclick=()=>{muted=false;setAutoMuted(false);persist();$('mute').textContent='消音';if(video){video.muted=false;video.play().catch(()=>handleBlocked(run));}if(yt){yt.unMute();yt.playVideo();}};
