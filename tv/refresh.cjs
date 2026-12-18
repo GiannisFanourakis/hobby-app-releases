@@ -50,5 +50,5 @@ async function refresh(c){
 for(const c of catalog.channels){if(!c.programmes)continue;const kept=require('./archive-policy.cjs').withoutExpired(c.programmes);if(kept.length&&kept.length<c.programmes.length){c.programmes=kept;changed++}}
 if(changed){fs.writeFileSync(file,JSON.stringify(catalog,null,2)+'\n');}
 for(const c of catalog.channels)console.log(JSON.stringify({n:c.number,kind:c.kind,id:c.videoId||null,count:c.programmes?.length||0,checked:c.checked||null}));
-console.log('Refreshed '+changed+' sources');if(!changed)process.exitCode=2;
+console.log('Refreshed '+changed+' sources');const world=require('node:child_process').spawnSync(process.execPath,[path.join(root,'world.cjs')],{stdio:'inherit',timeout:230000});if(world.status!==0)console.warn('World refresh unavailable; retained previous mix');if(!changed)process.exitCode=2;
 })().catch(e=>{console.error(e.message);process.exitCode=1;});

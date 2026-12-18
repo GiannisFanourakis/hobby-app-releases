@@ -9,8 +9,8 @@
    match:m=>{if(link===x){emit({type:'match',verify:m.resume?'':m.verify})}},
    open:()=>{if(link===x)emit({type:'status',status:'negotiating'})},
    message:m=>{if(link!==x)return;
-    if(m.type==='hello'&&!hello&&m.protocol===1&&/^[a-f0-9]{64}$/.test(m.key)&&/^[a-f0-9]{32}$/.test(m.id)&&(kind==='join'||m.key===requested)){hello={key:m.key,id:m.id};x.send({type:'hello-ack',protocol:1,heartbeat:true});return}
-    if(!hello||m.type!=='state'||!Number.isSafeInteger(m.ack)||m.ack<0||m.ack>seq||!Number.isInteger(m.channel)||m.channel<1||m.channel>16||!Array.isArray(m.channels)||m.channels.length!==16||!Number.isFinite(m.volume)||m.volume<0||m.volume>100)return;
+    if(m.type==='hello'&&!hello&&m.protocol===1&&/^[a-f0-9]{64}$/.test(m.key)&&/^[a-f0-9]{32}$/.test(m.id)&&(kind==='join'||m.key===requested)){hello={key:m.key,id:m.id};x.send({type:'hello-ack',protocol:1,heartbeat:true,maxChannels:17});return}
+    if(!hello||m.type!=='state'||!Number.isSafeInteger(m.ack)||m.ack<0||m.ack>seq||!Number.isInteger(m.channel)||m.channel<1||!Array.isArray(m.channels)||![16,17].includes(m.channels.length)||m.channel>m.channels.length||!Number.isFinite(m.volume)||m.volume<0||m.volume>100)return;
     if(!ready){ready=true;x.ready();delay=3000;mode='resume';requested=hello.key;emit({type:'paired',key:hello.key,id:hello.id})}
     lastState=Date.now();if(lastState-lastAlive>=2500&&x.send({type:'alive'}))lastAlive=lastState;emit({type:'state',data:{name:'Konandai TV',ack:m.ack,channel:m.channel,channels:m.channels.map(v=>String(v).slice(0,120)),volume:Math.round(m.volume),muted:m.muted===true,standby:m.standby===true,playing:m.playing===true,guide:m.guide===true}});
    },

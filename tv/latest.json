@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "version": 13,
+  "version": 14,
   "minHost": 1,
   "files": [
     {
       "name": "index.html",
       "size": 5389,
-      "sha256": "ef4d97606196717ee0a459f12ce690dce283601c2475b1bcc4b0826db2920d4b"
+      "sha256": "02064764774b65e9f9b518bc22a93df3e0e92f0fae6de1018136e60642f69375"
     },
     {
       "name": "player.js",
-      "size": 22076,
-      "sha256": "bf6f09a85dcdf91d02efd293afcedf21fee3095a8b5a9ea7f3a6b051840ebefa"
+      "size": 22018,
+      "sha256": "17303882cfa989c18171a1a88acd7d6a60b5e824e16c80b9644a07960b784d17"
     },
     {
       "name": "appliance.js",
-      "size": 23018,
-      "sha256": "ebd207fa70d7403a386487d58f54fcddb75c0767c6a25d8f125d93f07959ad76"
+      "size": 23188,
+      "sha256": "18e8bb9b370547ba22bc5e01b5925c99d0476ab5fe9042ad32096a38c8c404cf"
     },
     {
       "name": "style.css",
@@ -25,8 +25,8 @@
     },
     {
       "name": "channels.json",
-      "size": 382135,
-      "sha256": "378807c164a12c9055fdebc7932ce99c2c115d2f93ebfb455425a9f773b2910c"
+      "size": 630508,
+      "sha256": "8ec44f336222ac7323dada3b5b623ebde40d86c384c0eef004c23290b1253dc3"
     },
     {
       "name": "hls.light.min.js",
