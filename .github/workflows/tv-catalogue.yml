@@ -35,6 +35,11 @@ jobs:
           elif [ "$status" -ne 0 ]; then
             exit "$status"
           fi
+      - name: Recheck official live pages and report stale channels
+        run: |
+          node tv/test-live-page.cjs
+          node tv/live-page.cjs || test "$?" -eq 2
+          node -e "for(const c of require('./tv/channels.json').channels)if(c.kind==='live'&&(!(Date.now()-Date.parse(c.checked)<3600000))) console.log('::warning::Stale live channel '+c.number)"
       - name: Audit programme quality
         run: |
           node tv/test-quality.cjs

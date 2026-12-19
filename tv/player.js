@@ -43,9 +43,29 @@ function persist(){try{localStorage.setItem('konandai.web.channel',String(select
 function validProgrammes(list,max=1000){return Array.isArray(list)&&list.length>0&&list.length<=max&&new Set(list.map(x=>x?.id)).size===list.length&&list.every(x=>x&&typeof x.id==='string'&&ID.test(x.id)&&Number.isFinite(x.seconds)&&x.seconds>0&&typeof x.title==='string');}
 function validCatalog(data){if(data?.schema!==1||!Array.isArray(data.channels)||data.channels.length!==17)throw Error('catalogue');for(let i=0;i<17;i++){const c=data.channels[i];if(c.number!==i+1||typeof c.title!=='string'||!['hls','live','recorded'].includes(c.kind))throw Error('channel');if(c.kind==='hls'&&c.source!==NHK)throw Error('HLS');if(c.kind==='live'&&c.videoId&&!ID.test(c.videoId))throw Error('video');if(c.kind==='recorded'&&!validProgrammes(c.programmes,c.number===17?1400:1000))throw Error('programme');if(c.fallbackProgrammes!==undefined&&(c.number!==16||!validProgrammes(c.fallbackProgrammes)))throw Error('fallback');}return data.channels;}
 async function loadCatalog(refresh=false){
- const sources=refresh?[remoteCatalog,'channels.json']:['channels.json',remoteCatalog];
- for(const url of sources){try{const controller=new AbortController();const stop=setTimeout(()=>controller.abort(),8000);let r;try{r=await fetch(url,{cache:'no-store',signal:controller.signal});}finally{clearTimeout(stop)}if(!r.ok)continue;const list=validCatalog(await r.json());return list;}catch{}}
- throw Error('catalogue unavailable');
+ const minute='?minute='+Math.floor(Date.now()/60000);
+ const urls=['channels.json'];
+ if(refresh){
+  urls.push(remoteCatalog+minute);
+  if(location.hostname==='giannisfanourakis.github.io')urls.push('/hobby-app-releases/tv/channels.json'+minute);
+ }
+ const results=await Promise.all(urls.map(async url=>{
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),3500);
+  try{
+   const r=await fetch(url,{cache:'no-store',signal:controller.signal});
+   if(r.ok)return validCatalog(await r.json());
+  }catch{}finally{clearTimeout(timer)}
+ }));
+ const list=results[2]||results[1]||results[0];
+ if(!list)throw Error('catalogue unavailable');
+ for(const c of list.filter(x=>x.kind==='live')){
+  for(const rows of [...results,catalog]){
+   const src=rows?.[c.number-1];
+   if(src?.kind==='live'&&src.videoId&&Date.parse(src.checked)>(Date.parse(c.checked)||0))
+    Object.assign(c,{videoId:src.videoId,programmeTitle:src.programmeTitle,checked:src.checked});
+  }
+ }
+ return list;
 }
 function rotate(c,at=Date.now()){const list=scheduled(c,at),sum=list.reduce((s,x)=>s+x.seconds,0);if(!sum)return null;let t=((at-(c.number===17?Date.UTC(2026,11,18,4):EPOCH+(c.number-2)*3600000))/1000%sum+sum)%sum;for(let i=0;i<list.length;i++){const x=list[i];if(t<x.seconds)return {item:x,offset:t,next:list[(i+1)%list.length]};t-=x.seconds;}return null;}
 
@@ -166,7 +186,25 @@ $('enableSound').onclick=()=>{muted=false;setAutoMuted(false);persist();$('mute'
 $('mute').onclick=()=>runControl('mute');
 $('full').onclick=async()=>{try{if(document.fullscreenElement){await document.exitFullscreen();return;}if($('tv').requestFullscreen){await $('tv').requestFullscreen();return;}if(video?.webkitEnterFullscreen){video.webkitEnterFullscreen();return;}}catch{}notice('動画内の全画面ボタンを使用してください。');};
 $('refresh').onclick=async()=>{try{catalog=await loadCatalog(true);renderChannels();renderTitle();notice('チャンネル情報を更新しました。');}catch{notice('更新できませんでした。現在のチャンネル情報を使用します。');}};
-async function recover(id){if(!canRecover(id)||document.hidden||recoveryRun===id)return;if(!navigator.onLine){scheduleRecovery(id);return;}recoveryRun=id;clearTimeout(recoveryTimer);recoveryTimer=null;try{const fresh=await loadCatalog(true);if(!canRecover(id))return;catalog=fresh;renderChannels();}catch{}finally{if(recoveryRun===id)recoveryRun=-1;}if(canRecover(id))tune(selected,true,true);}
+
+async function updateLiveIds(){
+ if(document.hidden||!navigator.onLine||!catalog.length)return;
+ const before=run,old=state()?.videoId;
+ try{
+  const fresh=await loadCatalog(true);
+  for(const c of catalog){
+   if(c.kind!=='live')continue;
+   const source=fresh[c.number-1];
+   if(source.kind==='live'&&source.videoId&&Date.parse(source.checked)>Date.parse(c.checked||'1970-01-01')){
+    Object.assign(c,{checked:source.checked,programmeTitle:source.programmeTitle,videoId:source.videoId});
+   }
+  }
+  if(run===before&&state()?.kind==='live'&&old!==state().videoId&&!playing&&!fallbackActive&&canRecover(run))tune(selected,true,true);
+ }catch{}
+}
+setInterval(updateLiveIds,300000);
+async function recover(id){if(!canRecover(id)||document.hidden||recoveryRun===id)return;if(!navigator.onLine){scheduleRecovery(id);return;}recoveryRun=id;clearTimeout(recoveryTimer);recoveryTimer=null;try{const fresh=await loadCatalog(true);if(!canRecover(id))return;for(const c of catalog)if(c.kind==='live'&&Date.parse(c.checked)>Date.parse(fresh[c.number-1]?.checked))fresh[c.number-1]=c;
+ catalog=fresh;renderChannels();}catch{}finally{if(recoveryRun===id)recoveryRun=-1;}if(canRecover(id))tune(selected,true,true);}
 setInterval(()=>{if(!canRecover(run)||document.hidden||recoveryRun===run||recoveryTimer){lastPosition=null;stalledSince=0;goodSince=0;return;}let position;try{position=video?.currentTime??yt?.getCurrentTime?.();}catch{}const now=Date.now();if(Number.isFinite(position)&&(lastPosition===null||Math.abs(position-lastPosition)>.2)){if(lastPosition!==null&&position>lastPosition+.2){if(!playing){setPlaying(true);notice('');}if(!goodSince)goodSince=now;if(now-goodSince>20000)recoveryAttempts=0;}lastPosition=position;stalledSince=now;return;}goodSince=0;if(!stalledSince)stalledSince=now;if(now-stalledSince>25000)error(run,'番組を再接続しています…',true);},5000);
 window.addEventListener('online',()=>{if(canRecover(run)&&(!playing||recoveryTimer))scheduleRecovery(run,true);});
 document.addEventListener('visibilitychange',()=>{lastPosition=null;stalledSince=0;if(!document.hidden&&canRecover(run)&&!playing)scheduleRecovery(run,true);});
