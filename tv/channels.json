@@ -5020,9 +5020,9 @@
       "kind": "live",
       "handle": "ntv_news",
       "source": "https://www.youtube.com/@ntv_news/live",
-      "videoId": "MW-U5mAE1GQ",
-      "programmeTitle": "【“私的訓練”自衛官ら5人逮捕】陸自隊員死亡の裏側　強い権力か？元自衛官ら語る…訓練企画OBの男“素顔”──ニュースまとめ （日テレNEWS LIVE）",
-      "checked": "2026-12-21T02:44:06.287Z",
+      "videoId": "FFjnXmF0dpk",
+      "programmeTitle": "【“私的訓練”自衛官ら5人逮捕】“私的訓練”容疑者側、違約金120万円支払わせたか　過去の訓練の「けが」家族に話したことを理由に──ニュースまとめ （日テレNEWS LIVE）",
+      "checked": "2026-12-21T09:48:15.488Z",
       "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ"
     },
     {
@@ -5031,9 +5031,9 @@
       "kind": "live",
       "handle": "ANNnewsCH",
       "source": "https://www.youtube.com/@ANNnewsCH/live",
-      "videoId": "Y8jOkQNu67c",
-      "programmeTitle": "【北海道で最大震度5強】平常時より高まる“大規模な地震”の可能性/全国で観測した震度5弱以上「24回」去年より大幅増【ニュースまとめ】(2026年12月19日～20日) ANN/テレ朝 LIVE",
-      "checked": "2026-12-21T02:44:06.544Z",
+      "videoId": "Xnpen9KKTMc",
+      "programmeTitle": "【ジャングルの夜明けLIVE】癒しの熱帯アマゾン インコの群れや夜の川に響くカエルと昆虫の声　#ネグロ川 #ブラジル【ライブ】ANN/テレ朝",
+      "checked": "2026-12-21T09:48:15.640Z",
       "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ"
     },
     {
@@ -5042,9 +5042,9 @@
       "kind": "live",
       "handle": "tbsnewsdig",
       "source": "https://www.youtube.com/@tbsnewsdig/live",
-      "videoId": "kXTVB1EHDLM",
-      "programmeTitle": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（12月21日）｜TBS NEWS DIG",
-      "checked": "2026-12-21T02:44:06.460Z",
+      "videoId": "YN89zcmbLs0",
+      "programmeTitle": "【ニュースライブ】夜のニュース（Japan News Digest Live）最新情報など（12月21日）｜TBS NEWS DIG",
+      "checked": "2026-12-21T09:48:15.674Z",
       "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA"
     },
     {
@@ -5053,9 +5053,9 @@
       "kind": "live",
       "handle": "FNNnewsCH",
       "source": "https://www.youtube.com/@FNNnewsCH/live",
-      "videoId": "Y4gYSF8FRt4",
-      "programmeTitle": "元隊員と隊員ら5人を逮捕　｢私的訓練｣参加の陸自隊員が死亡　これまでの経緯は…　【まとめ】",
-      "checked": "2026-12-21T02:44:07.626Z",
+      "videoId": "C9zuR2_spAc",
+      "programmeTitle": "【イッキ見】最新ニュース 12月21日夜〈FNNプライムオンライン〉",
+      "checked": "2026-12-21T09:48:16.858Z",
       "youtubeChannelId": "UCoQBJMzcwmXrRSHBFAlTsIw"
     },
     {
@@ -5064,9 +5064,9 @@
       "kind": "live",
       "handle": "weathernews",
       "source": "https://www.youtube.com/@weathernews/live",
-      "videoId": "4cVfyf3byr8",
+      "videoId": "oPPMkppEnTM",
       "programmeTitle": "【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live",
-      "checked": "2026-12-21T02:44:08.067Z",
+      "checked": "2026-12-21T09:48:17.258Z",
       "youtubeChannelId": "UCNsidkYpIAQ4QaufptQBPHQ"
     },
     {
@@ -5076,6 +5076,31 @@
       "handle": "tvknewslink",
       "source": "https://www.youtube.com/@tvknewslink/videos",
       "programmes": [
+        {
+          "id": "6r0DfBCYats",
+          "title": "Yamato Mayor Found Guilty of Power Harassment; \"Cannot Work With You\" Remark and Unprecedented Pe...",
+          "seconds": 125
+        },
+        {
+          "id": "maLDWQPpyDA",
+          "title": "Kawasaki City Bid Rigging: Former Public Corporation Employee and Others Referred to Prosecutors,...",
+          "seconds": 135
+        },
+        {
+          "id": "4lhiA3b28ow",
+          "title": "[2026 Through the Eyes of a Reporter] \"Central Kanagawa & Sagamihara\": Naoya Inoue vs. Junto Naka...",
+          "seconds": 675
+        },
+        {
+          "id": "V7B7mPjvgRc",
+          "title": "[2026 Through the Eyes of Reporters] \"Incidents and Accidents in Kanagawa Prefecture\": JFE Steel ...",
+          "seconds": 669
+        },
+        {
+          "id": "4llAtQfpq-w",
+          "title": "Chunichi Draft Pick Ai Maeshima Receives Encouragement from Yokohama Hayato Alumni Association",
+          "seconds": 126
+        },
         {
           "id": "3DRg64dwk3M",
           "title": "[2026 Through Reporters' Eyes] Yokohama City Government: Former Mayor's Power Harassment Scandal,...",
@@ -5178,12 +5203,12 @@
         },
         {
           "id": "AdNZKbeMmPc",
-          "title": "【TOP INTERVIEW】株式会社安田物産 安田幹仁代表取締役社長 2026年11月27日放送",
+          "title": "[TOP INTERVIEW] Motohito Yasuda, President and CEO of Yasuda Bussan Co., Ltd. - Aired November 27...",
           "seconds": 631
         },
         {
           "id": "o2xvH1pyvEk",
-          "title": "【解説】衆議院の定数31削減をめぐり法案審議の行方は 神奈川新聞社 有吉編集委員に聞く【News Linkオンライン】",
+          "title": "[Analysis] The Future of the Bill to Cut 31 Seats in the House of Representatives: An Interview w...",
           "seconds": 491
         },
         {
@@ -5213,7 +5238,7 @@
         },
         {
           "id": "JuG9dbp5Tso",
-          "title": "【食欲の秋】栃木県 荒廃した里山を救う茂木町のユズ【News Linkオンライン】",
+          "title": "[Autumn Appetite] Tochigi Prefecture: Motegi Town's Yuzu Rescuing Abandoned Rural Landscapes [New...",
           "seconds": 463
         },
         {
@@ -5238,12 +5263,12 @@
         },
         {
           "id": "hKctqkssLNo",
-          "title": "【食欲の秋】埼玉県 起源は100年以上前！ 行田市のご当地グルメ「ゼリーフライ」【News Linkオンライン】",
+          "title": "[Autumn Appetites] Saitama Prefecture: A 100-Year-Old Origin Story! Gyoda City’s Local Specialty ...",
           "seconds": 439
         },
         {
           "id": "0dXmhalCLGk",
-          "title": "【食欲の秋】群馬県 実はきのこ王国！地元ブランドを使用した貴重なきのこ料理【News Linkオンライン】",
+          "title": "[Autumn Appetites] Gunma Prefecture: The Secret Mushroom Kingdom! Rare Dishes Featuring Local Bra...",
           "seconds": 467
         },
         {
@@ -5263,7 +5288,7 @@
         },
         {
           "id": "cT-NMQVl9c8",
-          "title": "くぼてんきのお天気LINK  2026年11月「紅葉」【News Linkオンライン】",
+          "title": "Kubo Tenki's Weather LINK November 2026 \"Autumn Leaves\" [News Link Online]",
           "seconds": 172
         },
         {
@@ -5368,7 +5393,7 @@
         },
         {
           "id": "_wImbNQ5b_0",
-          "title": "くぼてんきのお天気LINK  2026年10月「土砂災害」【News Linkオンライン】",
+          "title": "Kubo Tenki's Weather LINK October 2026 \"Landslide Disasters\" [News Link Online]",
           "seconds": 208
         },
         {
@@ -5420,39 +5445,9 @@
           "id": "oCHipiuh020",
           "title": "[Emergency Services Day] A Close Look at the Paramedics Fighting on the Front Lines at the Odawar...",
           "seconds": 764
-        },
-        {
-          "id": "N5YWmjK6Cw4",
-          "title": "[Analysis] 6 Months After the Attack on Iran: The Ongoing Tensions in the Middle East and U.S. Mi...",
-          "seconds": 615
-        },
-        {
-          "id": "_fgejMreDFk",
-          "title": "[Today's KANAGAWA Discovery] In-Season \"Shonan Pears\" - September 2026 Broadcast [News Link Online]",
-          "seconds": 373
-        },
-        {
-          "id": "pKaF7Cy36WQ",
-          "title": "くぼてんきのお天気LINK  2026年9月「台風と線状降水帯」【News Linkオンライン】",
-          "seconds": 280
-        },
-        {
-          "id": "DHYka_LCmmE",
-          "title": "A Female Surfer’s Challenge: Heading to the Ocean While Battling the Rare, Vision-Narrowing Disea...",
-          "seconds": 514
-        },
-        {
-          "id": "Xbn8zHSs-4U",
-          "title": "Studying Abroad at Russia's Prestigious Bolshoi Ballet Academy: A High School Ballerina’s Journey...",
-          "seconds": 542
-        },
-        {
-          "id": "4QseKUK0N1Y",
-          "title": "Sharing Yokohama’s Past and Present Through Photos: The Passion of a Young Man Captivated by City...",
-          "seconds": 573
         }
       ],
-      "checked": "2026-12-20T23:41:36.757Z"
+      "checked": "2026-12-21T09:48:01.561Z"
     },
     {
       "number": 9,
@@ -5597,7 +5592,7 @@
           "seconds": 2872
         }
       ],
-      "checked": "2026-12-20T23:41:38.211Z"
+      "checked": "2026-12-21T09:48:03.066Z"
     },
     {
       "number": 10,
@@ -5724,7 +5719,7 @@
       "source": "https://www.youtube.com/@HTBnews/live",
       "videoId": "tvgbZZYS4Nk",
       "programmeTitle": "【北海道ニュース24〜HTBニュースLIVE】北海道で起きた事件や事故、災害などを24時間配信中！",
-      "checked": "2026-12-21T02:44:08.315Z",
+      "checked": "2026-12-21T09:48:17.125Z",
       "youtubeChannelId": "UCSWOnDD1KIriGmyQ7SgNA4A"
     },
     {
@@ -5735,7 +5730,7 @@
       "source": "https://www.youtube.com/@RKBnews/live",
       "videoId": "-LMD8BLA8PY",
       "programmeTitle": "RKB NEWS 24 @ 福岡＆佐賀の最新情報をいつも24時間配信 FUKUOKA/HAKATA/SAGA",
-      "checked": "2026-12-21T02:44:08.893Z",
+      "checked": "2026-12-21T09:48:18.214Z",
       "youtubeChannelId": "UCgrmHAblzN-QzMMgl2oNRog"
     },
     {
@@ -5746,7 +5741,7 @@
       "source": "https://www.youtube.com/@mbsnews/live",
       "videoId": "5sJbHWurzg0",
       "programmeTitle": "【LIVE】大阪・伊丹空港ライブカメラ　飛行機の離着陸や空港の様子は？ OSAKA  Itami Airport【生配信】",
-      "checked": "2026-12-21T02:44:09.349Z",
+      "checked": "2026-12-21T09:48:18.543Z",
       "youtubeChannelId": "UCkKJhKO73xF1pK5h9R82ZGQ"
     },
     {
@@ -6088,7 +6083,7 @@
         },
         {
           "id": "XRkqn3WvCAU",
-          "title": "「熊切あさ美のレトロぶらり旅」#5【秩父鉄道　三峰口駅】SL転車台公園で珍しい転車台と対面／秩父発祥の名物・わらじカツ丼を絶景を眺めながら味わう",
+          "title": "\"Asami Kumakiri's Retro Stroll\" #5 [Chichibu Railway, Mitsumineguchi Station] Encountering a rare...",
           "seconds": 271
         },
         {
@@ -6897,7 +6892,7 @@
           "seconds": 264
         }
       ],
-      "checked": "2026-12-20T23:41:42.828Z"
+      "checked": "2026-12-21T09:48:08.734Z"
     },
     {
       "number": 15,
@@ -10208,7 +10203,7 @@
         },
         {
           "id": "TUt-wbAKcrA",
-          "title": "Barista Yuki Shibata's Diary | A Documentary on Daily Life: \"Traveling Diary\"",
+          "title": "Barista Yuki Shibata's Diary | Life Documentary \"Traveling Diary\" EP26",
           "seconds": 788
         },
         {
@@ -10222,7 +10217,7 @@
           "seconds": 181
         }
       ],
-      "checked": "2026-12-20T23:41:44.067Z"
+      "checked": "2026-12-21T09:48:09.826Z"
     },
     {
       "number": 16,
@@ -10232,7 +10227,7 @@
       "source": "https://www.youtube.com/@tokyomxnews9813/live",
       "videoId": "CS9Nv_ncHqc",
       "programmeTitle": "【LIVE】TOKYO MX 報道局 24時間配信",
-      "checked": "2026-12-21T02:44:09.651Z",
+      "checked": "2026-12-21T09:48:18.537Z",
       "fallbackProgrammes": [
         {
           "id": "HsgNx8mjcyk",
@@ -10281,7 +10276,7 @@
         },
         {
           "id": "Nvh9oz2WMdM",
-          "title": "“蛍光灯2027年問題”LED化のポイントは？【家計ラボ】",
+          "title": "What is the “2027 Fluorescent Lamp Phase-out” and How to Switch to LED? [Household Budget Lab]",
           "seconds": 216
         },
         {
@@ -10301,7 +10296,7 @@
         },
         {
           "id": "TFTkRNcyDg8",
-          "title": "都議会代表質問　総額137億円の補正予算案巡り論戦　学校の性犯罪防止へ新たな取り組みも",
+          "title": "Tokyo Metropolitan Assembly Representative Questioning: Debate over Supplementary Budget Bill Tot...",
           "seconds": 168
         },
         {
@@ -10321,7 +10316,7 @@
         },
         {
           "id": "eouW8-3uupM",
-          "title": "東日本大震災から15年…福島の復興を東京・青海で“食べて応援”　来年の漁獲枠拡大へ…クロマグロに期待も",
+          "title": "15 Years After the Great East Japan Earthquake: \"Supporting Recovery Through Food\" from Fukushima...",
           "seconds": 274
         },
         {
@@ -10341,17 +10336,17 @@
         },
         {
           "id": "J3_DUFPco8M",
-          "title": "世相を反映…今年の食文化は『背徳グルメ』　節約・健康志向の中“ご褒美消費”拡大",
+          "title": "Reflecting the Times: This Year's Food Trend is \"Guilty Pleasure Gourmet\" — \"Reward Spending\" Gro...",
           "seconds": 133
         },
         {
           "id": "WT_bQdUz_cM",
-          "title": "物価高で注目 失敗しない“お試し消費”とは【家計ラボ】",
+          "title": "Rising Prices Drive Interest in Fail-Proof \"Trial Consumption\" [Household Budget Lab]",
           "seconds": 230
         },
         {
           "id": "BDYZ_2B51Uw",
-          "title": "相次ぐ民泊トラブル…都内全域に一定規制の検討表明　都議会が開会、137億円の補正予算案を審議",
+          "title": "Following a series of troubles with short-term rentals, the Tokyo Metropolitan Assembly has annou...",
           "seconds": 135
         },
         {
@@ -10386,7 +10381,7 @@
         },
         {
           "id": "iLApPvaueXE",
-          "title": "東京都「受動喫煙防止条例」施行から6年　渋谷の飲食店の現状は…",
+          "title": "6 Years Since Tokyo's Passive Smoking Prevention Ordinance: What's the Current Situation at Shibu...",
           "seconds": 165
         },
         {
@@ -10396,7 +10391,7 @@
         },
         {
           "id": "zRdBwtZUa98",
-          "title": "伊豆諸島・新島　収穫ピーク「あめりか芋」で紡がれる絆　高校3年生が育てた芋が焼酎に",
+          "title": "Niijima Island, Izu Islands: Bonds forged through the peak harvest of \"American sweet potatoes\" -...",
           "seconds": 180
         },
         {
@@ -10431,12 +10426,12 @@
         },
         {
           "id": "Rzq4w0azdb8",
-          "title": "【Wake Up 7】トレトピ！　企業推し活で新商品開発!?",
+          "title": "【Wake Up 7】 Trend Topics! Developing New Products Through Corporate Fandom!?",
           "seconds": 418
         },
         {
           "id": "JCKT6Ip6ncs",
-          "title": "来年スタート こどもNISA 何が変わる？【家計ラボ】",
+          "title": "Starting Next Year: What's Changing with the Junior NISA?【Household Finance Lab】",
           "seconds": 212
         },
         {
@@ -10446,7 +10441,7 @@
         },
         {
           "id": "uUju6P6bduk",
-          "title": "都内各地で12月中旬並みの冷え込み　おでん需要アップ、気温乱高下で冬野菜の生育にダメージ",
+          "title": "Mid-December Chill Hits Tokyo: Oden Demand Rises as Temperature Swings Damage Winter Crops",
           "seconds": 273
         },
         {
@@ -10461,7 +10456,7 @@
         },
         {
           "id": "MUFZUcNT-kA",
-          "title": "飲酒量増える年末年始…東京都がアルコール問題啓発イベント「必要な支援につながれば」",
+          "title": "Alcohol Consumption Increases During the Holidays: Tokyo Hosts Awareness Event to Connect People ...",
           "seconds": 137
         },
         {
@@ -10471,7 +10466,7 @@
         },
         {
           "id": "RSDVnukFMVA",
-          "title": "還元率高いお得なPayは？ コード決済戦国時代【家計ラボ】",
+          "title": "Which Payment App Offers the Best Rewards? Navigating the Cutthroat World of Code Payments [House...",
           "seconds": 233
         },
         {
@@ -10506,12 +10501,12 @@
         },
         {
           "id": "T-wig5XLC4M",
-          "title": "都内の“特殊詐欺被害”ハイペース…9月末までに約544億円　『ニセ警察詐欺』ゲーム体験で被害防止へ",
+          "title": "\"Special fraud\" cases in Tokyo are increasing rapidly...approximately 54.4 billion yen by the end...",
           "seconds": 243
         },
         {
           "id": "n4o1mIn-Yy8",
-          "title": "東京・町田市、建設費高騰で公共事業を縮小・延期へ　市長「避けては通れない選択」",
+          "title": "Machida, Tokyo to Scale Back and Delay Public Works Due to Soaring Construction Costs; Mayor Call...",
           "seconds": 174
         },
         {
@@ -10541,7 +10536,7 @@
         },
         {
           "id": "AnhUXVS7uvg",
-          "title": "2027年の「福袋」…物価高対策で“サブスク”“値下げ”　「ひつじ」にちなんだ体験型福袋も",
+          "title": "2027 \"Lucky Bags\": Subscription Models and Price Cuts to Tackle Inflation—Plus \"Sheep\"-Themed Exp...",
           "seconds": 165
         },
         {
@@ -10551,7 +10546,7 @@
         },
         {
           "id": "69pBwtvIOWw",
-          "title": "災害対応の“司令塔”「防災庁」が発足　国民などに備蓄確保求める「緊急要請」も",
+          "title": "\"Disaster Management Agency\" Launches as Command Center for Disaster Response; Issues \"Urgent Req...",
           "seconds": 194
         },
         {
@@ -10596,12 +10591,12 @@
         },
         {
           "id": "a1eLxkk93Iw",
-          "title": "“情報管理の要”デジタル庁でも情報漏えいか　佐川急便で最大5323万件、東京都の事業でも…",
+          "title": "Data breaches suspected even at the Digital Agency, a key information management hub; up to 53.23...",
           "seconds": 223
         },
         {
           "id": "6aC3ssTal9A",
-          "title": "【Wake Up 7】トレトピ！広がりをみせる　「最新カスタマイズ」",
+          "title": "【Wake Up 7】 Trend Topics! The Growing World of Latest Customizations",
           "seconds": 469
         },
         {
@@ -10611,17 +10606,17 @@
         },
         {
           "id": "FfbNj0ZFP98",
-          "title": "“歌舞伎町浄化”新宿警察署が特別チーム結成　未成年飲酒やぼったくりを注意喚起",
+          "title": "Shinjuku Police Form Special Unit to \"Clean Up Kabukicho\": Warning Against Underage Drinking and ...",
           "seconds": 166
         },
         {
           "id": "4hPHZZ3e5wM",
-          "title": "お正月の餅がピンチ？コメ安なのにもち米高騰【家計ラボ】",
+          "title": "New Year's mochi in trouble? Glutinous rice prices stay high despite falling rice costs [Househol...",
           "seconds": 182
         },
         {
           "id": "Qn4FQuhS7sU",
-          "title": "上野公園で季節外れのサクラが開花「こんなに咲くのは初めて」　21日の東京は観測史上最遅の「真夏日」",
+          "title": "Out-of-Season Cherry Blossoms Bloom in Ueno Park: \"First Time I've Seen So Many\" – Tokyo Sees Lat...",
           "seconds": 219
         },
         {
@@ -10636,27 +10631,27 @@
         },
         {
           "id": "zzvyF8XWB7U",
-          "title": "スーパーよりお得？注目の”食材ゲット型”ゲーム【家計ラボ】",
+          "title": "Cheaper than the Grocery Store? The Trending \"Food-Prize\" Arcade Games [Household Budget Lab]",
           "seconds": 195
         },
         {
           "id": "dxRQhFIINP0",
-          "title": "タイムズカーやJR東日本などで相次ぐ情報漏えい　直近2週間で「約6000万件」の異常事態…背景にAIの悪用か",
+          "title": "Wave of Data Breaches at Times Car, JR East, and Others: An Alarming \"60 Million\" Leaked Records ...",
           "seconds": 229
         },
         {
           "id": "cqYhLHjl0fc",
-          "title": "小池知事が初のリニア試乗、早期開業に期待「社会に変革をもたらす」　品川では工事中断など課題も…",
+          "title": "Governor Koike takes the first test ride on the maglev train, expressing hope for its early openi...",
           "seconds": 217
         },
         {
           "id": "_8xGmgY8T34",
-          "title": "相次ぐクマ出没…東京都が緊急銃猟の訓練を初開催　狙いは“連携強化”",
+          "title": "Frequent Bear Sightings: Tokyo Holds First-Ever Emergency Hunting Drill to Strengthen Coordination",
           "seconds": 157
         },
         {
           "id": "8P74Oh7d-Sk",
-          "title": "ジャーナリスト堀潤現地取材【スーダン内戦 奪われた家族と学び】「堀潤 Live Junction」Newglobal",
+          "title": "Journalist Jun Hori's on-the-ground report: [Sudan Civil War: Stolen Families and Lessons Learned...",
           "seconds": 232
         },
         {
@@ -10666,12 +10661,12 @@
         },
         {
           "id": "2t_VS0iJZSc",
-          "title": "緊急地震速報で“誤報”…8分後の取り消しも「アラーム」　街からは困惑と驚き",
+          "title": "A false alarm was issued during the earthquake early warning system... but it was canceled 8 minu...",
           "seconds": 244
         },
         {
           "id": "mFsv_igg4MY",
-          "title": "【Wake Up 7】トレトピ！ 進化系\"ジャパニーズベーグル\"",
+          "title": "【Wake Up 7】 Trend Topics! The Evolved \"Japanese Bagel\"",
           "seconds": 342
         },
         {
@@ -10680,7 +10675,7 @@
           "seconds": 349
         }
       ],
-      "fallbackChecked": "2026-12-20T23:41:45.979Z",
+      "fallbackChecked": "2026-12-21T09:48:11.959Z",
       "youtubeChannelId": "UCJf85jSgFayOSsZfJ051ZKw"
     },
     {
