@@ -62,6 +62,11 @@ async function loadCatalog(refresh=false){
  }));
  const list=results[2]||results[1]||results[0];
  if(!list)throw Error('catalogue unavailable');
+ // A cached catalogue can lag behind the bundled tournament.
+ for(const rows of [...results,catalog]){
+  const sumo=rows?.[17];
+  if(sumo?.tournament && sumo.tournament>(list[17].tournament||''))list[17]=sumo;
+ }
  for(const c of list.filter(x=>x.kind==='live')){
   for(const rows of [...results,catalog]){
    const src=rows?.[c.number-1];
@@ -141,6 +146,7 @@ async function boundaryCatalogue(c,id){
   if(!r.ok)return c;
   const fresh=validCatalog(await r.json()).find(x=>x.number===c.number);
   if(id!==run||standby||explicitPause||!fresh||fresh.kind!==c.kind)return c;
+  if(c.number===18&&(fresh.tournament||'')<(c.tournament||''))return c;
   if(fallbackActive&&!fresh.fallbackProgrammes?.length)return c;
   catalog=catalog.map(x=>x.number===c.number?fresh:x);return fresh;
  }catch{return c;}
