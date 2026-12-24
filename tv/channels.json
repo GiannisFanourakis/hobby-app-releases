@@ -5020,9 +5020,9 @@
       "kind": "live",
       "handle": "ntv_news",
       "source": "https://www.youtube.com/@ntv_news/live",
-      "videoId": "MIvdG9GrJJo",
-      "programmeTitle": "【ライブ】クリスマスツリー　ニューヨーク・ロックフェラーセンター ──国際ニュースライブ（日テレNEWS LIVE）",
-      "checked": "2026-12-23T21:40:01.718Z",
+      "videoId": "O58EACOcTlA",
+      "programmeTitle": "【空撮リプレイ】京成押上線 脱線事故 ― 一夜明けて事故現場の様子 ── 社会ニュースライブ（日テレNEWS LIVE）",
+      "checked": "2026-12-24T01:59:33.059Z",
       "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ"
     },
     {
@@ -5031,9 +5031,9 @@
       "kind": "live",
       "handle": "ANNnewsCH",
       "source": "https://www.youtube.com/@ANNnewsCH/live",
-      "videoId": "qivfVxhAMlA",
-      "programmeTitle": "【ライブ】12/24 朝ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
-      "checked": "2026-12-23T21:40:01.584Z",
+      "videoId": "_LBATXzujyE",
+      "programmeTitle": "【ライブ】12/24 昼ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
+      "checked": "2026-12-24T01:59:32.994Z",
       "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ"
     },
     {
@@ -5044,7 +5044,7 @@
       "source": "https://www.youtube.com/@tbsnewsdig/live",
       "videoId": "MBeNbSszbkY",
       "programmeTitle": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月24日）｜TBS NEWS DIG",
-      "checked": "2026-12-23T21:40:01.715Z",
+      "checked": "2026-12-24T01:59:33.071Z",
       "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA"
     },
     {
@@ -5055,7 +5055,7 @@
       "source": "https://www.youtube.com/@FNNnewsCH/live",
       "videoId": "gHf4TzGddf4",
       "programmeTitle": "【しらべてみたら】気になるテーマを徹底取材！2026年傑作選【まとめ】",
-      "checked": "2026-12-23T21:40:03.131Z",
+      "checked": "2026-12-24T01:59:34.423Z",
       "youtubeChannelId": "UCoQBJMzcwmXrRSHBFAlTsIw"
     },
     {
@@ -5066,7 +5066,7 @@
       "source": "https://www.youtube.com/@weathernews/live",
       "videoId": "uaqEGMWRnks",
       "programmeTitle": "【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live",
-      "checked": "2026-12-23T21:40:03.199Z",
+      "checked": "2026-12-24T01:59:34.502Z",
       "youtubeChannelId": "UCNsidkYpIAQ4QaufptQBPHQ"
     },
     {
@@ -5128,7 +5128,7 @@
         },
         {
           "id": "uS3_gDfPyyw",
-          "title": "清川村長選　現職と元村議の男性が出馬会見",
+          "title": "Kiyokawa Mayoral Election: Incumbent and Former Village Council Member Hold Press Conferences Ann...",
           "seconds": 140
         },
         {
@@ -5143,7 +5143,7 @@
         },
         {
           "id": "aoqDmNMd2V4",
-          "title": "[Reporter's Lens 2026] Kanagawa Prefectural Politics: LDP Sweep in Lower House Election, 10 Years...",
+          "title": "【記者が見た2026】「神奈川県政」衆院選で自民全勝・やまゆり園事件10年・ベトナムとの関係強化 等【News Linkオンライン】",
           "seconds": 685
         },
         {
@@ -5183,7 +5183,7 @@
         },
         {
           "id": "dDkT1-VSvjU",
-          "title": "[Analysis] One Week Since Two Bodies Found in Miyagi Mountains: Incident Background and Focus of ...",
+          "title": "【解説】宮城県の山中で2人遺体発見から1週間　事件の経緯・捜査の焦点【News Linkオンライン】",
           "seconds": 263
         },
         {
@@ -5198,12 +5198,12 @@
         },
         {
           "id": "TLWHHU9tFFg",
-          "title": "[Guest] Discussing the Future of Oiso with Re-elected Mayor Toichiro Ikeda [News Link Online]",
+          "title": "【出演】大磯町長選挙で再選を果たした池田東一郎町長に今後の町政を聞く【News Linkオンライン】",
           "seconds": 559
         },
         {
           "id": "B2sOXyzSr-M",
-          "title": "横浜みなとみらいに集結！ライダーたちのチャリティーイベント LONG LEGS RYDERS RUN【News Linkオンライン】",
+          "title": "Gathering at Minato Mirai, Yokohama! Riders' Charity Event LONG LEGS RYDERS RUN [News Link Online]",
           "seconds": 521
         },
         {
@@ -5212,18 +5212,13 @@
           "seconds": 153
         },
         {
-          "id": "AR_39EE_-7U",
-          "title": "バドミントンS/Jリーグ ほねごり相模原が悲願の1部昇格へ！リーグ戦に挑む【News Linkオンライン】",
-          "seconds": 173
-        },
-        {
           "id": "IJjJxYcJt0k",
           "title": "Behind the Scenes of Construction on the Ken-O Expressway's \"Yokohama Minami\" Section, Towards Fu...",
           "seconds": 590
         },
         {
           "id": "AdNZKbeMmPc",
-          "title": "[TOP INTERVIEW] Motohito Yasuda, President and CEO of Yasuda Bussan Co., Ltd. - Aired November 27...",
+          "title": "【TOP INTERVIEW】株式会社安田物産 安田幹仁代表取締役社長 2026年11月27日放送",
           "seconds": 631
         },
         {
@@ -5238,7 +5233,7 @@
         },
         {
           "id": "8kkDxFtswIY",
-          "title": "大井町笑顔特派員10周年 お笑い芸人スベリィ・マーキュリーさんの活動と素顔に迫る【News Linkオンライン】",
+          "title": "Oimachi Smile Correspondent 10th Anniversary: ​​A look into the activities and true personality o...",
           "seconds": 342
         },
         {
@@ -5273,12 +5268,12 @@
         },
         {
           "id": "koJkr9aGAds",
-          "title": "[Autumn Appetite] The Savory Flavor Cultivated in a Kanagawa Castle Town: \"Odawara Oden\" [News Li...",
+          "title": "【食欲の秋】神奈川県 城下町が育んだ旨味 “小田原おでん”【News Linkオンライン】",
           "seconds": 495
         },
         {
           "id": "WsuXMmVFcyw",
-          "title": "[Autumn Appetite] Making Nukazuke in Chiba Prefecture: The Land of Fermentation and Takomachi Ric...",
+          "title": "【食欲の秋】千葉県 発酵王国・米どころ多古町でぬか漬け作り【News Linkオンライン】",
           "seconds": 472
         },
         {
@@ -5288,7 +5283,7 @@
         },
         {
           "id": "0dXmhalCLGk",
-          "title": "[Autumn Appetites] Gunma Prefecture: The Secret Mushroom Kingdom! Rare Dishes Featuring Local Bra...",
+          "title": "【食欲の秋】群馬県 実はきのこ王国！地元ブランドを使用した貴重なきのこ料理【News Linkオンライン】",
           "seconds": 467
         },
         {
@@ -5318,7 +5313,7 @@
         },
         {
           "id": "UYFwHLuXXK0",
-          "title": "Launch of Martian Moon Exploration (MMX) Probe: The Excitement in Sagamihara, a \"City That Feels ...",
+          "title": "火星衛星探査機(MMX)打ち上げ「宇宙を感じられるまち」相模原市の盛り上がり【News Linkオンライン】",
           "seconds": 289
         },
         {
@@ -5328,12 +5323,12 @@
         },
         {
           "id": "f-sjrw8E9uU",
-          "title": "[Guest] Interview with Newly Re-elected Nakai Town Mayor Yuji Tomura on Future Policy [News Link ...",
+          "title": "【出演】中井町長選挙で再選を果たした戸村裕司町長に今後の町政を聞く【News Linkオンライン】",
           "seconds": 523
         },
         {
           "id": "OtUO-97isRw",
-          "title": "Sagamihara Brothers Shine at the 49th NHK Cup All Japan Canoe Slalom Championships! [News Link On...",
+          "title": "第49回NHK杯全日本カヌースラローム競技大会で相模原出身兄弟が活躍！【News Linkオンライン】",
           "seconds": 236
         },
         {
@@ -5343,7 +5338,7 @@
         },
         {
           "id": "Nz3t5CaEcDo",
-          "title": "Kicking off on the 31st! The 3rd World Deaf Sevens Rugby Championship: Thoughts from Japan’s Kent...",
+          "title": "今月31日開幕！第3回7人制デフラグビー世界大会 日本代表小林建太選手の思い【News Linkオンライン】",
           "seconds": 316
         },
         {
@@ -5368,7 +5363,7 @@
         },
         {
           "id": "RMNeN4mcUmc",
-          "title": "Beach Soccer JBSL Premier: Löwe Yokohama Crowned First-Ever Champions [News Link Online]",
+          "title": "ビーチサッカーJBSL Premier レーヴェ横浜が初代王者へ 【News Linkオンライン】",
           "seconds": 167
         },
         {
@@ -5403,12 +5398,12 @@
         },
         {
           "id": "qm_ge3mur6o",
-          "title": "【TOP INTERVIEW】Japan Association for the International Horticultural Expo 2027, Masato Kawamura, ...",
+          "title": "【TOP INTERVIEW】公益社団法人2027年国際園芸博覧会協会 河村正人事務総長 2026年10月2日放送",
           "seconds": 360
         },
         {
           "id": "AqSoqzfKjto",
-          "title": "[Today's! KANAGAWA Discovery] Yokohama English Garden Halloween Garden Display - October 2026 Bro...",
+          "title": "【きょうの！KANAGAWA大発見】横浜イングリッシュガーデン 庭園のハロウィン展示 2026年10月OA【News Linkオンライン】",
           "seconds": 361
         },
         {
@@ -5423,7 +5418,7 @@
         },
         {
           "id": "dSp6SXicVEs",
-          "title": "The Journey Back to the Stage at the Hadano Tobacco Festival: A \"Prosthetic Leg Taiko Drummer\" Wh...",
+          "title": "交通事故で片足を失った“義足の和太鼓奏者” 秦野たばこ祭のステージ復活への道のり【News Linkオンライン】",
           "seconds": 588
         },
         {
@@ -5433,17 +5428,17 @@
         },
         {
           "id": "eXqP6PwDDBE",
-          "title": "【TOP INTERVIEW】株式会社ミドルウッド 中野讓治代表取締役兼社長 2026年9月25日放送",
+          "title": "【TOP INTERVIEW】 President and CEO Joji Nakano of Middlewood Co., Ltd. – Aired September 25, 2026",
           "seconds": 631
         },
         {
           "id": "g96oMMJeuZg",
-          "title": "ベトナムフェスタ 多国籍チームがよさこいでつながる“絆” / ベトナムフェスタ in 神奈川 2026 横浜よさこい祭り【News Linkオンライン】",
+          "title": "Vietnam Festa: Multinational Team Bond Through Yosakoi / Vietnam Festa in Kanagawa 2026 Yokohama ...",
           "seconds": 553
         },
         {
           "id": "fobGgaAbKkg",
-          "title": "厳しい残暑 今後の天候と熱中症対策・障害者雇用の現場で新たに導入したものとは【News Linkオンライン】",
+          "title": "Severe Late-Summer Heat: Future Weather Forecast and Heatstroke Prevention; What Was Newly Introd...",
           "seconds": 448
         },
         {
@@ -5468,17 +5463,17 @@
         },
         {
           "id": "N5YWmjK6Cw4",
-          "title": "【解説】イラン攻撃から半年… 緊張が続く中東情勢と神奈川の米軍基地は【News Linkオンライン】",
+          "title": "[Analysis] 6 Months After the Attack on Iran: The Ongoing Tensions in the Middle East and U.S. Mi...",
           "seconds": 615
         },
         {
           "id": "_fgejMreDFk",
-          "title": "【きょうの！KANAGAWA大発見】いまが旬の「湘南梨」 2026年9月OA【News Linkオンライン】",
+          "title": "[Today's KANAGAWA Discovery] In-Season \"Shonan Pears\" - September 2026 Broadcast [News Link Online]",
           "seconds": 373
         },
         {
           "id": "pKaF7Cy36WQ",
-          "title": "くぼてんきのお天気LINK  2026年9月「台風と線状降水帯」【News Linkオンライン】",
+          "title": "NewsLink09/04 Kubo Tenki's Weather LINK: \"Typhoons and Linear Precipitation Zones\"",
           "seconds": 280
         },
         {
@@ -5508,21 +5503,41 @@
         },
         {
           "id": "jFoAAm_p33A",
-          "title": "【TOP INTERVIEW】株式会社エヌエスピージャパン 山口雅矢代表取締役社長 2026年8月28日放送",
+          "title": "8/28 Special Feature 1: Fully Packaged Production",
           "seconds": 391
         },
         {
           "id": "jVOWDJM49hA",
-          "title": "[Reporter's Analysis] The Front Line of \"Internships\" in Job Hunting: Corporate Recruitment Strat...",
+          "title": "【記者解説】就活の入口「インターンシップ」の現場 企業の採用戦略は【News Linkオンライン】",
           "seconds": 612
         },
         {
           "id": "TyzwVko2xEA",
           "title": "視覚障害がある子どもたちがアートに挑戦 “ノールック”で描く世界 / ノールックみゅーじあむ",
           "seconds": 547
+        },
+        {
+          "id": "GHpnfSHd_Io",
+          "title": "Aiming for the Title Once Again! Yokohama Representative Mitsubishi Heavy Industries East / Openi...",
+          "seconds": 352
+        },
+        {
+          "id": "woI1OAeO4TQ",
+          "title": "\"I want to share the charm of Hadano\": A \"stayable hair salon\" opens at the foot of the Tanzawa M...",
+          "seconds": 510
+        },
+        {
+          "id": "qqVKdvWAhWs",
+          "title": "[81 Years After the War] Traces of War in Kamakura: Investigating the \"Holes\" Left in the Mountai...",
+          "seconds": 634
+        },
+        {
+          "id": "O8qv7kLDVDs",
+          "title": "【戦後81年】千葉県最大の戦災「千葉空襲」経験者が平和の尊さを訴える【News Linkオンライン】",
+          "seconds": 474
         }
       ],
-      "checked": "2026-12-23T16:44:14.617Z"
+      "checked": "2026-12-24T01:59:17.818Z"
     },
     {
       "number": 9,
@@ -5665,9 +5680,14 @@
           "id": "am_hhvPRAEk",
           "title": "素浪人月影兵庫（第1シリーズ）　第02話[公式]",
           "seconds": 2872
+        },
+        {
+          "id": "R8SU7xS6vqE",
+          "title": "【ENGLISH SUB】The Shadow Warriors(Starring Shinichi Sonny Chiba) Episode1",
+          "seconds": 2810
         }
       ],
-      "checked": "2026-12-23T16:44:16.398Z"
+      "checked": "2026-12-24T01:59:19.285Z"
     },
     {
       "number": 10,
@@ -5794,7 +5814,7 @@
       "source": "https://www.youtube.com/@HTBnews/live",
       "videoId": "tvgbZZYS4Nk",
       "programmeTitle": "【北海道ニュース24〜HTBニュースLIVE】北海道で起きた事件や事故、災害などを24時間配信中！",
-      "checked": "2026-12-23T21:40:03.013Z",
+      "checked": "2026-12-24T01:59:34.531Z",
       "youtubeChannelId": "UCSWOnDD1KIriGmyQ7SgNA4A"
     },
     {
@@ -5805,7 +5825,7 @@
       "source": "https://www.youtube.com/@RKBnews/live",
       "videoId": "-LMD8BLA8PY",
       "programmeTitle": "RKB NEWS 24 @ 福岡＆佐賀の最新情報をいつも24時間配信 FUKUOKA/HAKATA/SAGA",
-      "checked": "2026-12-23T21:40:04.602Z",
+      "checked": "2026-12-24T01:59:35.928Z",
       "youtubeChannelId": "UCgrmHAblzN-QzMMgl2oNRog"
     },
     {
@@ -5816,7 +5836,7 @@
       "source": "https://www.youtube.com/@mbsnews/live",
       "videoId": "5sJbHWurzg0",
       "programmeTitle": "【LIVE】大阪・伊丹空港ライブカメラ　飛行機の離着陸や空港の様子は？ OSAKA  Itami Airport【生配信】",
-      "checked": "2026-12-23T21:40:04.637Z",
+      "checked": "2026-12-24T01:59:35.821Z",
       "youtubeChannelId": "UCkKJhKO73xF1pK5h9R82ZGQ"
     },
     {
@@ -6158,7 +6178,7 @@
         },
         {
           "id": "XRkqn3WvCAU",
-          "title": "\"Asami Kumakiri's Retro Stroll\" #5 [Chichibu Railway, Mitsumineguchi Station] Encountering a rare...",
+          "title": "「熊切あさ美のレトロぶらり旅」#5【秩父鉄道　三峰口駅】SL転車台公園で珍しい転車台と対面／秩父発祥の名物・わらじカツ丼を絶景を眺めながら味わう",
           "seconds": 271
         },
         {
@@ -6972,7 +6992,7 @@
           "seconds": 271
         }
       ],
-      "checked": "2026-12-23T16:44:21.305Z"
+      "checked": "2026-12-24T01:59:24.285Z"
     },
     {
       "number": 15,
@@ -7123,7 +7143,7 @@
         },
         {
           "id": "dL63gLUqlIs",
-          "title": "【Fresh Faces #606】吉田舞衣・優衣（吉田キャスト工業株式会社 KOROMO STUDIO）",
+          "title": "【Fresh Faces #606】Mai Yoshida & Yui Yoshida (Yoshida Cast Co., Ltd. KOROMO STUDIO)",
           "seconds": 181
         },
         {
@@ -7303,7 +7323,7 @@
         },
         {
           "id": "JQU8ySo6O4I",
-          "title": "【Fresh Faces #605】目取眞 興明（MOTTAINAI BATON株式会社 代表取締役）",
+          "title": "【Fresh Faces #605】Komei Medoruma (CEO, MOTTAINAI BATON Inc.)",
           "seconds": 181
         },
         {
@@ -7483,7 +7503,7 @@
         },
         {
           "id": "Ax49uGdfaJA",
-          "title": "【Fresh Faces #604】山本知史（プレイング株式会社 代表取締役）",
+          "title": "[Fresh Faces #604] Tomofumi Yamamoto (CEO, Playing Inc.)",
           "seconds": 181
         },
         {
@@ -7618,7 +7638,7 @@
         },
         {
           "id": "5oCzXmW4CfQ",
-          "title": "【Fresh Faces #603】渡邊尋思（株式会社yuppa 代表取締役社長）",
+          "title": "Fresh Faces #603: Jinshi Watanabe (CEO, yuppa Inc.)",
           "seconds": 181
         },
         {
@@ -7753,7 +7773,7 @@
         },
         {
           "id": "s2GTnhgi3OU",
-          "title": "【Fresh Faces #602】門奈剣平（ 株式会社カウシェ　代表取締役CEO）",
+          "title": "【Fresh Faces #602】Kenpei Monna (Representative Director and CEO, Kauche, Inc.)",
           "seconds": 181
         },
         {
@@ -7888,7 +7908,7 @@
         },
         {
           "id": "nHQ5GJF3JLE",
-          "title": "【Fresh Faces #601】Conoca（つぶつぶアート  現代アーティスト）",
+          "title": "【Fresh Faces #601】Conoca (Dot Art Contemporary Artist)",
           "seconds": 181
         },
         {
@@ -8023,7 +8043,7 @@
         },
         {
           "id": "nDHnlEmok-Q",
-          "title": "【Fresh Faces #600】石原玄基（株式会社 12薬局 代表取締役/農学博士）",
+          "title": "【Fresh Faces #600】Genki Ishihara (CEO, 12 Pharmacy Co., Ltd. / Ph.D. in Agriculture)",
           "seconds": 181
         },
         {
@@ -8163,7 +8183,7 @@
         },
         {
           "id": "BbPs8QhtK0E",
-          "title": "【Fresh Faces #599】木戸優起（ネッスー株式会社 代表取締役）",
+          "title": "【Fresh Faces #599】 Yuki Kido (CEO of Nessu Inc.)",
           "seconds": 181
         },
         {
@@ -8298,7 +8318,7 @@
         },
         {
           "id": "1OLozKM8-FI",
-          "title": "【Fresh Faces #598】高桑雅弘（オレンジホームケアクリニック 医師 / 株式会社Clinic Restaurant 代表取締役 / kozorite 店主）",
+          "title": "[Fresh Faces #598] Masahiro Takakuwa (Doctor at Orange Home Care Clinic / CEO of Clinic Restauran...",
           "seconds": 181
         },
         {
@@ -8433,7 +8453,7 @@
         },
         {
           "id": "m-RtGDjC_Ww",
-          "title": "【Fresh Faces #597】長谷圭祐（LA 雨林園藝 植物探検家）",
+          "title": "【Fresh Faces #597】 Keisuke Hase (LA Rainforest Horticulture, Botanical Explorer)",
           "seconds": 181
         },
         {
@@ -8748,7 +8768,7 @@
         },
         {
           "id": "XBnYPfWm9Vc",
-          "title": "【Fresh Faces #594】真山（京丹後舞輪源蒸留所 蒸留責任者）",
+          "title": "[Fresh Faces #594] Mayama (Lead Distiller, Kyotango Maiwagen Distillery)",
           "seconds": 181
         },
         {
@@ -8838,7 +8858,7 @@
         },
         {
           "id": "VT53YSWhgQg",
-          "title": "【Fresh Faces #593】藤本雅広（RIAS design lab.　代表／漁師建築家）",
+          "title": "【Fresh Faces #593】Masahiro Fujimoto (Representative, RIAS design lab. / Fisherman-Architect)",
           "seconds": 181
         },
         {
@@ -9018,7 +9038,7 @@
         },
         {
           "id": "cqGC6bbA-rQ",
-          "title": "【Fresh Faces #591】保坂啓一（株式会社amidex 歯科医師）",
+          "title": "【Fresh Faces #591】Keiichi Hosaka (Dentist, amidex Inc.)",
           "seconds": 181
         },
         {
@@ -9108,7 +9128,7 @@
         },
         {
           "id": "9ukYwhOsa9E",
-          "title": "【Fresh Faces #590】大表史明（海洋ゴミ楽器集団「ゴミンゾク」代表）",
+          "title": "【Fresh Faces #590】Fumiaki Omote (Representative of the Marine Debris Instrument Group \"Gominzoku\")",
           "seconds": 181
         },
         {
@@ -9203,7 +9223,7 @@
         },
         {
           "id": "zjUfn0jWI6s",
-          "title": "【Fresh Faces #589】杉原愛子（株式会社TRyAS 代表取締役 / プロ体操選手）",
+          "title": "【Fresh Faces #589】Aiko Sugihara (Representative Director, TRyAS Inc. / Professional Gymnast)",
           "seconds": 181
         },
         {
@@ -9293,7 +9313,7 @@
         },
         {
           "id": "lg8-zJ1P8qQ",
-          "title": "【Fresh Faces #588】鎌田 奈那美（合同会社anohi CEO/Founder）",
+          "title": "【Fresh Faces #588】Nanami Kamata (CEO/Founder, anohi LLC)",
           "seconds": 181
         },
         {
@@ -10297,7 +10317,7 @@
           "seconds": 181
         }
       ],
-      "checked": "2026-12-23T16:44:22.683Z"
+      "checked": "2026-12-24T01:59:27.024Z"
     },
     {
       "number": 16,
@@ -10307,7 +10327,7 @@
       "source": "https://www.youtube.com/@tokyomxnews9813/live",
       "videoId": "CS9Nv_ncHqc",
       "programmeTitle": "【LIVE】TOKYO MX 報道局 24時間配信",
-      "checked": "2026-12-23T21:40:04.581Z",
+      "checked": "2026-12-24T01:59:35.790Z",
       "fallbackProgrammes": [
         {
           "id": "ONusYkdgAUY",
@@ -10391,12 +10411,12 @@
         },
         {
           "id": "xszg4KbSE1c",
-          "title": "インフルエンザ拡大…6週連続で最多更新“2度目の感染”も　医師は“偽陰性”懸念「2～3割ある」",
+          "title": "Influenza outbreak…6th consecutive week of record highs; some cases reported as \"second infection...",
           "seconds": 210
         },
         {
           "id": "TFTkRNcyDg8",
-          "title": "都議会代表質問　総額137億円の補正予算案巡り論戦　学校の性犯罪防止へ新たな取り組みも",
+          "title": "Tokyo Metropolitan Assembly Representative Questioning: Debate over Supplementary Budget Bill Tot...",
           "seconds": 168
         },
         {
@@ -10436,7 +10456,7 @@
         },
         {
           "id": "J3_DUFPco8M",
-          "title": "世相を反映…今年の食文化は『背徳グルメ』　節約・健康志向の中“ご褒美消費”拡大",
+          "title": "Reflecting the Times: This Year's Food Trend is \"Guilty Pleasure Gourmet\" — \"Reward Spending\" Gro...",
           "seconds": 133
         },
         {
@@ -10451,7 +10471,7 @@
         },
         {
           "id": "PnKteLWEdtI",
-          "title": "新語・流行語大賞は「りくりゅう」　ニュース象徴の言葉「消費税1％」「AI暴走」「酷暑日」も",
+          "title": "The New Word/Buzzword of the Year award goes to \"Rikuryu,\" along with other words that symbolize ...",
           "seconds": 152
         },
         {
@@ -10536,7 +10556,7 @@
         },
         {
           "id": "rvJgQ6NApkQ",
-          "title": "LDP Begins Formal Tax Reform Discussions: \"Regional Tax Redistribution\" Exposes \"Tokyo vs. Region...",
+          "title": "自民が税制改正へ本格議論開始　「偏在是正」では“東京vs地方”党内でも溝が浮き彫りに",
           "seconds": 147
         },
         {
@@ -10546,7 +10566,7 @@
         },
         {
           "id": "4aJEycp5Gck",
-          "title": "Tackling the \"Youth Blood Donation Gap\": A College Student’s Initiative to Take That First Step",
+          "title": "進む“若者の献血離れ”に…大学生が挑む“きっかけ作り”「若いうちの最初の一歩が大切」",
           "seconds": 206
         },
         {
@@ -10566,7 +10586,7 @@
         },
         {
           "id": "RSDVnukFMVA",
-          "title": "還元率高いお得なPayは？ コード決済戦国時代【家計ラボ】",
+          "title": "Which Payment App Offers the Best Rewards? Navigating the Cutthroat World of Code Payments [House...",
           "seconds": 233
         },
         {
@@ -10576,22 +10596,22 @@
         },
         {
           "id": "dvJ4G_p2wqc",
-          "title": "Shinjuku Mayoral Election: 4 Candidates Run, 3 Newcomers Challenge Incumbent; Short-term Rental R...",
+          "title": "新宿区長選　4人が立候補、現職に新人3人が挑む　民泊規制も争点に",
           "seconds": 223
         },
         {
           "id": "8XfmjBD6bAk",
-          "title": "東京・小金井市長選　2期目を目指す現職と新人2人が出馬…進まない新庁舎建設、各候補の訴えは",
+          "title": "Koganei Mayoral Election: Incumbent Seeking Second Term Faces Two Challengers... Stalled New City...",
           "seconds": 258
         },
         {
           "id": "sO4W0R0yb0k",
-          "title": "路上喫煙とポイ捨てに最大２万円の過料へ　加熱式たばこの路上喫煙も禁止へ　東京・豊島区",
+          "title": "Up to 20,000 Yen Fine for Street Smoking and Littering; Heated Tobacco Also Banned: Toshima Ward,...",
           "seconds": 150
         },
         {
           "id": "p_WmsGZCQGo",
-          "title": "\"Shorter office hours\" are spreading nationwide: Ota Ward to implement next fiscal year… What is ...",
+          "title": "全国で相次ぐ“役所の窓口時間短縮”　大田区では来年度から実施…現状は？　墨田区は去年から…成果は",
           "seconds": 374
         },
         {
@@ -10641,12 +10661,12 @@
         },
         {
           "id": "01wTtZF3v-Q",
-          "title": "東京・八丈島“2杯目は焼酎条例”施行で…4つの蔵元が初集結！　くさやなど島の食文化を発信",
+          "title": "Tokyo's Hachijojima island enforces \"Second Drink is Shochu\" ordinance: All 4 local distilleries ...",
           "seconds": 221
         },
         {
           "id": "69pBwtvIOWw",
-          "title": "災害対応の“司令塔”「防災庁」が発足　国民などに備蓄確保求める「緊急要請」も",
+          "title": "\"Disaster Management Agency\" Launches as Command Center for Disaster Response; Issues \"Urgent Req...",
           "seconds": 194
         },
         {
@@ -10656,7 +10676,7 @@
         },
         {
           "id": "0QB2pIXfx50",
-          "title": "公共施設3割削減へ…東京・羽村市　コミュニティーセンター老朽化で雨漏り、財源不足も予測",
+          "title": "30% Reduction in Public Facilities: Tokyo's Hamura City Faces Leaking Community Centers and Fundi...",
           "seconds": 193
         },
         {
@@ -10666,12 +10686,12 @@
         },
         {
           "id": "OQDBJFcsuw4",
-          "title": "Debate Over Benefits for Farmers and Fishermen Facing \"Income Loss\" from Consumption Tax Cut: ¥20...",
+          "title": "消費税減税で“収入減”となる農林漁業者への給付で論戦　費用2000億円も…具体案示されず、財政負担拡大の懸念",
           "seconds": 133
         },
         {
           "id": "c7SHJZ4MtO0",
-          "title": "カスハラ対策進む…訪問看護の現場は　防止措置義務化1カ月…過去には“正座強要”も",
+          "title": "Measures against customer harassment are progressing... In the field of home nursing, one month h...",
           "seconds": 168
         },
         {
@@ -10691,7 +10711,7 @@
         },
         {
           "id": "a1eLxkk93Iw",
-          "title": "Data breaches suspected even at the Digital Agency, a key information management hub; up to 53.23...",
+          "title": "“情報管理の要”デジタル庁でも情報漏えいか　佐川急便で最大5323万件、東京都の事業でも…",
           "seconds": 223
         },
         {
@@ -10701,12 +10721,12 @@
         },
         {
           "id": "qFKdilvDwjE",
-          "title": "Cyberattacks Escalate Due to AI Advancements… Including Camera Hacking; Metropolitan Police Hold ...",
+          "title": "AI進化でサイバー攻撃が拡大…“カメラ”乗っ取りも　警視庁がインフラ事業者と緊急会議、江戸川区は窓口設置",
           "seconds": 288
         },
         {
           "id": "FfbNj0ZFP98",
-          "title": "“歌舞伎町浄化”新宿警察署が特別チーム結成　未成年飲酒やぼったくりを注意喚起",
+          "title": "Shinjuku Police Form Special Unit to \"Clean Up Kabukicho\": Warning Against Underage Drinking and ...",
           "seconds": 166
         },
         {
@@ -10750,7 +10770,7 @@
           "seconds": 157
         }
       ],
-      "fallbackChecked": "2026-12-23T16:44:24.957Z",
+      "fallbackChecked": "2026-12-24T01:59:29.588Z",
       "youtubeChannelId": "UCJf85jSgFayOSsZfJ051ZKw"
     },
     {
