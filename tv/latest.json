@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": 16,
+  "version": 17,
   "minHost": 1,
   "files": [
     {
       "name": "index.html",
       "size": 5669,
-      "sha256": "290dbd92b89564234ecf5d5b70ace714fec486bc3d57d49e68d035f70ff63528"
+      "sha256": "9ad6b1677f69cd3eb773326ad553a29caca16a72539f94aa5e662e4036956b39"
     },
     {
       "name": "player.js",
@@ -15,8 +15,8 @@
     },
     {
       "name": "appliance.js",
-      "size": 24876,
-      "sha256": "db3fb9abc4c3172923cf670bae36ee436a0743bc617089b674cf9d59dfe7a384"
+      "size": 26649,
+      "sha256": "3e93bf0d8c45f1488adb6f8313a069d51c34deba078af4b8de4dae6727b20f05"
     },
     {
       "name": "style.css",
@@ -25,8 +25,8 @@
     },
     {
       "name": "channels.json",
-      "size": 629993,
-      "sha256": "1f857f6525bbd4ead3565fa1e592de55cf2d91b3b0697565d965f10f58237275"
+      "size": 652096,
+      "sha256": "e226b80c2acedba387e86d3c25990672a9bb9c0d64b5f95978586b3d4820e6fb"
     },
     {
       "name": "hls.light.min.js",
@@ -51,7 +51,7 @@
     {
       "name": "manifest.webmanifest",
       "size": 410,
-      "sha256": "0713ccb085ad52430e9e9119774ce7b839a6f7bbd81de265f86d86e7c7ee9b23"
+      "sha256": "7e4cc775871b76e7949cc83a5cb98ddfd8a5b2bd66e9fed77457b6d960367676"
     },
     {
       "name": "release-client.js",

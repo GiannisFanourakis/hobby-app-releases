@@ -216,3 +216,35 @@ const KonandaiRtc=(()=>{
  window.addEventListener('online',()=>{for(const s of records.values()){if(!s.ready&&!s.accepted){stop(s);s.next=0;s.delay=3000}}tick()});
  loadPairs();render();refresh();setInterval(tick,850);tick();
 })();
+// Installed browsers can fall back to standalone even with display: fullscreen.
+(function launchFullscreen(){
+  if(typeof matchMedia !== 'function' ||
+     !(matchMedia('(display-mode: standalone)').matches || navigator.standalone) ||
+     matchMedia('(display-mode: fullscreen)').matches) return;
+  const tv=$('tv');
+  const request=tv.requestFullscreen || tv.webkitRequestFullscreen;
+  if(!request || document.fullscreenEnabled===false) return;
+  const listeners=new AbortController();
+  const options={capture:true,signal:listeners.signal};
+  function stop(){listeners.abort();}
+  function attempt(event){
+    if(document.fullscreenElement || document.webkitFullscreenElement ||
+       matchMedia('(display-mode: fullscreen)').matches) return stop();
+    if(event){
+      if(!event.isTrusted || event.repeat || event.ctrlKey || event.altKey || event.metaKey) return;
+      if(event.target?.closest?.('#full') || ['Escape','F11','f','F'].includes(event.key)) return stop();
+      if(event.target?.closest?.('dialog,input,textarea,select,a') ||
+         (event.type==='keydown' && !/^(Enter| |ArrowUp|ArrowDown|ChannelUp|ChannelDown|PageUp|PageDown|[0-9])$/.test(event.key))) return;
+      stop();
+    }
+    try{request.call(tv)?.then(stop)?.catch(()=>{});}catch{}
+  }
+  document.addEventListener('fullscreenchange',stop,options);
+  document.addEventListener('webkitfullscreenchange',stop,options);
+  document.addEventListener('click',attempt,options);
+  document.addEventListener('keydown',attempt,options);
+  // Only try without a gesture when the browser grants automatic fullscreen.
+  navigator.permissions?.query({name:'fullscreen',allowWithoutGesture:true})
+    .then(p=>{if(p.state==='granted' && !listeners.signal.aborted) attempt();})
+    .catch(()=>{});
+})();
