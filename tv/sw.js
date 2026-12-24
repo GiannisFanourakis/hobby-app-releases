@@ -22,8 +22,15 @@ self.addEventListener('fetch',e=>{
  const r=e.request,u=new URL(r.url);if(r.method!=='GET'||!r.url.startsWith(ROOT))return;
  const relative=u.pathname.slice(new URL(ROOT).pathname.length);
  const m=relative.match(/^releases\/(\d+)\/([^/]*)$/);
- if(r.mode==='navigate'&&(relative===''||relative==='index.html'||m&&(!m[2]||m[2]==='index.html'))){e.respondWith((async()=>{if(m){const v=Number(m[1]),cacheNameForVersion=cacheName(v);if(await caches.match(ROOT+'__offline_ready/'+v,{cacheName:cacheNameForVersion})){const b=await caches.match(url(v,'index.html'),{cacheName:cacheNameForVersion});if(b)return b;}}
- try{const response=await fetch(r);if(response.ok)return response;}catch{}
+ if(r.mode==='navigate'&&(relative===''||relative==='index.html'||m&&(!m[2]||m[2]==='index.html'))){e.respondWith((async()=>{
+  // An installed shortcut may point at an older release. Only promote a fully
+  // verified bundle on navigation, never interrupt a playing TV window.
+  if(m){
+   const v=Number(m[1]),cacheNameForVersion=cacheName(v);
+   const [latest]=await versions();
+   if(latest>v)return Response.redirect(url(latest,'index.html'),302);
+   if(await caches.match(ROOT+'__offline_ready/'+v,{cacheName:cacheNameForVersion})){const b=await caches.match(url(v,'index.html'),{cacheName:cacheNameForVersion});if(b)return b;}}
+ try{const response=await fetch(r,{cache:'no-cache'});if(response.ok)return response;}catch{}
  const vs=await versions();if(vs.length)return Response.redirect(url(vs[0],'index.html'),302);return new Response('Konandai TV needs an internet connection for its first launch.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});})());return;}
  if(!m||!FILES.includes(m[2]))return;const v=Number(m[1]);if(!Number.isSafeInteger(v))return;
  e.respondWith((async()=>{const name=cacheName(v);if(await caches.match(ROOT+'__offline_ready/'+v,{cacheName:name})){const cached=await caches.match(url(v,m[2]),{cacheName:name});if(cached)return cached;}return fetch(r);})());

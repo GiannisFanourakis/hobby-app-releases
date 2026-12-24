@@ -4,12 +4,13 @@
 // independent reconnection, persistence after TV restart and per-remote revocation.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
-const tvDir=path.resolve(__dirname,'../tv'),oldDir=path.join(tvDir,'releases','10');
-const origin='https://giannisfanourakis.github.io',base=origin+'/hobby-app-releases/tv/releases/10/',phoneUrl='https://appassets.androidplatform.net/rtc.html';
+const previous=process.argv.includes('--from-17')?17:10;
+const tvDir=path.resolve(__dirname,'../tv'),oldDir=path.join(tvDir,'releases',String(previous));
+const origin='https://giannisfanourakis.github.io',base=origin+'/hobby-app-releases/tv/releases/'+previous+'/',phoneUrl='https://appassets.androidplatform.net/rtc.html';
 const engine=fs.readFileSync(path.join(__dirname,'rtc-core.js'),'utf8')+'\n'+fs.readFileSync(path.join(__dirname,'rtc-remote.js'),'utf8');
 const errors=[],wait={timeout:75000};let candidate=false;
 async function phone(browser){const ctx=await browser.newContext({locale:'en-US',serviceWorkers:'block'});await ctx.route(phoneUrl,r=>r.fulfill({contentType:'text/html',body:'<!doctype html><meta charset="utf-8"><script>window.events=[];window.KonandaiNative={event(s){events.push(JSON.parse(s))}};</script><script>'+engine+'</script>'}));const p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto(phoneUrl);await p.waitForFunction(()=>events.some(e=>e.type==='engine-ready'));return p}
-async function tvPage(ctx){const p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto(base+'index.html');await p.waitForFunction(count=>catalog.length===count,candidate?19:16);return p}
+async function tvPage(ctx){const p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto(base+'index.html');await p.waitForFunction(count=>catalog.length===count,candidate?19:previous===17?17:16);return p}
 async function open(p){await p.evaluate(()=>revealControls());await p.locator('#publicPairOpen').click()}
 async function pair(p,q,add=false){await open(p);if(add)await p.locator('#publicPairAdd').click();await p.waitForFunction(()=>/^\d{4}$/.test(document.querySelector('#publicPairCode').textContent),{},wait);const pin=await p.locator('#publicPairCode').textContent();await q.evaluate(pin=>remoteStart('join',pin),pin);await q.waitForFunction(()=>events.some(e=>e.type==='match'&&/^\d{4}$/.test(e.verify)),{},wait);const verify=await q.evaluate(()=>events.find(e=>e.type==='match').verify);await p.waitForFunction(v=>document.querySelector('#publicPairCode').textContent===v&&[...document.querySelectorAll('#publicPairDialog button')].some(b=>b.textContent==='Allow remote'&&!b.hidden),verify,wait);assert.equal(await q.evaluate(()=>events.some(e=>e.type==='paired')),false);await p.getByRole('button',{name:'Allow remote',exact:true}).click();await q.waitForFunction(()=>events.some(e=>e.type==='paired')&&events.some(e=>e.type==='state'),{},wait);return q.evaluate(()=>{const e=events.find(e=>e.type==='paired');return {id:e.id,key:e.key}})}
 async function count(q,n){await q.waitForFunction(n=>events.filter(e=>e.type==='paired').length>=n,n,wait)}
@@ -21,11 +22,12 @@ async function command(q,id,action,channel){await q.evaluate(m=>remoteCommand(m)
  await ctx.addInitScript(()=>{if(localStorage.getItem('konandai.web.standby')===null)localStorage.setItem('konandai.web.standby','true')});
  await ctx.route('https://raw.githubusercontent.com/**',r=>r.abort());
  await ctx.route(base+'**',r=>{const f=path.join(candidate?tvDir:oldDir,new URL(r.request().url()).pathname.split('/').pop());return fs.existsSync(f)?r.fulfill({path:f}):r.abort()});
- await ctx.route(origin+'/hobby-app-releases/tv/latest.json**',r=>r.fulfill({json:{version:10}}));
+ await ctx.route(origin+'/hobby-app-releases/tv/latest.json**',r=>r.fulfill({json:{version:previous}}));
  let p=await tvPage(ctx);const q=await phone(b),z=await phone(b);
  const a=await pair(p,q);assert.equal(await p.evaluate(()=>JSON.parse(localStorage.getItem('konandai.rtc.pair.v1')).id),a.id);
- console.log('PASS release 10 created original pairing');
- await p.close();candidate=true;p=await tvPage(ctx);await count(q,2);await state(q,{ack:0});console.log('PASS existing remote reconnects after upgrade without new PIN');
+ assert.equal(await q.evaluate(()=>events.filter(e=>e.type==='state').at(-1).data.channels.length),16);
+ console.log('PASS 16 channels from release '+previous);
+ await p.close();candidate=true;p=await tvPage(ctx);await count(q,2);await state(q,{ack:0});assert.equal(await q.evaluate(()=>events.filter(e=>e.type==='state').at(-1).data.channels.length),19);console.log('PASS existing remote reconnects after upgrade without new PIN');
  const c=await pair(p,z,true);assert.notEqual(c.id,a.id);assert.notEqual(c.key,a.key);await p.waitForFunction(()=>document.querySelector('#publicPairOpen').textContent==='2 remotes connected',{},wait);
  assert.equal(await p.evaluate(()=>JSON.parse(localStorage.getItem('konandai.rtc.pairs.v2')).length),2);
  console.log('PASS second remote paired while original remained connected');
