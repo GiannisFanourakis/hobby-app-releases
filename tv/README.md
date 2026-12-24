@@ -1,6 +1,6 @@
 # Konandai Web TV
 
-One shared 17-channel browser player, public GitHub Pages site, standalone Acer host and phone-hosted local browser viewer. Video is loaded from official sources, not relayed. Pairing adapters and native launchers remain host-owned and are not downloadable Web TV updates.
+One shared 19-channel browser player, public GitHub Pages site, standalone Acer host and phone-hosted local browser viewer. Video is loaded from official sources, not relayed. Pairing adapters and native launchers remain host-owned and are not downloadable Web TV updates.
 
 ## Web TV releases
 
@@ -24,3 +24,5 @@ Channel 17 uses Athens time at each scheduled programme start. Within each cycle
 Language counts in the catalogue audit use default track metadata, explicit subtitle languages and verified no-speech markers. Titles and topics alone never establish an audio language. The five additions were sampled in muted Edge with Japanese default track metadata. Unclassified archive material remains available.
 
 Playback errors are retained locally for up to 200 events and pruned after seven days on write. Two recent availability errors (100, 101 or 150) deprioritise a recording for 24 hours where alternatives exist.
+
+Channels 18 and 19 use the sports array in channels.json so older clients can read the original 17 channels. These are curated recordings, not live feeds. Only add videos tested in the embedded player.

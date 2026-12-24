@@ -5,7 +5,7 @@ const c=cat.channels[16],all=cat.channels.flatMap(x=>x.programmes||x.fallbackPro
 assert.equal(c.number,17);assert.equal(c.title,'世界と暮らし');assert.equal(new Set(all.map(x=>x.id)).size,all.length);
 const src=fs.readFileSync(__dirname+'/player.js','utf8'),ctx={EPOCH:Date.UTC(2026,11,14,15),ID:/^[\w-]{11}$/,NHK:cat.channels[0].source};
 vm.createContext(ctx);vm.runInContext(src.slice(src.indexOf('function validProgrammes'),src.indexOf('async function loadCatalog'))+src.slice(src.indexOf('function rotate('),src.indexOf('function renderChannels')),ctx);
-assert.equal(ctx.validCatalog(cat).length,17);
+assert.equal(ctx.validCatalog(cat).length,19);
 const total=c.programmes.reduce((s,x)=>s+x.seconds,0),start=Date.UTC(2026,11,18,4);
 assert.equal(ctx.rotate(c,start).item.id,c.programmes[0].id);
 assert.equal(ctx.rotate(c,start+total*1000-1000).item.id,c.programmes.at(-1).id);

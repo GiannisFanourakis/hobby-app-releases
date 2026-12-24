@@ -9,8 +9,8 @@ assert.equal(acceptNew({...p,id:'abcdefghij2'},[p]),false);
 assert.equal(acceptNew({...p,id:'abcdefghij2',title:p.title+'2'},[p]),true);
 assert.equal(acceptNew({...p,title:'Trailer'},[]),false);
 assert.equal(acceptNew({...p,seconds:20},[]),false);
-assert.equal(audit(require('./channels.json')).length,17);
-console.log('PASS quality policy and 17-channel audit');
+assert.equal(audit(require('./channels.json')).length,19);
+console.log('PASS quality policy and 19-channel audit');
 
 
 const {language}=require('./quality.cjs');

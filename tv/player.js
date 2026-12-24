@@ -5,7 +5,7 @@ const ID=/^[A-Za-z0-9_-]{11}$/;
 const NHK='https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8';
 const EPOCH=Date.UTC(2026,11,14,15);
 let catalog=[],selected=1,run=0,yt=null,video=null,hls=null,api=null,timer=null,playing=false,muted=false,started=false,slot=null,blocked=false,attempted=new Set(),playbackTimer=null,recoveryTimer=null,stalledSince=0,lastPosition=null,recoveryAttempts=0,explicitPause=false;
-try{selected=Math.min(17,Math.max(1,Number(localStorage.getItem('konandai.web.channel'))||1));muted=localStorage.getItem('konandai.web.muted')==='true';}catch{}
+try{selected=Math.min(19,Math.max(1,Number(localStorage.getItem('konandai.web.channel'))||1));muted=localStorage.getItem('konandai.web.muted')==='true';}catch{}
 const state=()=>catalog.find(c=>c.number===selected);
 let fallbackActive=false,fallbackRetryAt=0;
 const playableList=c=>fallbackActive&&c?.number===16?c.fallbackProgrammes||[]:c?.kind==="recorded"?(c.number===17&&c.activeOrder||c.programmes||[]):[];
@@ -41,7 +41,11 @@ function showMedia(){ $('empty').hidden=true;$('watch').hidden=true;}
 function setPlaying(value){playing=value;if(value){try{localStorage.setItem('konandai.web.watched','true');}catch{}}$('pause').textContent=value?'一時停止':'再生';document.body.dataset.playback=value?'playing':'paused';}
 function persist(){try{localStorage.setItem('konandai.web.channel',String(selected));localStorage.setItem('konandai.web.muted',String(muted));localStorage.setItem('konandai.web.volume',String(volume));localStorage.setItem('konandai.web.standby',String(standby));}catch{}}
 function validProgrammes(list,max=1000){return Array.isArray(list)&&list.length>0&&list.length<=max&&new Set(list.map(x=>x?.id)).size===list.length&&list.every(x=>x&&typeof x.id==='string'&&ID.test(x.id)&&Number.isFinite(x.seconds)&&x.seconds>0&&typeof x.title==='string');}
-function validCatalog(data){if(data?.schema!==1||!Array.isArray(data.channels)||data.channels.length!==17)throw Error('catalogue');for(let i=0;i<17;i++){const c=data.channels[i];if(c.number!==i+1||typeof c.title!=='string'||!['hls','live','recorded'].includes(c.kind))throw Error('channel');if(c.kind==='hls'&&c.source!==NHK)throw Error('HLS');if(c.kind==='live'&&c.videoId&&!ID.test(c.videoId))throw Error('video');if(c.kind==='recorded'&&!validProgrammes(c.programmes,c.number===17?1400:1000))throw Error('programme');if(c.fallbackProgrammes!==undefined&&(c.number!==16||!validProgrammes(c.fallbackProgrammes)))throw Error('fallback');}return data.channels;}
+// Older receivers require exactly 17 base channels. Validate the extension here.
+function validCatalog(data){
+ if(!Array.isArray(data?.channels)||data.channels.length!==17||!Array.isArray(data.sports)||data.sports.length!==2)throw Error('catalogue');
+ data={...data,channels:data.channels.concat(data.sports)};
+ if(data?.schema!==1||!Array.isArray(data.channels)||data.channels.length!==19)throw Error('catalogue');for(let i=0;i<19;i++){const c=data.channels[i];if(c.number!==i+1||typeof c.title!=='string'||!['hls','live','recorded'].includes(c.kind))throw Error('channel');if(c.kind==='hls'&&c.source!==NHK)throw Error('HLS');if(c.kind==='live'&&c.videoId&&!ID.test(c.videoId))throw Error('video');if(c.kind==='recorded'&&!validProgrammes(c.programmes,c.number===17?1400:1000))throw Error('programme');if(c.fallbackProgrammes!==undefined&&(c.number!==16||!validProgrammes(c.fallbackProgrammes)))throw Error('fallback');}return data.channels;}
 async function loadCatalog(refresh=false){
  const minute='?minute='+Math.floor(Date.now()/60000);
  const urls=['channels.json'];
@@ -146,7 +150,7 @@ async function advanceRecorded(c){
  const wrap=i<0||i===list.length-1,checkLive=fallbackActive&&Date.now()>=fallbackRetryAt;const priorLive=c.videoId,priorChecked=c.checked;
  const nextId=++run;dispose(true);attempted=new Set();
  let item=list[(i+1)%list.length],next=list[(i+2)%list.length];
- if((wrap&&[8,9,14,15,16,17].includes(c.number))||checkLive){
+ if((wrap&&[8,9,14,15,16,17,18,19].includes(c.number))||checkLive){
   c=await boundaryCatalogue(c,nextId);
   if(nextId!==run||standby||explicitPause)return;
   if(checkLive){fallbackRetryAt=Date.now()+600000;if(c.videoId&&(c.videoId!==priorLive||Date.parse(c.checked||'')>(Date.parse(priorChecked||'')||0))){tune(c.number,true);return;}}
@@ -157,7 +161,7 @@ async function advanceRecorded(c){
 }
 async function playYT(c,id){
  const vid=slot?.item.id||c.videoId;if(!ID.test(vid||'')){error(id,'現在視聴できる番組がありません。');return;}
- ytRequest={id,vid,offset:slot?Math.floor(slot.offset):0};showMedia();
+ ytRequest={id,vid,offset:slot&&c.number!==19?Math.floor(slot.offset):0};showMedia();
  if(yt&&frameCC!==preferences.cc){const old=yt;yt=null;ytReady=false;try{old.destroy()}catch{}$('videoSlot').replaceChildren()}if(yt&&ytReady){startYTRequest();return;}
  if(yt)return;
  try{await loadYT();if(id!==run||yt)return;

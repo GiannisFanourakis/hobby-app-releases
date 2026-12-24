@@ -18,7 +18,7 @@ function acceptNew(p,existing,{minSeconds=180}={}){
  const q=assess(p);
  return q.valid&&!q.preview&&p.seconds>=minSeconds&&!existing.some(x=>x.id===p.id||(normalize(x.title)===normalize(p.title)&&Math.abs(x.seconds-p.seconds)<=10));
 }
-function audit(catalog){return catalog.channels.map(c=>{
+function audit(catalog){return catalog.channels.concat(catalog.sports||[]).map(c=>{
  const rows=c.programmes||c.fallbackProgrammes||[],seen=new Set(),titles=new Map();
  const languages={japaneseAudio:0,japaneseSubtitles:0,noSpeech:0,unverified:0};let duplicateIds=0,similarTitles=0,invalid=0,previews=0,japaneseMetadata=0;
  for(const p of rows){const q=assess(p);languages[q.language]++;if(!q.valid)invalid++;if(q.preview)previews++;if(q.japaneseMetadata)japaneseMetadata++;if(seen.has(p.id))duplicateIds++;seen.add(p.id);const k=normalize(p.title),prior=titles.get(k)||[];if(prior.some(x=>Math.abs(x-p.seconds)<=10))similarTitles++;prior.push(p.seconds);titles.set(k,prior);}

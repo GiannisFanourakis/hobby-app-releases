@@ -188,7 +188,7 @@ const KonandaiRtc=(()=>{
  function owns(){if(document.hidden)return false;try{const v=JSON.parse(localStorage.getItem(lease)||'null');if(v&&v.owner!==owner&&v.until>Date.now()){if(owned){owned=false;stopAll()}return false}localStorage.setItem(lease,JSON.stringify({owner,until:Date.now()+15000}))}catch{}if(!owned){owned=true;loadPairs();refresh()}return true}
  function release(){owned=false;try{if(JSON.parse(localStorage.getItem(lease)||'null')?.owner===owner)localStorage.removeItem(lease)}catch{}}
  function current(s,x){return s.link===x&&(pending===s||records.get(s.pair.id)===s)}
- function state(s){if(!s.ready||!s.link||!Array.isArray(catalog)||catalog.length!==17)return;s.link.send({type:'state',name:'Konandai TV',ack:s.ack,channel:Math.min(selected,s.maxChannels),channels:catalog.slice(0,s.maxChannels).map(c=>String(selected===17&&s.maxChannels===16&&c.number===16?'17 '+catalog[16].title:c.title).slice(0,120)),volume,muted:actualMute(),standby,playing,guide:$('guide').open})}
+ function state(s){if(!s.ready||!s.link||!Array.isArray(catalog)||catalog.length!==19)return;s.link.send({type:'state',name:'Konandai TV',ack:s.ack,channel:Math.min(selected,s.maxChannels),channels:catalog.slice(0,s.maxChannels).map(c=>String(selected>s.maxChannels&&c.number===s.maxChannels?selected+' '+catalog[selected-1].title:c.title).slice(0,120)),volume,muted:actualMute(),standby,playing,guide:$('guide').open})}
  function broadcast(){for(const s of records.values())state(s)}
  function failed(s,reason){const quick=s.ready||reason==='expired';stop(s);if(pending===s){pending=null;render(['direct-connection-failed','negotiation-failed'].includes(reason)?words.failed:words.expired)}else{s.next=Date.now()+(quick?0:s.delay);s.delay=quick?3000:Math.min(15000,s.delay*2)}refresh()}
  function start(s){stop(s);
@@ -197,7 +197,7 @@ const KonandaiRtc=(()=>{
    match:m=>{if(!current(s,x)||!owns()||!current(s,x))return;if(m.resume&&!s.initial){s.accepted=true;x.offer()}else if(pending===s&&s.initial){render(words.verify,m.verify,true)}},
    open:()=>{if(!current(s,x)||!s.accepted||!owns()||!current(s,x)){x.stop();return}x.send({type:'hello',protocol:1,key:s.pair.key,id:s.pair.id})},
    message:m=>{if(!current(s,x)||!s.accepted||!owns()||!current(s,x))return;
-    if(m.type==='hello-ack'&&!s.ready&&m.protocol===1){s.maxChannels=m.maxChannels===17?17:16;s.ready=true;s.heartbeat=m.heartbeat===true;s.seen=Date.now();x.ready();s.delay=3000;
+    if(m.type==='hello-ack'&&!s.ready&&m.protocol===1){s.maxChannels=m.maxChannels>=19?19:m.maxChannels>=17?17:16;s.ready=true;s.heartbeat=m.heartbeat===true;s.seen=Date.now();x.ready();s.delay=3000;
      if(pending===s){pending=null;s.initial=false;records.set(s.pair.id,s);persist();render();if(dialog.open)dialog.close()}
      refresh();broadcast();return}
     if(s.ready&&m.type==='alive'){s.seen=Date.now();return}
