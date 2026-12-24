@@ -5021,8 +5021,8 @@
       "handle": "ntv_news",
       "source": "https://www.youtube.com/@ntv_news/live",
       "videoId": "O58EACOcTlA",
-      "programmeTitle": "【空撮リプレイ】京成押上線 脱線事故 ― 一夜明けて事故現場の様子 ── 社会ニュースライブ（日テレNEWS LIVE）",
-      "checked": "2026-12-24T01:59:33.059Z",
+      "programmeTitle": "【空撮リプレイ】京成押上線 脱線事故　一夜明けた事故現場の様子 ──社会ニュースライブ（日テレNEWS LIVE）",
+      "checked": "2026-12-24T08:59:18.360Z",
       "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ"
     },
     {
@@ -5031,9 +5031,9 @@
       "kind": "live",
       "handle": "ANNnewsCH",
       "source": "https://www.youtube.com/@ANNnewsCH/live",
-      "videoId": "_LBATXzujyE",
-      "programmeTitle": "【ライブ】12/24 昼ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
-      "checked": "2026-12-24T01:59:32.994Z",
+      "videoId": "0qktGoXpm7A",
+      "programmeTitle": "【速報】ルフィGトップ　1審の死刑判決を不服として控訴　審理は東京高裁へ【ニュースまとめ】(2026年12月2日～24日) ANN/テレ朝 LIVE",
+      "checked": "2026-12-24T08:59:18.477Z",
       "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ"
     },
     {
@@ -5042,9 +5042,9 @@
       "kind": "live",
       "handle": "tbsnewsdig",
       "source": "https://www.youtube.com/@tbsnewsdig/live",
-      "videoId": "MBeNbSszbkY",
-      "programmeTitle": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月24日）｜TBS NEWS DIG",
-      "checked": "2026-12-24T01:59:33.071Z",
+      "videoId": "DenIBytYnZE",
+      "programmeTitle": "【京成押上線で脱線】「トンネルの中で脱線が始まっていた」引きずりながら約500m走行か…／乗客5人重軽傷 腰の骨を折る重傷も／車両撤去に時間かかる見通し【最新ニュースライブ】",
+      "checked": "2026-12-24T08:59:18.446Z",
       "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA"
     },
     {
@@ -5055,7 +5055,7 @@
       "source": "https://www.youtube.com/@FNNnewsCH/live",
       "videoId": "gHf4TzGddf4",
       "programmeTitle": "【しらべてみたら】気になるテーマを徹底取材！2026年傑作選【まとめ】",
-      "checked": "2026-12-24T01:59:34.423Z",
+      "checked": "2026-12-24T08:59:19.417Z",
       "youtubeChannelId": "UCoQBJMzcwmXrRSHBFAlTsIw"
     },
     {
@@ -5066,7 +5066,7 @@
       "source": "https://www.youtube.com/@weathernews/live",
       "videoId": "uaqEGMWRnks",
       "programmeTitle": "【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live",
-      "checked": "2026-12-24T01:59:34.502Z",
+      "checked": "2026-12-24T08:59:19.697Z",
       "youtubeChannelId": "UCNsidkYpIAQ4QaufptQBPHQ"
     },
     {
@@ -5076,6 +5076,11 @@
       "handle": "tvknewslink",
       "source": "https://www.youtube.com/@tvknewslink/videos",
       "programmes": [
+        {
+          "id": "xFSXeqfI_Bw",
+          "title": "【記者が見た2026】「湘南・県西」真鶴町長パワハラ認定・秦野でクマ出没・初の女性町長誕生・松田町に道の駅・小田原市の学校再編 等【News Linkオンライン】",
+          "seconds": 690
+        },
         {
           "id": "bK6KIzL64_4",
           "title": "[Reporter's View 2026] Kanagawa Prefecture Disaster, Tsunami, and Weather Warning Information: Re...",
@@ -5143,7 +5148,7 @@
         },
         {
           "id": "aoqDmNMd2V4",
-          "title": "【記者が見た2026】「神奈川県政」衆院選で自民全勝・やまゆり園事件10年・ベトナムとの関係強化 等【News Linkオンライン】",
+          "title": "[Reporter's Lens 2026] Kanagawa Prefectural Politics: LDP Sweep in Lower House Election, 10 Years...",
           "seconds": 685
         },
         {
@@ -5178,12 +5183,12 @@
         },
         {
           "id": "cu2JW8rhGKI",
-          "title": "くぼてんきのお天気LINK  2026年12月「年末年始の天気」【News Linkオンライン】",
+          "title": "Kubo Tenki's Weather LINK December 2026 \"Year-End and New Year Weather\" [News Link Online]",
           "seconds": 175
         },
         {
           "id": "dDkT1-VSvjU",
-          "title": "【解説】宮城県の山中で2人遺体発見から1週間　事件の経緯・捜査の焦点【News Linkオンライン】",
+          "title": "[Analysis] One Week Since Two Bodies Found in Miyagi Mountains: Incident Background and Focus of ...",
           "seconds": 263
         },
         {
@@ -5198,7 +5203,7 @@
         },
         {
           "id": "TLWHHU9tFFg",
-          "title": "【出演】大磯町長選挙で再選を果たした池田東一郎町長に今後の町政を聞く【News Linkオンライン】",
+          "title": "[Guest] Discussing the Future of Oiso with Re-elected Mayor Toichiro Ikeda [News Link Online]",
           "seconds": 559
         },
         {
@@ -5218,12 +5223,12 @@
         },
         {
           "id": "AdNZKbeMmPc",
-          "title": "【TOP INTERVIEW】株式会社安田物産 安田幹仁代表取締役社長 2026年11月27日放送",
+          "title": "[TOP INTERVIEW] Motohito Yasuda, President and CEO of Yasuda Bussan Co., Ltd. - Aired November 27...",
           "seconds": 631
         },
         {
           "id": "o2xvH1pyvEk",
-          "title": "【解説】衆議院の定数31削減をめぐり法案審議の行方は 神奈川新聞社 有吉編集委員に聞く【News Linkオンライン】",
+          "title": "[Analysis] The Future of the Bill to Cut 31 Seats in the House of Representatives: An Interview w...",
           "seconds": 491
         },
         {
@@ -5253,7 +5258,7 @@
         },
         {
           "id": "JuG9dbp5Tso",
-          "title": "【食欲の秋】栃木県 荒廃した里山を救う茂木町のユズ【News Linkオンライン】",
+          "title": "[Autumn Appetite] Tochigi Prefecture: Motegi Town's Yuzu Rescuing Abandoned Rural Landscapes [New...",
           "seconds": 463
         },
         {
@@ -5268,22 +5273,22 @@
         },
         {
           "id": "koJkr9aGAds",
-          "title": "【食欲の秋】神奈川県 城下町が育んだ旨味 “小田原おでん”【News Linkオンライン】",
+          "title": "[Autumn Appetite] The Savory Flavor Cultivated in a Kanagawa Castle Town: \"Odawara Oden\" [News Li...",
           "seconds": 495
         },
         {
           "id": "WsuXMmVFcyw",
-          "title": "【食欲の秋】千葉県 発酵王国・米どころ多古町でぬか漬け作り【News Linkオンライン】",
+          "title": "[Autumn Appetite] Making Nukazuke in Chiba Prefecture: The Land of Fermentation and Takomachi Ric...",
           "seconds": 472
         },
         {
           "id": "hKctqkssLNo",
-          "title": "【食欲の秋】埼玉県 起源は100年以上前！ 行田市のご当地グルメ「ゼリーフライ」【News Linkオンライン】",
+          "title": "[Autumn Appetites] Saitama Prefecture: A 100-Year-Old Origin Story! Gyoda City’s Local Specialty ...",
           "seconds": 439
         },
         {
           "id": "0dXmhalCLGk",
-          "title": "【食欲の秋】群馬県 実はきのこ王国！地元ブランドを使用した貴重なきのこ料理【News Linkオンライン】",
+          "title": "[Autumn Appetites] Gunma Prefecture: The Secret Mushroom Kingdom! Rare Dishes Featuring Local Bra...",
           "seconds": 467
         },
         {
@@ -5313,7 +5318,7 @@
         },
         {
           "id": "UYFwHLuXXK0",
-          "title": "火星衛星探査機(MMX)打ち上げ「宇宙を感じられるまち」相模原市の盛り上がり【News Linkオンライン】",
+          "title": "Launch of Martian Moon Exploration (MMX) Probe: The Excitement in Sagamihara, a \"City That Feels ...",
           "seconds": 289
         },
         {
@@ -5323,7 +5328,7 @@
         },
         {
           "id": "f-sjrw8E9uU",
-          "title": "【出演】中井町長選挙で再選を果たした戸村裕司町長に今後の町政を聞く【News Linkオンライン】",
+          "title": "[Guest] Interview with Newly Re-elected Nakai Town Mayor Yuji Tomura on Future Policy [News Link ...",
           "seconds": 523
         },
         {
@@ -5333,12 +5338,12 @@
         },
         {
           "id": "HccX1KlLZfg",
-          "title": "【解説】10月からカスハラ対策が義務化 企業の取り組みは？【News Linkオンライン】",
+          "title": "[Explanation] Customer Harassment Measures Now Mandatory as of October: What Are Companies Doing?...",
           "seconds": 559
         },
         {
           "id": "Nz3t5CaEcDo",
-          "title": "今月31日開幕！第3回7人制デフラグビー世界大会 日本代表小林建太選手の思い【News Linkオンライン】",
+          "title": "Kicking off on the 31st! The 3rd World Deaf Sevens Rugby Championship: Thoughts from Japan’s Kent...",
           "seconds": 316
         },
         {
@@ -5363,7 +5368,7 @@
         },
         {
           "id": "RMNeN4mcUmc",
-          "title": "ビーチサッカーJBSL Premier レーヴェ横浜が初代王者へ 【News Linkオンライン】",
+          "title": "Beach Soccer JBSL Premier: Löwe Yokohama Crowned First-Ever Champions [News Link Online]",
           "seconds": 167
         },
         {
@@ -5398,17 +5403,17 @@
         },
         {
           "id": "qm_ge3mur6o",
-          "title": "【TOP INTERVIEW】公益社団法人2027年国際園芸博覧会協会 河村正人事務総長 2026年10月2日放送",
+          "title": "【TOP INTERVIEW】Japan Association for the International Horticultural Expo 2027, Masato Kawamura, ...",
           "seconds": 360
         },
         {
           "id": "AqSoqzfKjto",
-          "title": "【きょうの！KANAGAWA大発見】横浜イングリッシュガーデン 庭園のハロウィン展示 2026年10月OA【News Linkオンライン】",
+          "title": "[Today's! KANAGAWA Discovery] Yokohama English Garden Halloween Garden Display - October 2026 Bro...",
           "seconds": 361
         },
         {
           "id": "_wImbNQ5b_0",
-          "title": "くぼてんきのお天気LINK  2026年10月「土砂災害」【News Linkオンライン】",
+          "title": "Kubo Tenki's Weather LINK October 2026 \"Landslide Disasters\" [News Link Online]",
           "seconds": 208
         },
         {
@@ -5418,7 +5423,7 @@
         },
         {
           "id": "dSp6SXicVEs",
-          "title": "交通事故で片足を失った“義足の和太鼓奏者” 秦野たばこ祭のステージ復活への道のり【News Linkオンライン】",
+          "title": "The Journey Back to the Stage at the Hadano Tobacco Festival: A \"Prosthetic Leg Taiko Drummer\" Wh...",
           "seconds": 588
         },
         {
@@ -5508,12 +5513,12 @@
         },
         {
           "id": "jVOWDJM49hA",
-          "title": "【記者解説】就活の入口「インターンシップ」の現場 企業の採用戦略は【News Linkオンライン】",
+          "title": "[Reporter's Analysis] The Front Line of \"Internships\" in Job Hunting: Corporate Recruitment Strat...",
           "seconds": 612
         },
         {
           "id": "TyzwVko2xEA",
-          "title": "視覚障害がある子どもたちがアートに挑戦 “ノールック”で描く世界 / ノールックみゅーじあむ",
+          "title": "Visually Impaired Children Take on Art: The World Painted \"No-Look\" / No-Look Museum",
           "seconds": 547
         },
         {
@@ -5525,19 +5530,9 @@
           "id": "woI1OAeO4TQ",
           "title": "\"I want to share the charm of Hadano\": A \"stayable hair salon\" opens at the foot of the Tanzawa M...",
           "seconds": 510
-        },
-        {
-          "id": "qqVKdvWAhWs",
-          "title": "[81 Years After the War] Traces of War in Kamakura: Investigating the \"Holes\" Left in the Mountai...",
-          "seconds": 634
-        },
-        {
-          "id": "O8qv7kLDVDs",
-          "title": "【戦後81年】千葉県最大の戦災「千葉空襲」経験者が平和の尊さを訴える【News Linkオンライン】",
-          "seconds": 474
         }
       ],
-      "checked": "2026-12-24T01:59:17.818Z"
+      "checked": "2026-12-24T08:59:02.242Z"
     },
     {
       "number": 9,
@@ -5687,7 +5682,7 @@
           "seconds": 2810
         }
       ],
-      "checked": "2026-12-24T01:59:19.285Z"
+      "checked": "2026-12-24T08:59:03.392Z"
     },
     {
       "number": 10,
@@ -5814,7 +5809,7 @@
       "source": "https://www.youtube.com/@HTBnews/live",
       "videoId": "tvgbZZYS4Nk",
       "programmeTitle": "【北海道ニュース24〜HTBニュースLIVE】北海道で起きた事件や事故、災害などを24時間配信中！",
-      "checked": "2026-12-24T01:59:34.531Z",
+      "checked": "2026-12-24T08:59:19.940Z",
       "youtubeChannelId": "UCSWOnDD1KIriGmyQ7SgNA4A"
     },
     {
@@ -5825,7 +5820,7 @@
       "source": "https://www.youtube.com/@RKBnews/live",
       "videoId": "-LMD8BLA8PY",
       "programmeTitle": "RKB NEWS 24 @ 福岡＆佐賀の最新情報をいつも24時間配信 FUKUOKA/HAKATA/SAGA",
-      "checked": "2026-12-24T01:59:35.928Z",
+      "checked": "2026-12-24T08:59:20.599Z",
       "youtubeChannelId": "UCgrmHAblzN-QzMMgl2oNRog"
     },
     {
@@ -5836,7 +5831,7 @@
       "source": "https://www.youtube.com/@mbsnews/live",
       "videoId": "5sJbHWurzg0",
       "programmeTitle": "【LIVE】大阪・伊丹空港ライブカメラ　飛行機の離着陸や空港の様子は？ OSAKA  Itami Airport【生配信】",
-      "checked": "2026-12-24T01:59:35.821Z",
+      "checked": "2026-12-24T08:59:20.960Z",
       "youtubeChannelId": "UCkKJhKO73xF1pK5h9R82ZGQ"
     },
     {
@@ -6013,7 +6008,7 @@
         },
         {
           "id": "cYfY0e2U9Zs",
-          "title": "\"Asami Kumakiri's Retro Stroll\" #8 [Chichibu Railway Mitsumineguchi Station / Okumiya Summit] Ove...",
+          "title": "「熊切あさ美のレトロぶらり旅」#8【秩父鉄道　三峰口駅・奥宮山頂】鉄の階段や鎖付きの岩場を越えて遂に山頂の奥宮へ…大パノラマに疲れも吹き飛びます♪",
           "seconds": 271
         },
         {
@@ -6178,7 +6173,7 @@
         },
         {
           "id": "XRkqn3WvCAU",
-          "title": "「熊切あさ美のレトロぶらり旅」#5【秩父鉄道　三峰口駅】SL転車台公園で珍しい転車台と対面／秩父発祥の名物・わらじカツ丼を絶景を眺めながら味わう",
+          "title": "\"Asami Kumakiri's Retro Stroll\" #5 [Chichibu Railway, Mitsumineguchi Station] Encountering a rare...",
           "seconds": 271
         },
         {
@@ -6338,7 +6333,7 @@
         },
         {
           "id": "p2ciDwDr9O8",
-          "title": "\"Asami Kumakiri's Retro Stroll\" #2 [Choshi Electric Railway, Kasagami-Kurose Station] Enjoy Chosh...",
+          "title": "「熊切あさ美のレトロぶらり旅」#2【銚子電気鉄道　笠上黒生駅】江戸時代から400年伝わる伝承織物・銚子ちぢみ／生マグロを使った豪華海鮮丼を堪能！",
           "seconds": 271
         },
         {
@@ -6992,7 +6987,7 @@
           "seconds": 271
         }
       ],
-      "checked": "2026-12-24T01:59:24.285Z"
+      "checked": "2026-12-24T08:59:07.703Z"
     },
     {
       "number": 15,
@@ -8903,7 +8898,7 @@
         },
         {
           "id": "ivFU6BCu9Es",
-          "title": "The Cycle of Happiness Found in Nagano: Designer Midori Sanada's Diary | \"Traveling Diary,\" A Doc...",
+          "title": "長野で見つけた幸せの循環/デザイナー・真田緑さんの日記｜暮らしを見つめるドキュメント「旅する日記」",
           "seconds": 651
         },
         {
@@ -8993,7 +8988,7 @@
         },
         {
           "id": "0F85rY3IDlA",
-          "title": "Living with the Mountains, Working with the Mountains: A Diary by Designer Midori Sanada | \"Trave...",
+          "title": "山のある暮らし、山のある仕事/デザイナー・真田緑さんの日記｜暮らしを見つめるドキュメント「旅する日記」",
           "seconds": 993
         },
         {
@@ -10317,7 +10312,7 @@
           "seconds": 181
         }
       ],
-      "checked": "2026-12-24T01:59:27.024Z"
+      "checked": "2026-12-24T08:59:08.445Z"
     },
     {
       "number": 16,
@@ -10327,7 +10322,7 @@
       "source": "https://www.youtube.com/@tokyomxnews9813/live",
       "videoId": "CS9Nv_ncHqc",
       "programmeTitle": "【LIVE】TOKYO MX 報道局 24時間配信",
-      "checked": "2026-12-24T01:59:35.790Z",
+      "checked": "2026-12-24T08:59:20.943Z",
       "fallbackProgrammes": [
         {
           "id": "ONusYkdgAUY",
@@ -10386,7 +10381,7 @@
         },
         {
           "id": "6RC3dYGlxJU",
-          "title": "Tokyo Governor Koike once again fiercely refutes calls for \"correcting tax inequality,\" expressin...",
+          "title": "小池都知事「税の偏在是正」に再び猛反論…東京のサービス縮小を懸念　地方交付税制度は「構造的な問題」",
           "seconds": 150
         },
         {
@@ -10511,7 +10506,7 @@
         },
         {
           "id": "zRdBwtZUa98",
-          "title": "伊豆諸島・新島　収穫ピーク「あめりか芋」で紡がれる絆　高校3年生が育てた芋が焼酎に",
+          "title": "Niijima Island, Izu Islands: Bonds forged through the peak harvest of \"American sweet potatoes\" -...",
           "seconds": 180
         },
         {
@@ -10546,27 +10541,27 @@
         },
         {
           "id": "Rzq4w0azdb8",
-          "title": "【Wake Up 7】トレトピ！　企業推し活で新商品開発!?",
+          "title": "【Wake Up 7】 Trend Topics! Developing New Products Through Corporate Fandom!?",
           "seconds": 418
         },
         {
           "id": "JCKT6Ip6ncs",
-          "title": "来年スタート こどもNISA 何が変わる？【家計ラボ】",
+          "title": "Starting Next Year: What's Changing with the Junior NISA?【Household Finance Lab】",
           "seconds": 212
         },
         {
           "id": "rvJgQ6NApkQ",
-          "title": "自民が税制改正へ本格議論開始　「偏在是正」では“東京vs地方”党内でも溝が浮き彫りに",
+          "title": "LDP Begins Formal Tax Reform Discussions: \"Regional Tax Redistribution\" Exposes \"Tokyo vs. Region...",
           "seconds": 147
         },
         {
           "id": "uUju6P6bduk",
-          "title": "都内各地で12月中旬並みの冷え込み　おでん需要アップ、気温乱高下で冬野菜の生育にダメージ",
+          "title": "Mid-December Chill Hits Tokyo: Oden Demand Rises as Temperature Swings Damage Winter Crops",
           "seconds": 273
         },
         {
           "id": "4aJEycp5Gck",
-          "title": "進む“若者の献血離れ”に…大学生が挑む“きっかけ作り”「若いうちの最初の一歩が大切」",
+          "title": "Tackling the \"Youth Blood Donation Gap\": A College Student’s Initiative to Take That First Step",
           "seconds": 206
         },
         {
@@ -10576,7 +10571,7 @@
         },
         {
           "id": "MUFZUcNT-kA",
-          "title": "飲酒量増える年末年始…東京都がアルコール問題啓発イベント「必要な支援につながれば」",
+          "title": "Alcohol Consumption Increases During the Holidays: Tokyo Hosts Awareness Event to Connect People ...",
           "seconds": 137
         },
         {
@@ -10596,7 +10591,7 @@
         },
         {
           "id": "dvJ4G_p2wqc",
-          "title": "新宿区長選　4人が立候補、現職に新人3人が挑む　民泊規制も争点に",
+          "title": "Shinjuku Mayoral Election: 4 Candidates Run, 3 Newcomers Challenge Incumbent; Short-term Rental R...",
           "seconds": 223
         },
         {
@@ -10611,7 +10606,7 @@
         },
         {
           "id": "p_WmsGZCQGo",
-          "title": "全国で相次ぐ“役所の窓口時間短縮”　大田区では来年度から実施…現状は？　墨田区は去年から…成果は",
+          "title": "\"Shorter office hours\" are spreading nationwide: Ota Ward to implement next fiscal year… What is ...",
           "seconds": 374
         },
         {
@@ -10621,7 +10616,7 @@
         },
         {
           "id": "T-wig5XLC4M",
-          "title": "都内の“特殊詐欺被害”ハイペース…9月末までに約544億円　『ニセ警察詐欺』ゲーム体験で被害防止へ",
+          "title": "\"Special fraud\" cases in Tokyo are increasing rapidly...approximately 54.4 billion yen by the end...",
           "seconds": 243
         },
         {
@@ -10631,7 +10626,7 @@
         },
         {
           "id": "G6bcpqtkQu4",
-          "title": "「119番の日」高尾山で大規模消防演習、俳優・要潤さんが一日消防署長に　人命救助・消火手順を確認",
+          "title": "Large-scale fire drill held at Mount Takao on \"119 Day,\" actor Jun Kaname serves as honorary fire...",
           "seconds": 190
         },
         {
@@ -10641,7 +10636,7 @@
         },
         {
           "id": "jHGZIwMBomE",
-          "title": "【Wake Up 7】トレトピ！人気上昇中！ロボットアトラクション",
+          "title": "【Wake Up 7】Trend Topics! Trending Now! Robot Attractions",
           "seconds": 435
         },
         {
@@ -10651,12 +10646,12 @@
         },
         {
           "id": "IDEq5zLNBeI",
-          "title": "急成長！アミューズメント市場　定番“進化”＆被災地支援も　推し活・インバウンドが後押し",
+          "title": "Rapid Growth! The Amusement Market: Classic Games \"Evolve,\" Disaster Relief Initiatives, and the ...",
           "seconds": 207
         },
         {
           "id": "AnhUXVS7uvg",
-          "title": "2027年の「福袋」…物価高対策で“サブスク”“値下げ”　「ひつじ」にちなんだ体験型福袋も",
+          "title": "2027 \"Lucky Bags\": Subscription Models and Price Cuts to Tackle Inflation—Plus \"Sheep\"-Themed Exp...",
           "seconds": 165
         },
         {
@@ -10681,12 +10676,12 @@
         },
         {
           "id": "FgALzxkl8B8",
-          "title": "冬の電気料金が過去最高水準に ガス代値上がり…補助終了でクリーニング店は苦慮【家計ラボ】",
+          "title": "Winter electricity rates hit record highs; rising gas prices and the end of subsidies leave dry c...",
           "seconds": 179
         },
         {
           "id": "OQDBJFcsuw4",
-          "title": "消費税減税で“収入減”となる農林漁業者への給付で論戦　費用2000億円も…具体案示されず、財政負担拡大の懸念",
+          "title": "Debate Over Benefits for Farmers and Fishermen Facing \"Income Loss\" from Consumption Tax Cut: ¥20...",
           "seconds": 133
         },
         {
@@ -10696,32 +10691,32 @@
         },
         {
           "id": "klK_V9OrhrY",
-          "title": "2年間の消費税減税後の“7％増税”は「すごく痛手」　スーパーの有名社長“現場の声”訴え",
+          "title": "\"A 7% Tax Hike After Two Years of Consumption Tax Cuts Is a Huge Blow\": Famous Supermarket CEO Vo...",
           "seconds": 248
         },
         {
           "id": "SDhICXoXu-4",
-          "title": "2年連続中止の『江東花火大会』開催時期の変更を検討…天候リスクを考慮　「時期変更でも開催して」望む声",
+          "title": "Koto Fireworks Festival to Consider Changing Date After Two Straight Cancellations Due to Weather...",
           "seconds": 201
         },
         {
           "id": "aZrMRICRdpc",
-          "title": "ジャーナリスト堀潤現地取材【スーダン内戦「金」が武装勢力の資金源に】「堀潤 Live Junction」Newglobal",
+          "title": "Journalist Jun Hori's On-site Report: [Sudan Civil War: \"Gold\" as a Funding Source for Armed Grou...",
           "seconds": 231
         },
         {
           "id": "a1eLxkk93Iw",
-          "title": "“情報管理の要”デジタル庁でも情報漏えいか　佐川急便で最大5323万件、東京都の事業でも…",
+          "title": "Data breaches suspected even at the Digital Agency, a key information management hub; up to 53.23...",
           "seconds": 223
         },
         {
           "id": "6aC3ssTal9A",
-          "title": "【Wake Up 7】トレトピ！広がりをみせる　「最新カスタマイズ」",
+          "title": "【Wake Up 7】 Trend Topics! The Growing World of Latest Customizations",
           "seconds": 469
         },
         {
           "id": "qFKdilvDwjE",
-          "title": "AI進化でサイバー攻撃が拡大…“カメラ”乗っ取りも　警視庁がインフラ事業者と緊急会議、江戸川区は窓口設置",
+          "title": "Cyberattacks Escalate Due to AI Advancements… Including Camera Hacking; Metropolitan Police Hold ...",
           "seconds": 288
         },
         {
@@ -10731,7 +10726,7 @@
         },
         {
           "id": "4hPHZZ3e5wM",
-          "title": "お正月の餅がピンチ？コメ安なのにもち米高騰【家計ラボ】",
+          "title": "New Year's mochi in trouble? Glutinous rice prices stay high despite falling rice costs [Househol...",
           "seconds": 182
         },
         {
@@ -10751,33 +10746,33 @@
         },
         {
           "id": "zzvyF8XWB7U",
-          "title": "スーパーよりお得？注目の”食材ゲット型”ゲーム【家計ラボ】",
+          "title": "Cheaper than the Grocery Store? The Trending \"Food-Prize\" Arcade Games [Household Budget Lab]",
           "seconds": 195
         },
         {
           "id": "dxRQhFIINP0",
-          "title": "タイムズカーやJR東日本などで相次ぐ情報漏えい　直近2週間で「約6000万件」の異常事態…背景にAIの悪用か",
+          "title": "Wave of Data Breaches at Times Car, JR East, and Others: An Alarming \"60 Million\" Leaked Records ...",
           "seconds": 229
         },
         {
           "id": "cqYhLHjl0fc",
-          "title": "小池知事が初のリニア試乗、早期開業に期待「社会に変革をもたらす」　品川では工事中断など課題も…",
+          "title": "Governor Koike takes the first test ride on the maglev train, expressing hope for its early openi...",
           "seconds": 217
         },
         {
           "id": "_8xGmgY8T34",
-          "title": "相次ぐクマ出没…東京都が緊急銃猟の訓練を初開催　狙いは“連携強化”",
+          "title": "Frequent Bear Sightings: Tokyo Holds First-Ever Emergency Hunting Drill to Strengthen Coordination",
           "seconds": 157
         }
       ],
-      "fallbackChecked": "2026-12-24T01:59:29.588Z",
+      "fallbackChecked": "2026-12-24T08:59:09.930Z",
       "youtubeChannelId": "UCJf85jSgFayOSsZfJ051ZKw"
     },
     {
       "number": 17,
       "title": "世界と暮らし",
       "kind": "recorded",
-      "checked": "2026-12-23T02:34:36.548Z",
+      "checked": "2026-12-24T08:59:11.533Z",
       "programmes": [
         {
           "id": "_cA5Ig3TRQU",
@@ -16951,6 +16946,12 @@
           "title": "気づけば夢中に！身近な野鳥たちのほっこりする姿",
           "seconds": 1553,
           "topic": "nature"
+        },
+        {
+          "id": "LFj4J67uLeA",
+          "title": "#031　この半期で、ニッポン手仕事図鑑では何が起こった？┃年内最終放送！10大ニュースふりかえり",
+          "seconds": 1241,
+          "topic": "craft"
         }
       ]
     }
