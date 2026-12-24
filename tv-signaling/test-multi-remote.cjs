@@ -29,10 +29,10 @@ async function command(q,id,action,channel){await q.evaluate(m=>remoteCommand(m)
  const c=await pair(p,z,true);assert.notEqual(c.id,a.id);assert.notEqual(c.key,a.key);await p.waitForFunction(()=>document.querySelector('#publicPairOpen').textContent==='2 remotes connected',{},wait);
  assert.equal(await p.evaluate(()=>JSON.parse(localStorage.getItem('konandai.rtc.pairs.v2')).length),2);
  console.log('PASS second remote paired while original remained connected');
- await p.evaluate(()=>{runControl('channel',19);runControl('up');if(selected!==1)throw Error('wrap up');runControl('down');if(selected!==19)throw Error('wrap down');runControl('channel',3);numberTune('1');numberTune('7');if(selected!==17||document.querySelectorAll('#channels .channel').length!==19)throw Error('guide or keyboard');});await command(q,1,'channel',8);await state(q,{ack:1,channel:8});await state(z,{ack:0,channel:8});
- await command(z,1,'channel',17);await state(z,{ack:1,channel:17});await state(q,{ack:1,channel:17});assert.equal(await p.evaluate(()=>catalog[16].title),'世界と暮らし');
+ await p.evaluate(()=>{runControl('channel',19);runControl('up');if(selected!==1)throw Error('wrap up');runControl('down');if(selected!==19)throw Error('wrap down');runControl('channel',3);numberTune('1');numberTune('7');if(selected!==17||document.querySelectorAll('#channels .channel').length!==19)throw Error('guide or keyboard');});await command(q,1,'channel',18);await state(q,{ack:1,channel:18});await state(z,{ack:0,channel:18});
+ await command(z,1,'channel',19);await state(z,{ack:1,channel:19});await state(q,{ack:1,channel:19});assert.equal(await p.evaluate(()=>catalog[16].title),'世界と暮らし');
  await command(q,2,'standby');await state(q,{ack:2,standby:true});await state(z,{ack:1,standby:true});
- console.log('PASS CH17 guide, wrap, keyboard, dual remote selection and standby');
+ console.log('PASS CH18/19 guide, wrap, keyboard, dual remote selection and standby');
  await open(p);await p.locator('#publicPairAdd').click();await p.waitForFunction(()=>/^\d{4}$/.test(document.querySelector('#publicPairCode').textContent),{},wait);
  await p.locator('#publicPairDialog .guideHead button').click();await command(z,2,'volumeDown');await state(z,{ack:2});await state(q,{ack:2});
  console.log('PASS cancelling a third pairing leaves both remote connections working');
