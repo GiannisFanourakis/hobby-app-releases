@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "version": 19,
+  "version": 20,
   "minHost": 1,
   "files": [
     {
       "name": "index.html",
-      "size": 5669,
-      "sha256": "c06a24093f3bcb69c42532ad4742d91052e296e7d5864132e48f4301c85d6188"
+      "size": 6946,
+      "sha256": "e1ad6c0b575f4a0fd1de94f6060b39753224ea52127028919ed766a972ec6f15"
     },
     {
       "name": "player.js",
-      "size": 27443,
-      "sha256": "169c390a25048554c9612002359a31fd0c08f37c30100e21aa85256229e7e24a"
+      "size": 29214,
+      "sha256": "d0701ab4181c70b9615310a960bf0e88b7232b9f213654ddc3dc88ac615d4351"
     },
     {
       "name": "appliance.js",
-      "size": 26684,
-      "sha256": "72b6f2798285bf1470f0c7407f2c6cb2555d07b385ea2ede29ef5cd7df7281ac"
+      "size": 47705,
+      "sha256": "f89d7fe6bed14630f943c963116af0b081d441a41be4f80792386150e7d7851e"
     },
     {
       "name": "style.css",
-      "size": 11012,
-      "sha256": "d52efad48c91683d8c53bfe867213b1d28feb979cb028d25b9d0a4e5d6380b26"
+      "size": 20367,
+      "sha256": "7ecd94cfb83e4ab8d1616d22b18e77c29eee034ade5b15a8430b7227f6c40e2f"
     },
     {
       "name": "channels.json",
-      "size": 683183,
-      "sha256": "2a38b3abbf5085e391d3fd5a2c440a474bd298d8ae3722e68660ad574e62ba63"
+      "size": 701744,
+      "sha256": "66115fc7052fc9e93da352a5b69e32b4e9eb4bf5d642c0125b44dc36bea5ab88"
     },
     {
       "name": "hls.light.min.js",

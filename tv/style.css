@@ -55,3 +55,143 @@ html.cursor-idle #menuToggle:not([aria-expanded="true"]):not(:focus-visible){opa
 #publicPairList .publicPairRow span{flex:1;overflow-wrap:anywhere}
 
 #comfort{display:grid;gap:1rem;margin:1rem 0;font-size:1.15rem}#comfort select,#comfort button{font:inherit;padding:.45rem}#comfort input{width:1.35rem;height:1.35rem;vertical-align:middle}#channels .upNext{color:#ffd593}#channels .upNext[hidden]{display:none}#channels .channel{height:auto}
+
+/* Living-room guide. Gold identifies the browsed channel, the dot indicates playback. */
+.dualClock,.dualClock>span{display:flex;align-items:baseline;gap:.45em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dualClock{column-gap:1.55em;font-size:clamp(15px,1.35vw,25px)}
+.dualClock>span>span{font-size:.92em;color:#e3ddcf}
+.dualClock strong{font-size:1.35em;color:#fff}
+.dualClock>span:first-child strong{color:#ffcf77}
+#clock{display:grid;font-size:clamp(14px,1.25vw,24px);gap:0;line-height:1.25;margin-right:65px}
+#clock>span{justify-content:flex-end}
+#guide{
+ --gold:#ffd183;--muted:#c9c7c1;--rule:#434347;
+ width:min(96vw,1900px);max-width:96vw;height:94vh;height:94dvh;max-height:94vh;max-height:94dvh;
+ margin:auto;padding:0;border:1px solid #605c55;border-radius:13px;
+ background:#191a1d;color:#fffaf0;overflow:hidden;font-size:clamp(15px,1.32vw,24px)
+}
+#guide[open]{display:flex;flex-direction:column}
+#guide::backdrop{background:#070809c9}
+#guide button{border:0;font-weight:600;background:#323236;padding:.45em .82em;min-height:44px}
+#guide :is(button,a,summary,[tabindex]):focus-visible{outline:3px solid #ffdc97;outline-offset:-3px}
+#guide button:disabled{opacity:.42}
+#guide .guideHead{margin:0;padding:.65em 1.15em;border-bottom:1px solid var(--rule);gap:1em}
+#guideTitle{font-size:1.55em;letter-spacing:.06em}
+#guideClose{background:none;border:1px solid #636267}
+#guideClose span{margin-left:.4em;font-size:1.2em}
+.guideBody{flex:1;display:grid;grid-template-columns:31% minmax(0,1fr);min-height:0;min-width:0}
+#guide #channels,#guideRows,#guideDates{overflow:auto;overscroll-behavior:contain;scrollbar-color:#86817a #222327}
+#guide #channels{background:#1e1f22;align-content:start;display:flex;flex-direction:column;gap:0;border-right:1px solid var(--rule)}
+#guide #channels .channel{background:none;border:none;position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);flex:none;gap:.85em;border-radius:0;padding:.95em 1.15em;font-size:1em;box-shadow:inset 0 -1px var(--rule)}
+#guide #channels .channel[aria-pressed=true]{background:#3f3527;box-shadow:inset 5px 0 var(--gold)}
+#guide #channels .channel strong{font-size:1.3em;align-self:start;color:var(--gold)}
+#guide #channels .channel[aria-current=true] strong:after{content:"視聴中";display:block;width:max-content;font-size:.55em;letter-spacing:.03em;color:#ffdb91;margin-top:.3em}
+#guide #channels .channel span{font-size:1.13em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#guide #channels .channel small{display:block;color:#dbd9d4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.85em}
+#guide #channels .channel small.upNext{color:#f9ce87}
+#schedule{min-width:0;min-height:0;display:flex;flex-direction:column}
+.guideStationRow,#guideDates,#guideTools,#guideHelp{display:flex;align-items:center;gap:.55em}
+.guideStationRow{padding:.8em 1.1em .62em;justify-content:space-between}
+#guideStation{margin:0;font-size:1.32em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#guide #tuneGuide{background:var(--gold);color:#241b0e;flex:none}
+#guideDates{margin:0 1.1em;gap:.3em;flex:none;border-bottom:1px solid var(--rule)}
+#guideDates .dateButton{padding:.52em .25em;flex:1;white-space:nowrap;color:var(--muted);background:none;border-radius:0;font-size:.97em}
+#guideDates .dateButton[aria-pressed=true]{color:var(--gold);box-shadow:inset 0 -3px var(--gold)}
+#guideTools{padding:.6em 1.1em}
+#guideTools button{font-size:.93em;min-width:3.8em}
+#guideDay{flex:1;text-align:center;color:#e7dfd1;font-weight:600}
+#guideRows{position:relative;min-height:0;flex:1;border-top:1px solid var(--rule);overflow-anchor:none}
+.guideEntry{display:grid;grid-template-columns:minmax(16em, auto) minmax(0,1fr);padding:.9em 1.1em;gap:1.2em;align-items:start;border-bottom:1px solid var(--rule)}
+.guideEntry.onNow{background:#302b24}
+.guideTime{font-variant-numeric:tabular-nums;line-height:1.65}
+.guideTime>div{display:flex;align-items:baseline;gap:.48em}
+.guideTime .zone0{font-weight:700;color:var(--gold)}
+.guideTime .zone1{color:#e5e1d8}
+.zoneLabel{font-size:.86em;width:4em;flex:none}
+.range{white-space:nowrap}
+#guide h4{font-size:1.17em;line-height:1.45;margin:0;overflow-wrap:anywhere;letter-spacing:.01em}
+.programmeTags{display:flex;align-items:center;flex-wrap:wrap;gap:.55em;color:var(--muted);font-size:.9em;margin-bottom:.3em}
+.nowTag,.liveTag{color:#201910;background:var(--gold);padding:.08em .52em;border-radius:4px}
+.nextTag{color:var(--gold)}
+.progress{display:block;height:.38em;width:100%;margin-top:.65em;accent-color:var(--gold);border:0;appearance:none;border-radius:2px;overflow:hidden}
+.progress::-webkit-progress-value{background:var(--gold)}
+.progress::-webkit-progress-bar{background:#665c4d}
+#guideNote{padding:.6em 1.3em;font-size:.85em;color:var(--muted);border-top:1px solid var(--rule);margin:0}
+#guideNote:empty{display:none}
+#guideHelp{padding:.75em 1.25em;gap:2em;border-top:1px solid var(--rule);color:#fff3dc;font-size:.92em}
+#guide #guideOther{font-size:.84em;padding:.35em 1em;color:var(--muted);align-self:flex-end;position:absolute;bottom:.4em;right:.4em}
+#guideOther summary{cursor:pointer}
+#guide #guideOther[open]{background:#28282b;padding:1.3em;max-height:70%;overflow:auto;width:min(38em,95%);border:1px solid #636265;border-radius:12px;box-shadow:0 6px 40px #000b}
+#guideOther[open] summary{font-weight:bold;color:white}
+.liveGuide{padding:1.15em;background:#28282a}
+.liveGuide h4{margin-top:.7em!important}
+.liveGuide p{color:var(--muted);margin:.65em 0}
+#guide .otherHead{margin:1em;font-size:1em;color:var(--muted)}
+#guide .otherShow{display:flex;flex-wrap:wrap;text-align:left;width:100%;gap:.3em .8em;justify-content:space-between;padding:.9em 1.1em;background:none;border-bottom:1px solid var(--rule);border-radius:0}
+.otherStation{color:var(--gold)}
+.otherTime{font-weight:500;font-variant-numeric:tabular-nums;color:#ddd9d2}
+.otherName{display:block;flex-basis:100%;line-height:1.5;overflow-wrap:anywhere}
+@media(hover:hover){#guide button:not(:disabled):hover,#guide #channels button.channel:hover{background:#4b4030;color:#ffdda0}#guide #tuneGuide:hover{background:#ffdfaa;color:#191815}}
+@media(max-width:1100px){
+ #guideClock{display:grid;gap:0;line-height:1.25}
+ #guideClock>span{justify-content:flex-end}
+ #guideHelp{font-size:.82em;gap:1em}
+ .guideEntry{grid-template-columns:minmax(14.8em,auto) minmax(0,1fr);gap:.65em}
+ #guide .guideTime{font-size:.95em}
+}
+@media(max-width:900px){
+ #guide{width:98vw;max-width:98vw;height:97vh;height:97dvh;max-height:97vh;max-height:97dvh}
+ .guideBody{grid-template-columns:27% minmax(0,1fr)}
+ #guide .guideHead{padding:.45em .85em}
+ #guide #channels .channel{display:block;padding:.72em .85em}
+ #guide #channels .channel strong{font-size:1em;float:left;margin-right:.5em}
+ #guide #channels .channel[aria-current=true] strong:after{display:none}
+ #guide #channels .channel[aria-current=true] strong:before{content:"● ";font-size:.75em}
+ #guide #channels .channel span{font-size:1em;display:block}
+ #guide #channels .channel small.upNext{display:none}
+ #guide #guideHelp{font-size:.78em;gap:.8em}
+ #guide #guideOther:not([open]){font-size:0}
+ #guide #guideOther:not([open]) summary:after{content:'その他';font-size:13px;padding:8px;display:inline-block}
+}
+@media(max-width:740px){
+ .guideBody{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+ #guide #channels{flex-direction:row;max-height:65px;border-bottom:1px solid var(--rule)}
+ #guide #channels .channel{display:flex;gap:.25em;padding:.55em .75em;box-shadow:none;border-right:1px solid var(--rule)}
+ #guide #channels .channel strong{align-self:center}
+ #guide #channels .channel[aria-pressed=true]{box-shadow:inset 0 -3px var(--gold)}
+ #guide #channels .channel small{display:none}
+ #guideHelp{display:none}
+ #guide #guideOther:not([open]){position:static;align-self:flex-start}
+ #guide #guideOther:not([open]) summary:after{padding:5px 12px}
+ #guideStation{font-size:1.1em}
+ .guideStationRow,#guideTools{padding:.35em .55em}
+ #guideDates{margin:0 .45em}
+ #guideTools{gap:.4em}
+ #guideTools button{padding:.35em .6em;min-width:2.9em}
+ #guideDay{font-size:.85em}
+ #guideNote{font-size:.76em;padding:.45em .8em}
+ #guide .guideHead{gap:.25em;padding:.5em .7em}
+ #guideTitle{font-size:1.15em}
+ #guideClose{font-size:.85em;padding:.35em .7em}
+ #guideClose span{display:none}
+ #guideClock{font-size:clamp(11px,3.2vw,14px)}
+ #guideDates .dateButton{min-width:4.7em;font-size:.89em}
+ #clock{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;margin:0;font-size:clamp(11px,2.7vw,15px);column-gap:.6em}
+ .channelIdentity{margin-right:55px;grid-column:1/-1}
+}
+@media(max-width:575px){
+ .guideEntry{grid-template-columns:1fr;gap:.45em;padding:.9em .8em}
+ .guideTime{display:flex;flex-wrap:wrap;column-gap:1em}
+ .guideTime .zone0,.guideTime .zone1{font-size:.92em}
+ .zoneLabel{width:auto}
+ .programmeTags{font-size:.83em}
+ #guide h4{font-size:1.08em}
+}
+@media(max-height:520px){
+ #guide #guideHelp,#guide #guideNote,#guide #guideOther:not([open]){display:none}
+ #guide .guideHead{padding:.15em .6em}
+ #guide #channels .channel{padding:.35em .7em}
+ #guide .guideStationRow,#guideTools{padding:.15em .55em}
+ #guide button{min-height:35px;font-size:.9em}
+ #guide #guideClock{display:flex;font-size:12px;column-gap:.9em;flex-wrap:wrap}
+}

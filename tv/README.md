@@ -26,3 +26,13 @@ Language counts in the catalogue audit use default track metadata, explicit subt
 Playback errors are retained locally for up to 200 events and pruned after seven days on write. Two recent availability errors (100, 101 or 150) deprioritise a recording for 24 hours where alternatives exist.
 
 Channels 18 and 19 use the sports array in channels.json so older clients can read the original 17 channels. These are curated recordings, not live feeds. Only add videos tested in the embedded player.
+
+## TV guide and clocks (release 20)
+
+Open 番組表 on the remote or press G. Selecting a station in the list previews its schedule without interrupting playback. CH +/− moves through stations, 情報 advances a page, 前のCH goes back a page, and ▶ watches the selected station. 番組表 closes the guide. Channel numbers still tune directly. Keyboard arrows select stations (up/down) and pages (left/right), [ and ] change the Athens date, Home returns to now, Enter watches and Escape closes.
+
+The seven date tabs use Athens calendar days. Both the programme rows and the information banner show local dates and 24-hour times for Europe/Athens and Asia/Tokyo. Recorded times are projections from the playlist, including known availability skips and the current playback position. Retuning, interruptions, changed catalogues and live recovery can change the times. English-language distributor titles with known Japanese equivalents are localized for display only.
+
+NHK World Premium listings come from https://nhkworldpremium.com/ja/schedules. The timetable can be refreshed via tv/nhk-guide.cjs independently of the 11-file TV bundle. The app only shows dated entries within that published window. It never uses a domestic NHK schedule for the overseas feed. Unscheduled streams show the current title if known and upcoming options on other stations. No browser dependency is installed on the TV.
+
+Run node tv/test-nhk-guide.cjs and node tv/test-guide.cjs. For Edge set CHROME_CHANNEL=msedge. PLAYWRIGHT_MODULE can point to an existing Playwright installation. TV_TEST_ROOT optionally tests an immutable release directory. To refresh the feed manually, run node tv/nhk-guide.cjs from the repository root.

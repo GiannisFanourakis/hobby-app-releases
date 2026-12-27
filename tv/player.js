@@ -32,7 +32,7 @@ function audio(delta,toggleMute=false){if(standby)return;if(toggleMute){muted=au
 function power(){if(!catalog.length)return;if(!standby){standby=true;$('enableSound').hidden=true;++run;persist();clearTimeout(digitTimer);pendingDigit='';dispose();$('empty').hidden=true;$('notice').hidden=true;hideVolume();$('osd').classList.remove('visible');if($('guide').open)$('guide').close();if($('settingsDialog').open)$('settingsDialog').close();hideControls();document.body.dataset.standby='true';$('power').textContent='電源オン';}else{standby=false;document.body.dataset.standby='false';$('power').textContent='電源オフ';tune(selected,true);}}
 function userTune(n){clearTimeout(digitTimer);pendingDigit='';tune(n,true);}
 function numberTune(digit){clearTimeout(digitTimer);if(pendingDigit){const n=Number(pendingDigit+digit);pendingDigit='';if(n>=1&&n<=catalog.length)userTune(n);return;}if(digit==='1'){pendingDigit='1';digitTimer=setTimeout(()=>{pendingDigit='';userTune(1);},650);return;}if(digit==='0')userTune(previousChannel);else userTune(Number(digit));}
-function runControl(action,value){switch(action){case 'channel':userTune(value);break;case 'up':userTune(selected+1);break;case 'down':userTune(selected-1);break;case 'back':userTune(previousChannel);break;case 'volumeUp':audio(10);break;case 'volumeDown':audio(-10);break;case 'mute':audio(0,true);break;case 'power':power();break;case 'standby':if(!standby)power();break;case 'wake':if(standby)power();break;case 'playPause':if(!standby)playToggle();break;case 'retry':if(!standby)userTune(selected);break;case 'guide':if(!standby){if($('guide').open)$('guide').close();else openGuide();}break;case 'info':if(!standby)showOsd();break;case 'fullscreen':if(!standby)$('full').click();break;case 'settings':if(!standby)openSettings();break;}}
+function runControl(action,value){if($('guide').open&&guideCommand(action))return;switch(action){case 'channel':userTune(value);break;case 'up':userTune(selected+1);break;case 'down':userTune(selected-1);break;case 'back':userTune(previousChannel);break;case 'volumeUp':audio(10);break;case 'volumeDown':audio(-10);break;case 'mute':audio(0,true);break;case 'power':power();break;case 'standby':if(!standby)power();break;case 'wake':if(standby)power();break;case 'playPause':if(!standby)playToggle();break;case 'retry':if(!standby)userTune(selected);break;case 'guide':if(!standby){if($('guide').open)$('guide').close();else openGuide();}break;case 'info':if(!standby)showOsd();break;case 'fullscreen':if(!standby)$('full').click();break;case 'settings':if(!standby)openSettings();break;}}
 
 function setStatus(s){$('status').textContent=s;}
 function notice(s){$('notice').textContent=s;}
@@ -108,7 +108,7 @@ function scheduled(c,at=Date.now()){
  cycles.set(rows,{start,list});
  return list;
 }
-function renderChannels(){const div=$('channels');div.replaceChildren();for(const c of catalog){const b=document.createElement('button');b.className='channel';b.dataset.channel=c.number;b.setAttribute('aria-current',String(c.number===selected));const n=document.createElement('strong');n.textContent=String(c.number).padStart(2,'0');const t=document.createElement('span');t.textContent=c.title;b.append(n,t);b.addEventListener('click',()=>runControl('channel',c.number));div.append(b);}}
+function renderChannels(){const div=$('channels');div.replaceChildren();for(const c of catalog){const b=document.createElement('button');b.className='channel';b.dataset.channel=c.number;b.setAttribute('aria-current',String(c.number===selected));const n=document.createElement('strong');n.textContent=String(c.number).padStart(2,'0');const t=document.createElement('span');t.textContent=c.title;b.append(n,t);b.addEventListener('click',()=>browseStation(c.number));div.append(b);}}
 function renderTitle(){const c=state();if(!c)return;$('number').textContent=String(c.number).padStart(2,'0');$('station').textContent=fallbackActive&&c.number===16?c.title.replace('（ライブ）','（録画）'):c.title;$('mode').textContent=isRecorded(c)?'録画':'ライブ';$('programme').textContent=slot?.item.title||c.programmeTitle||'';for(const b of $('channels').children)b.setAttribute('aria-current',String(Number(b.dataset.channel)===selected));const a=$('official');let url=slot?'https://www.youtube.com/watch?v='+slot.item.id:c.source;try{const u=new URL(url);if(u.protocol==='https:'&&['www.youtube.com','masterpl.hls.nhkworld.jp'].includes(u.hostname)){a.href=url;a.hidden=false;}else a.hidden=true;}catch{a.hidden=true;}}
 function dispose(keepYT=false){clearTimeout(timer);clearTimeout(playbackTimer);clearTimeout(recoveryTimer);timer=null;playbackTimer=null;recoveryTimer=null;lastPosition=null;stalledSince=0;goodSince=0;if(yt&&!keepYT){const old=yt;yt=null;ytReady=false;ytRequest=null;try{old.destroy()}catch{}}if(hls){hls.destroy();hls=null;}if(video){video.pause();video.removeAttribute('src');video.load();video=null;}if(!keepYT||!yt)$('videoSlot').replaceChildren();setPlaying(false);}
 function recordHealth(channel,videoId,code,at=Date.now()){try{const key='konandai.web.health';let rows=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(rows))rows=[];rows=rows.filter(x=>x&&Number.isFinite(x.at)&&x.at>at-7*86400000);rows.push({channel,videoId,code,at});localStorage.setItem(key,JSON.stringify(rows.slice(-200)));}catch{}}
@@ -218,7 +218,50 @@ async function recover(id){if(!canRecover(id)||document.hidden||recoveryRun===id
 setInterval(()=>{if(!canRecover(run)||document.hidden||recoveryRun===run||recoveryTimer){lastPosition=null;stalledSince=0;goodSince=0;return;}let position;try{position=video?.currentTime??yt?.getCurrentTime?.();}catch{}const now=Date.now();if(Number.isFinite(position)&&(lastPosition===null||Math.abs(position-lastPosition)>.2)){if(lastPosition!==null&&position>lastPosition+.2){if(!playing){setPlaying(true);notice('');}if(!goodSince)goodSince=now;if(now-goodSince>20000)recoveryAttempts=0;}lastPosition=position;stalledSince=now;return;}goodSince=0;if(!stalledSince)stalledSince=now;if(now-stalledSince>25000)error(run,'番組を再接続しています…',true);},5000);
 window.addEventListener('online',()=>{if(canRecover(run)&&(!playing||recoveryTimer))scheduleRecovery(run,true);});
 document.addEventListener('visibilitychange',()=>{lastPosition=null;stalledSince=0;if(!document.hidden&&canRecover(run)&&!playing)scheduleRecovery(run,true);});
-function clock(){$('clock').textContent=new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())+' JST';}clock();setInterval(clock,30000);
+// Both clocks and all guide rows use the same instant, independently of the TV's timezone.
+const tvTime = (() => {
+ const day = 86400000;
+ const zones = ['Europe/Athens', 'Asia/Tokyo'].map(timeZone => new Intl.DateTimeFormat('en-GB', {
+  timeZone, year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hourCycle:'h23'
+ }));
+ function civil(at, zone=0) {
+  const d={};
+  for(const p of zones[zone].formatToParts(at)) if(p.type!=='literal') d[p.type]=p.value;
+  const stamp=Date.UTC(+d.year, +d.month-1, +d.day);
+  return {stamp, date:+d.month+'/'+(+d.day), weekday:'日月火水木金土'[new Date(stamp).getUTCDay()],
+   time:d.hour+':'+d.minute, minutes:60*Number(d.hour)+Number(d.minute)};
+ }
+ // Use civil days rather than adding 24h to a timestamp. Midnight and 18:00
+ // are unambiguous in Athens, even on the short and long Sundays.
+ function athens(stamp,hour=0) {
+  const guess=stamp+hour*3600000, local=civil(guess);
+  return guess+(stamp-local.stamp)+(hour*60-local.minutes)*60000;
+ }
+ return {civil,athens,day};
+})();
+function drawClocks(node, at) {
+ const values=['ギリシャ','日本'].map((name,i)=>{
+  const d=tvTime.civil(at,i);
+  return [name,d.date+'('+d.weekday+')',d.time];
+ });
+ const key=values.flat().join(' ');
+ if(node.dataset.clock===key)return;
+ node.dataset.clock=key;
+ node.replaceChildren(...values.map(([name,date,time])=>{
+  const line=document.createElement('span'), tag=document.createElement('span'),t=document.createElement('strong');
+  tag.textContent=name;t.textContent=time;line.append(tag,' '+date+' ',t);return line;
+ }));
+}
+function clock(){
+ const at=Date.now();
+ drawClocks($('clock'),at);
+ if($('guide').open)drawClocks($('guideClock'),at);
+}
+function tickClock(){clock();setTimeout(tickClock,60010-Date.now()%60000);}
+tickClock();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)clock()});
+window.addEventListener('pageshow',clock);
+
 
 (async()=>{try{catalog=await loadCatalog(true);renderChannels();$('mute').textContent=muted?'消音解除':'消音';if(restoreStandby){tune(selected,false);power();}else tune(selected,true);}catch{showStart('チャンネル情報を読み込めません。ページを再読み込みしてください。');$('watch').hidden=true;}})();
 

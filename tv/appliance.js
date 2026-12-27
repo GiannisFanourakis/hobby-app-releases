@@ -23,24 +23,479 @@ $('star').onclick=()=>{
  preferences.stars=preferences.stars.includes(selected)?preferences.stars.filter(n=>n!==selected):[...preferences.stars,selected];
  savePreferences();starLabel();
 };
-function fillGuide(){
+// Display names only. Preserve catalogue titles and IDs for scheduling and playback.
+const guideSeriesNames = {
+  'abarenbo shogun': '暴れん坊将軍',
+  'magistrate ooka eichizen': '大岡越前',
+  "the magistrate's justice": '世直し奉行',
+  'masked blade': '長七郎江戸日記',
+  'shin zatoichi': '新・座頭市',
+  'the tales of zatoichi': '座頭市物語',
+  'nemuri kyoshiro': '眠狂四郎',
+  "shogun iemitsu's secret journey": '将軍家光忍び旅',
+  'the bored samurai': '旗本退屈男',
+  'fateful mountain pass': '運命峠',
+  'zenigata heiji': '銭形平次',
+  'blades of the yagyu': '柳生新陰流',
+  'the 7 sword fights': '主水之助七番勝負',
+  'the veteran trio': '痛快！三匹のご隠居',
+  'the life of bangaku': '盤嶽の一生',
+  "kanbei's wandering adventures": 'いただき勘兵衛旅を行く',
+  'samurai courier': 'さむらい飛脚',
+  'hayato is coming': '隼人が来る',
+  'wandering wolf': 'さすらいの狼',
+  'beast slayer': '破れ新九郎',
+  'undercover geisha': '夜桜お染',
+  "the silent samurai – kiichi hogan's revenge": '唖侍 鬼一法眼',
+  'unified shadows': '影同心',
+  'hachobori seven': '八丁堀の七人',
+  'the priest of darkness: kochiyama soshun': '痛快！河内山宗俊',
+  'the priest of darkness - kochiyama soshun': '痛快！河内山宗俊',
+  'please hire me!': '夫婦旅日記 さらば浪人',
+  'the 18 shadows': '将軍の隠密！影十八',
+  "bloody account of the shogun's guard": '新選組血風録',
+  "a samurai's sorrow": '乾いて候',
+  'shadow warrior: shogun tokugawa ieyasu': '影武者 徳川家康',
+  'samurai detective onihei': '鬼平犯科帳',
+  'onihei gaiden': '鬼平外伝',
+  'zankuro': '御家人斬九郎',
+  'yagyu abaretabi': '柳生あばれ旅',
+  'henshin ninja arashi': '変身忍者 嵐',
+  "shogun's samurai": '柳生一族の陰謀',
+  'surounin daikichi hanayama': '素浪人 花山大吉',
+  'youjutsu bugeicho': '妖術武芸帳',
+  'the shadow warriors': '服部半蔵 影の軍団',
+  'ninja akakage: red shadow': '仮面の忍者 赤影',
+  'red swallow: oyuki': '紅つばめお雪',
+  'the lethal three !': '三匹が斬る！',
+  'tattooed kin-san vs miss ninja thief': '遠山の金さんVS女ねずみ',
+  'tattooed kin-san and miss ninja thief': '遠山の金さんVS女ねずみ',
+};
+
+const guideSpecialNames = {
+  'samurai of hachiman': '八幡鳩九郎',
+  'deadly swords in search of hidden gold': '無明剣走る',
+  'the silent sword: loyalty and honor': '忠臣蔵　音無しの剣',
+  'underground clan destroyer': '闇の傀儡師',
+  'furin kazan': '風林火山',
+  'kurama tengu': '鞍馬天狗',
+  'samurai cat the movie': '劇場版 猫侍',
+  'ninja cat the movie': '劇場版 猫忍',
+  'the bored samurai': '旗本退屈男',
+  '13 assassins': '十三人の刺客',
+  'seventeen ninja': '十七人の忍者',
+  'a duel tale (hatashiai)': '果し合い',
+  'kumokiri nizaemon: the great bandit': '雲霧仁左衛門',
+  'tange sazen: the million ryo pot': '丹下左膳 百万両の壺',
+  'nohime: the samurai bride': '濃姫',
+  'nohime 2: the samurai bride': '濃姫 II',
+  "a samurai's sorrow": '乾いて候',
+  'the crimson ronin (aka hige)': '赤ひげ',
+  'shadow hunters (kage gari)': '影狩り',
+  'the notorious bored samurai': '旗本退屈男',
+  "sabu and ichi's detective stories": '佐武と市捕物控',
+  'shimizu no jirocho: yakuza entrepreneur': '清水次郎長',
+};
+
+function guideTitleFor(item) {
+  const title = String(item?.title || '').trim();
+  if (!title) return '';
+  const clean = title.replace(/^(?:【ENGLISH SUB】|Full movie\s*\|)\s*/i, '')
+    .replace(/\s*(?:\[公式\]|【(?:KYORAKU PRESENTS／)?公式】)(?:\s*[※📢].*)?$/u, '')
+    .replace(/\s*\|\s*\d{4}\s*•[^|]*(?:Subtitles|MULTI-SUB)$/i, '')
+    .replace(/\s*\|\s*(?:(?:FREE )?Full Movie|SAMURAI VS NINJA|24[/-]7 SAMURAI-SHINOBI|EN(?:G|GLISH)? SUB(?:TITLE[DS]?)?|MULTI-SUB|(?:samurai )?action (?:movie|drama))\b.*$/i, '')
+    .replace(/\s*[[(](?:EN(?:G|GLISH)? SUB|MULTI-SUB|Full Movie)[\])]$/i, '')
+    .replace(/第0+(\d+)話/g, '第$1話').replace(/\s{2,}/g, ' ').trim() || title;
+
+  // Normalize only the matching key. Keep unfamiliar names and Japanese typography intact.
+  const key = clean.normalize('NFKC').toLowerCase().replace(/’/g, "'")
+    .replace(/^the yoshimune ch?ronicle:\s*/, '')
+    .replace(/^epic samurai drama: /, '').replace(/ \(series(?:,1984)?\)/, '')
+    .replace(/\s*\(\s*episode/, ' episode')
+    .replace(/ \| the first two episodes$/, ' ep1-2')
+    .replace(/\s*\(starring shinichi sonny chiba\)/, '')
+    .replace(/^ninja akakage:red/, 'ninja akakage: red')
+    .replace(/: samurai action with a playboy twist/, '')
+    .replace(/\s*\|\s*/g, ' ');
+  const firTrees = title.match(/^The Fir Trees Remains?\s*\|\s*(\d{4})\b/i);
+  if (firTrees) return '樅ノ木は残った（' + firTrees[1] + '年）';
+  if (Object.hasOwn(guideSpecialNames, key)) return guideSpecialNames[key];
+  const sequel = key.match(/^(.+) (i{1,3}|iv|vi{0,3}|ix)$/);
+  if (sequel && Object.hasOwn(guideSpecialNames, sequel[1])) return guideSpecialNames[sequel[1]] + ' ' + sequel[2].toUpperCase();
+  const musashi = key.match(/^miyamoto musashi \(1990\) - vol\.(\d+): .*\(pt\.(\d+)\)$/);
+  if (musashi) return '宮本武蔵 第' + musashi[1] + '部（' + musashi[2] + '）';
+  const part = key.match(/^(kutsukake tokijiro\(hasegawa shin series\)|the kiheitai:) part ([12])$/);
+  if (part) return (part[1].startsWith('kutsu') ? '沓掛時次郎' : '奇兵隊') + (part[2] === '1' ? ' 前編' : ' 後編');
+
+  const episode = key.match(/^(.+?)\s+\(?(?:full )?(?:episode|ep?|#|ch\.|第)\s*(\d+)(?:[-–](\d+))?話?\)?(?:\s*•.*)?$/);
+  const numbered = key.match(/^(.+?) s(\d+):e(\d+)(?:\s*•.*)?$/);
+  if (!episode && !numbered) return clean;
+  const stem = numbered ? numbered[1] : episode[1].replace(/\s*\(\d{4}\)/, '');
+  const [, name, roman, season] = stem.match(/^(.+?)(?:\s*(iii|ii))?(?: (?:season )?(\d))?$/s);
+  if (!Object.hasOwn(guideSeriesNames, name)) return clean;
+  const series = numbered?.[2] || season || (roman && roman.length);
+  const suffix = series > 1 ? ' 第' + series + 'シリーズ' : '';
+  const range = episode?.[3] ? '–' + episode[3] : '';
+  return guideSeriesNames[name] + suffix + ' 第' + (numbered?.[3] || episode[2]) + range + '話';
+}
+
+// Forecast a continuous viewing session. The guide reads the same order as
+// the player without tuning another channel or changing its active playlist.
+function guideProjection(c, now, until) {
+ const watching=c.number===selected&&slot;
+ if(!watching&&c.kind!=='recorded')return [];
+ let list=watching&&c.activeOrder || (c.kind==='recorded'?scheduled(c,now):playableList(c));
+ if(!list.length)return [];
+ const planned=c.kind==='recorded'?rotate(c,now):null;
+ const active=watching||healthySlot(list,planned);
+ if(!active)return [];
+ let i=list.findIndex(p=>p.id===active.item.id);
+ let offset=c.number===19?0:active.offset;
+ if(watching){
+  try{
+   const position=yt?.getCurrentTime?.();
+   if(Number.isFinite(position)&&position>=0&&(playing||explicitPause)&&yt?.getVideoData?.().video_id===active.item.id)offset=position;
+   else if(planned?.item.id===active.item.id&&c.number!==19&&!explicitPause)offset=planned.offset;
+  }catch{}
+ }
+ const maxOffset=active.item.seconds-1;
+ let cursor=now-Math.round(Math.min(Math.max(0,offset||0),maxOffset)*1000);
+ // Snapshot error history only once even for a week of short sumo clips.
+ const errors=new Map();
+ try{
+  for(const e of JSON.parse(localStorage.getItem('konandai.web.health')||'[]')){
+   if(!e||![100,101,150].includes(e.code)||!(e.at>now-86400000))continue;
+   const pair=errors.get(e.videoId)||[];
+   pair.push(e.at+86400000);errors.set(e.videoId,pair);
+  }
+ }catch{}
+ const rows=[];
+ let item=active.item,skipped=0;
+ while(cursor<until && rows.length<16000){
+  const end=cursor+item.seconds*1000;
+  if(rows.length&&skipped<list.length-1&&errors.get(item.id)?.filter(t=>t>cursor).length>=2){
+   skipped++;
+  }else{
+   if(!(end>cursor))break;
+   rows.push({item,start:cursor,end});
+   cursor=end;skipped=0;
+  }
+  if(++i>=list.length){
+   if(c.number===17)list=scheduled(c,cursor);
+   i=0;
+  }
+  item=list[i];
+ }
+ return rows;
+}
+
+// The public service carries data only. Local hosts can use GitHub's raw mirror.
+// A missing or stale feed never delays tuning or invents a live programme.
+async function loadNhkGuide(){
+ const g=guideState, now=Date.now();
+ if(g.loading||now<g.fetched)return;
+ g.loading=true;g.fetched=now+300000;
+ const root='/hobby-app-releases/tv/';
+ const file='nhk-guide.json?hour='+Math.floor(now/3600000);
+ const sources=[location.hostname==='giannisfanourakis.github.io'?root+file:file,remoteCatalog.replace('channels.json',file)];
+ for(const src of sources){
+  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),5000);
+  try{
+   const r=await fetch(src,{signal:ctrl.signal,credentials:'omit',cache:'no-cache'});
+   if(!r.ok)continue;
+   const data=await r.json(),rows=data?.entries;
+   if(data?.schema!==1||!Array.isArray(rows)||!rows.length||rows.length>3000)continue;
+   if(!rows.every(({start,end,title},i)=>Number.isSafeInteger(start)&&Number.isSafeInteger(end)&&end>start&&
+    end-start<=86400000&&typeof title==='string'&&title.trim()&&title.length<=500&&(!i||rows[i-1].end<=start)))continue;
+   if(rows.at(-1).end<=now)continue;
+   g.nhk=rows.map(({start,end,title})=>({start,end,item:{title}}));
+   g.fetched=now+1800000;
+   break;
+  }catch{}finally{clearTimeout(timer)}
+ }
+ g.loading=false;
+ if(guide.open&&g.nhk.length){
+  guideChannelList(Date.now());
+  if(g.number===1)showSchedule(Date.now(),true);
+ }
+}
+
+const listings=$('guideRows');
+const guideState={number:1, date:0, rows:[], rendered:0, lastMinute:-1, nextUpdate:0, nhk:[], fetched:0};
+const guideTopics={food:'食',craft:'匠の技',world:'世界',greece:'ギリシャ',rail:'鉄道',travel:'旅',garden:'庭',nature:'自然',music:'音楽',history:'歴史'};
+function guideElement(tag,cls,txt){
+ const el=document.createElement(tag);el.className=cls;
+ if(txt!=null)el.textContent=txt;
+ return el;
+}
+function stationName(c){return c.title.replace(/（録画）$/,'')}
+function guideChannel(){return catalog.find(c=>c.number===guideState.number)}
+function guideButton(){return $('channels').querySelector('[data-channel="'+guideState.number+'"]')}
+function guideItems(c,now,end){
+ if(c.number===1)return guideState.nhk.filter(row=>row.end>now&&row.start<end);
+ return guideProjection(c,now,end);
+}
+function guideTimeLabel(at,stamp,zone){
+ const d=tvTime.civil(at,zone);
+ return (d.stamp===stamp?'':d.date+' ')+d.time;
+}
+function guideRange(row,zone){
+ const a=tvTime.civil(row.start,zone),b=tvTime.civil(row.end,zone);
+ return a.date+' '+a.time+' – '+(b.stamp===a.stamp?'':b.date+' ')+b.time;
+}
+function guideDateButtons(today){
+ const bar=$('guideDates');
+ if(+bar.dataset.base!==today){
+  bar.dataset.base=today;
+  const buttons=[];
+  for(let n=0;n<7;n++){
+   const stamp=today+n*tvTime.day;
+   const d=tvTime.civil(tvTime.athens(stamp));
+   const b=guideElement('button','dateButton',n===0?'今日':n===1?'明日':d.date+'('+d.weekday+')');
+   b.dataset.stamp=stamp;
+   b.setAttribute('aria-label','ギリシャ '+d.date+' '+d.weekday+'曜日');
+   b.onclick=()=>setGuideDate(stamp);
+   buttons.push(b);
+  }
+  bar.replaceChildren(...buttons);
+ }
+ for(const b of bar.children)b.setAttribute('aria-pressed',String(+b.dataset.stamp===guideState.date));
+ const d=tvTime.civil(tvTime.athens(guideState.date));
+ $('guideDay').textContent=d.date+'('+d.weekday+')';
+}
+function guideChannelList(now){
  const container=$('channels');
  const ordered=[...container.children].sort((a,b)=>Number(preferences.stars.includes(+b.dataset.channel))-Number(preferences.stars.includes(+a.dataset.channel))||a.dataset.channel-b.dataset.channel);
- container.append(...ordered);
-for(const b of $('channels').children){const c=catalog.find(x=>x.number===Number(b.dataset.channel));if(!c)continue;const line=b.querySelector('span');if(!line)continue;let detail=line.querySelector('small');if(!detail){detail=document.createElement('small');line.append(detail);}const fav=preferences.stars.includes(c.number);
- b.style.order=fav?'-1':'0';
- b.querySelector('strong').textContent=(fav?'\u2605':'')+String(c.number).padStart(2,'0');
- const r=c.number===selected&&slot?slot:c.kind==='recorded'?healthySlot(scheduled(c),rotate(c)):null;
- let after=line.querySelector('.upNext');
- if(!after){after=document.createElement('small');after.className='upNext';line.append(after)}
- const next=r?.next&&healthySlot(c.number===selected?playableList(c):scheduled(c),{item:r.next})?.item;
- after.textContent=next&&next.id!==r.item.id?'\u6b21  '+next.title:'';
- after.hidden=!after.textContent;
-detail.textContent=r?.item.title||c.programmeTitle||(c.kind==='hls'?'ライブ放送':'ライブ');}}
-function openGuide(){if(standby)return;fillGuide();hideControls();guide.showModal();const active=guide.querySelector('[aria-current=true]');active?.focus({preventScroll:true});active?.scrollIntoView({block:'nearest'});}
+ if(ordered.some((b,i)=>container.children[i]!==b))container.replaceChildren(...ordered);
+ for(const b of ordered){
+  const c=catalog.find(c=>c.number===+b.dataset.channel);
+  if(!c)continue;
+  const fav=preferences.stars.includes(c.number);
+  const items=guideItems(c,now,now+1000*60*60*12);
+  const current=items[0]?.start<=now?items[0]:null;
+  const next=items[current?1:0];
+  const title=stationName(c), text=current?guideTitleFor(current.item):c.programmeTitle||'ライブ放送';
+  const after=next&&(!current||next.item!==current.item)?'次 '+guideTimeLabel(next.start,tvTime.civil(now).stamp,0)+'　'+guideTitleFor(next.item):'';
+  b.setAttribute('aria-pressed',String(c.number===guideState.number));
+  b.tabIndex=c.number===guideState.number?0:-1;
+  b.setAttribute('aria-label',c.number+' '+title+'　'+text+' '+after);
+  const line=b.querySelector('span');
+  if(line.dataset.view===b.getAttribute('aria-label') && b.dataset.fav===String(fav))continue;
+  line.dataset.view=b.getAttribute('aria-label');b.dataset.fav=fav;
+  b.querySelector('strong').textContent=(fav?'★':'')+String(c.number).padStart(2,'0');
+  const upcoming=guideElement('small','upNext',after);
+  upcoming.hidden=!after;
+  line.replaceChildren(title,guideElement('small','airing',text),upcoming);
+ }
+}
+function makeProgramme(row){
+ const box=guideElement('article','guideEntry');
+ const live=row.start<=guideState.now&&row.end>guideState.now;
+ if(live)box.classList.add('onNow');
+ box.dataset.start=row.start;
+ const times=guideElement('div','guideTime');
+ for(const [zone,label] of ['ギリシャ','日本'].entries()){
+  const line=guideElement('div','zone'+zone);
+  line.append(guideElement('span','zoneLabel',label),guideElement('span','range',guideRange(row,zone)));
+  times.append(line);
+ }
+ const info=guideElement('div','programmeInfo');
+ const tags=guideElement('div','programmeTags');
+ if(live)tags.append(guideElement('b','nowTag',explicitPause&&guideState.number===selected?'一時停止中':'放送中'));
+ else if(row===guideState.rows[1]&&guideState.rows[0].start<=guideState.now)tags.append(guideElement('b','nextTag','次の番組'));
+ const item=row.item;
+ const category=guideTopics[item.topic]||(/Jidaigeki Special/i.test(item.title)?'時代劇スペシャル':'');
+ if(category)tags.append(guideElement('span','topic',category));
+ const mins=Math.max(1,Math.round((row.end-row.start)/60000));
+ tags.append(guideElement('span','length',mins+'分'+(live?'　残り約'+Math.ceil((row.end-guideState.now)/60000)+'分':'')));
+ const title=guideElement('h4','',guideTitleFor(item));
+ title.title=item.title;
+ info.append(tags,title);
+ if(live){
+  const progress=guideElement('progress','progress');
+  progress.max=row.end-row.start;progress.value=guideState.now-row.start;
+  progress.setAttribute('aria-label','番組の進み具合');info.append(progress);
+ }
+ box.append(times,info);
+ return box;
+}
+function appendProgrammes(){
+ const g=guideState, block=document.createDocumentFragment();
+ const count=Math.min(g.rows.length,g.rendered+32);
+ while(g.rendered<count)block.append(makeProgramme(g.rows[g.rendered++]));
+ listings.append(block);
+}
+function syncGuidePaging(){
+ const g=guideState;
+ $('guideEarlier').disabled=listings.scrollTop<2&&g.date<=g.today;
+ $('guideLater').disabled=g.rendered>=g.rows.length&&listings.scrollTop+listings.clientHeight>=listings.scrollHeight-2&&g.date>=g.today+6*tvTime.day;
+}
+listings.addEventListener('scroll',()=>{
+ if(guideState.rendered<guideState.rows.length&&listings.scrollTop+listings.clientHeight*2>=listings.scrollHeight)appendProgrammes();
+ syncGuidePaging();
+},{passive:true});
+function showLiveGuide(c,now){
+ const banner=guideElement('div','liveGuide');
+ const today=guideState.date===guideState.today;
+ if(today){
+  banner.append(guideElement('strong','liveTag','ライブ'),guideElement('h4','',c.programmeTitle||c.title));
+ }
+ banner.append(guideElement('p','',c.number===1?'この時間の番組情報はありません。':'ライブ配信のため、この先の番組は未定です。'));
+ if(c.number===1){
+  const a=guideElement('a','','NHKの公式番組表を見る ↗');
+  a.href='https://nhkworldpremium.com/ja/schedules';a.target='_blank';a.rel='noopener noreferrer';banner.append(a);
+ }
+ listings.append(banner);
+ // Give viewers on a continuous live feed a useful way into the timed listings.
+ listings.append(guideElement('h4','otherHead','ほかのチャンネルの放送予定'));
+ const start=Math.max(now,tvTime.athens(guideState.date));
+ const upcoming=[];
+ for(const station of catalog.filter(x=>x.kind==='recorded')){
+  const row=guideItems(station,now,tvTime.athens(guideState.date+tvTime.day)).find(r=>r.start>=start);
+  if(row)upcoming.push({...row,station});
+ }
+ for(const row of upcoming.sort((a,b)=>a.start-b.start)){
+  const b=guideElement('button','otherShow');
+  b.append(guideElement('span','otherStation',row.station.number+'　'+stationName(row.station)+'　›'),
+   guideElement('span','otherTime','ギリシャ '+tvTime.civil(row.start).time+'　日本 '+guideTimeLabel(row.start,guideState.date,1)),
+   guideElement('span','otherName',guideTitleFor(row.item)));
+  b.onclick=()=>browseStation(row.station.number);listings.append(b);
+ }
+}
+function showSchedule(now,keep=false){
+ const g=guideState,c=guideChannel();if(!c)return;
+ const oldTop=keep?listings.scrollTop:0;
+ const oldRow=oldTop>5&&g.rows.length?[...listings.children].find(r=>r.offsetTop+r.offsetHeight>oldTop):null;
+ const shift=oldRow?oldTop-oldRow.offsetTop:0;
+ const start=tvTime.athens(g.date),end=tvTime.athens(g.date+tvTime.day);
+ g.now=now;
+ g.rows=guideItems(c,now,end).filter(r=>r.end>start);
+ g.rendered=0;
+ guideDateButtons(g.today);
+ $('guideStation').textContent=String(c.number).padStart(2,'0')+'　'+stationName(c);
+ $('tuneGuide').textContent=c.number===selected?'テレビに戻る':'この局を見る';
+ $('guideTonight').disabled=now>=tvTime.athens(g.today,18)&&g.date===g.today&&listings.scrollTop===0;
+ $('guideNote').textContent=c.number===1?'NHKワールド・プレミアム　放送予定は変更されることがあります。':
+ c.kind==='recorded'?'録画の放送時刻は目安です。一時停止や配信状況により前後します。':
+ g.rows.length?'ライブの代わりに録画を再生中です。復旧時に切り替わります。':'';
+ listings.replaceChildren();
+ if(g.rows.length){
+  let anchor=0;
+  if(oldRow?.dataset.start)anchor=Math.max(0,g.rows.findIndex(r=>r.start>=+oldRow.dataset.start-2000));
+  do{appendProgrammes()}while(g.rendered<=anchor);
+  listings.scrollTop=oldRow?listings.children[anchor].offsetTop+shift:oldTop;
+ }else{
+  showLiveGuide(c,now);listings.scrollTop=oldTop;
+ }
+ syncGuidePaging();
+}
+function fillGuide(keep=true){
+ const now=Date.now(),g=guideState;
+ g.today=tvTime.civil(now).stamp;
+ if(!guideChannel())g.number=selected;
+ if(g.date<g.today||g.date>g.today+6*tvTime.day){g.date=g.today;keep=false}
+ g.lastMinute=Math.floor(now/60000);
+ clock();guideChannelList(now);showSchedule(now,keep);
+}
+function focusStation(){
+ const b=guideButton();if(!b)return;
+ b.focus({preventScroll:true});b.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+function browseStation(number){
+ if(!catalog.some(c=>c.number===number))return;
+ guideState.number=number;
+ for(const b of $('channels').children){
+  const on=+b.dataset.channel===number;
+  b.tabIndex=on?0:-1;b.setAttribute('aria-pressed',String(on));
+ }
+ showSchedule(Date.now());focusStation();
+}
+function moveStation(direction){
+ const items=[...$('channels').children],i=items.indexOf(guideButton());
+ if(items.length)browseStation(+items[(i+direction+items.length)%items.length].dataset.channel);
+}
+function setGuideDate(stamp){
+ const g=guideState;
+ g.date=Math.max(g.today,Math.min(g.today+6*tvTime.day,stamp));
+ showSchedule(Date.now());
+ $('guideDates').querySelector('[aria-pressed=true]')?.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+function guidePage(direction){
+ const g=guideState,box=listings,top=box.scrollTop;
+ if(direction>0&&g.rendered<g.rows.length&&top+box.clientHeight*2>=box.scrollHeight)appendProgrammes();
+ if(direction>0?top+box.clientHeight>=box.scrollHeight-2:top<2){
+  const dest=g.date+direction*tvTime.day;
+  if(dest<g.today||dest>g.today+6*tvTime.day)return;
+  setGuideDate(dest);
+  if(direction<0){
+   while(g.rendered<g.rows.length)appendProgrammes();
+   box.scrollTop=box.scrollHeight;
+  }
+ }else box.scrollTop+=direction*Math.max(44,box.clientHeight-58);
+ syncGuidePaging();
+}
+function tuneGuide(){
+ const number=guideState.number;
+ guide.close();if(number!==selected)userTune(number);
+}
+function guideCommand(action){
+ switch(action){
+  case 'up':case 'down':moveStation(action==='up'?1:-1);break;
+  case 'info':case 'back':guidePage(action==='info'?1:-1);break;
+  case 'playPause':tuneGuide();break;
+  case 'channel':guide.close();return false;
+  default:return false;
+ }
+ return true;
+}
+function openGuide(){
+ if(standby||!catalog.length||guide.open)return;
+ clearTimeout(digitTimer);pendingDigit='';
+ guideState.number=selected;guideState.date=0;
+ hideControls();guide.showModal();fillGuide(false);focusStation();loadNhkGuide();
+}
+$('guideNow').onclick=()=>setGuideDate(guideState.today);
+$('guideTonight').onclick=()=>{
+ const g=guideState;
+ setGuideDate(g.today);
+ const six=tvTime.athens(g.today,18);
+ if(six<Date.now())return;
+ const n=g.rows.findIndex(r=>r.end>six);
+ if(n<0)return;
+ while(g.rendered<=n)appendProgrammes();
+ listings.scrollTop=listings.children[n].offsetTop;
+};
+$('guideEarlier').onclick=()=>guidePage(-1);
+$('guideLater').onclick=()=>guidePage(1);
+$('tuneGuide').onclick=tuneGuide;
+$('guideClose').onclick=()=>guide.close();
+guide.addEventListener('close',()=>{$('guideOther').open=false});
+guide.addEventListener('click',e=>{
+ if(e.target!==guide)return;
+ const r=guide.getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)guide.close();
+});
+function handleGuideKey(e){
+ const key=e.key;
+ if(key==='Escape'||key==='Guide'||key.toLowerCase()==='g')guide.close();
+ else if(key==='ArrowUp'||key==='ArrowDown'||key==='ChannelUp'||key==='ChannelDown')moveStation(key==='ArrowDown'||key==='ChannelUp'?1:-1);
+ else if(['ArrowRight','ArrowLeft','PageUp','PageDown','Info','i','I','Backspace'].includes(key))guidePage(['ArrowRight','PageDown','Info','i','I'].includes(key)?1:-1);
+ else if(key==='['||key===']')setGuideDate(guideState.date+(key===']'?1:-1)*tvTime.day);
+ else if(key==='Home')setGuideDate(guideState.today);
+ else if(key==='MediaPlayPause'||(['Enter',' '].includes(key)&&(e.target.closest('.channel')||e.target===listings)))tuneGuide();
+ else if(/^[0-9]$/.test(key)){guide.close();numberTune(key)}
+ else if(['+','=','AudioVolumeUp','-','AudioVolumeDown','m','M','AudioVolumeMute'].includes(key))runControl(['+','=','AudioVolumeUp'].includes(key)?'volumeUp':['-','AudioVolumeDown'].includes(key)?'volumeDown':'mute');
+ else return;
+ e.preventDefault();
+}
+setInterval(()=>{
+ if(!guide.open||document.hidden)return;
+ const now=Date.now();
+ if(guideState.lastMinute!==Math.floor(now/60000)||guideState.rows[0]?.end<=now)fillGuide();
+ loadNhkGuide();
+},1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&guide.open){fillGuide();loadNhkGuide()}});
 toggle.onclick=()=>panel.hidden?revealControls():hideControls();
-$('guideOpen').onclick=openGuide;$('guideClose').onclick=()=>guide.close();
-guide.addEventListener('click',e=>{if(e.target===guide){const r=guide.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)guide.close();}else if(e.target.closest('.channel'))guide.close();});
 panel.addEventListener('pointerdown',()=>{clearTimeout(controlsTimer);controlsTimer=setTimeout(hideControls,6500);});
 $('screen').addEventListener('pointerup',e=>{if(e.target instanceof HTMLVideoElement||e.target===$('screen')||e.target===$('videoSlot'))revealControls();});
 for(const edge of [$('gestureLeft'),$('gestureRight')]){
@@ -61,7 +516,7 @@ function handleKey(e){if(e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||e.i
  const fire=(action,value)=>{e.preventDefault();runControl(action,value);};
  if(['Power','Standby'].includes(key)||k==='p'){fire('power');return;}
  if($('settingsDialog').open)return;
- if(guide.open){if(k==='g'||key==='Guide'||key==='Escape'){e.preventDefault();guide.close();return;}if(key==='ArrowUp'||key==='ArrowDown'){e.preventDefault();const buttons=[...$('channels').children];const i=buttons.indexOf(document.activeElement);buttons[((i<0?selected-1:i)+(key==='ArrowDown'?1:buttons.length-1))%buttons.length]?.focus();}return;}
+ if(guide.open){handleGuideKey(e);return;}
  if(standby&&!(/^[0-9]$/.test(key)||['ArrowUp','ArrowDown','ChannelUp','ChannelDown','PageUp','PageDown','Backspace','LastChannel'].includes(key)))return;
  if(/^[0-9]$/.test(key)){e.preventDefault();numberTune(key);return;}
  if(['ArrowUp','ChannelUp','PageUp'].includes(key)){fire('up');return;}
